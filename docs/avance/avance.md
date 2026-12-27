@@ -14,7 +14,8 @@ Esto encaja con una mesa de **sesión mensual**: nadie lleva la cuenta de XP ent
 
 | Ganancia | Cuándo |
 |---|---|
-| **+1 dado de golpe** (de tu clase) + CON a los pg | Cada nivel |
+| **+1 dado de aguante** (de tu clase) + CON o VOL al Aguante | Cada nivel |
+| **+1 PG** (carne) | Solo en los niveles **5 y 9** |
 | **Mejor bono de ataque** | Cuando tu clase lo marque |
 | **+½ nivel a las pruebas** | Automático: el bono sube en niveles pares→impares (+1 a 1–2, +2 a 3–4, +3 a 5–6, +4 a 7–8, +5 a 9–10, +6 a 11–12). Reescribe los bonos de la ficha. |
 | **Conjuros nuevos** (lanzadores) | Según la tabla de tu clase |
@@ -34,4 +35,6 @@ Esto quita el incentivo de «acumular oro por acumular» y lo pone en **usar** l
 
 ## Al subir de nivel, reescribe la ficha
 
-Sube pg, actualiza el bono de ataque, reescribe los **bonos de prueba** con el nuevo ½ nivel, apunta conjuros nuevos y, si toca (3/6/9/12), negocia tu **[rasgo único](rasgos-unicos.md)** con el director. Una vez hecho, en mesa solo se lee.
+Sube tu Aguante (dado de aguante + CON/VOL) y, si toca (5 o 9), tu PG; actualiza el bono de ataque, reescribe los **bonos de prueba** con el nuevo ½ nivel, apunta conjuros nuevos y, si toca (3/6/9/12), negocia tu **[rasgo único](rasgos-unicos.md)** con el director. Una vez hecho, en mesa solo se lee.
+
+Cómo se recuperan Aguante y PG entre expediciones: **[Descansos](../nucleo/descansos.md)**.

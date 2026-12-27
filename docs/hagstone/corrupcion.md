@@ -26,7 +26,7 @@ Tira o elige. Si repites una que ya tienes, tira otra.
 | 3 | **Te nombran** | Desventaja en Sigilo contra hadas y no-muertos: te reconocen. |
 | 4 | **Peso en la mirada** | No duermes a oscuras: dormir sin luz no cuenta como descanso. |
 | 5 | **Ansia** | Al ver una hagstone: gasta 1 Luck o tira VOL DC 15 para no cogerla. |
-| 6 | **Sal** | Te escuece la sal: tardas una noche más en recuperar dados de golpe. |
+| 6 | **Sal** | Te escuece la sal: tardas una noche más en recuperar dados de aguante. |
 | 7 | **El temblor** | Las manos te tiemblan: desventaja en el primer disparo de cada combate. |
 | 8 | **Piel de pergamino** | Delgada y traslúcida: desventaja en CON contra frío y enfermedad. |
 | 9 | **Nombre robado** | Has perdido el nombre de alguien que querías; no puedes recordarlo. |

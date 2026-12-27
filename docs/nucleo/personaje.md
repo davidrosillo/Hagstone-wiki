@@ -28,9 +28,11 @@ Elige una [clase](../clases/clases.md). De ella tomas:
 
 Elige **3 [habilidades](habilidades.md)** (4 si tu clase lo indica) que encajen con el concepto y la clase. Te darán ventaja cuando apliquen.
 
-## 5. Puntos de golpe, CA y bonos escritos
+## 5. Aguante, PG, CA y bonos escritos
 
-- **Puntos de golpe**: dado de golpe máximo de tu clase + modificador de CON (a nivel 1).
+- **Aguante**: dado de aguante máximo de tu clase + el mayor de tus modificadores de **CON o VOL**.
+- **Puntos de golpe (PG)**: 4 + CON (d4), 5 + CON (d6), 6 + CON (d8), 7 + CON (d10), 8 + CON (d12), según tu clase — tabla completa en **[Daño y heridas](../combate/heridas.md)**.
+- **Dados de aguante**: tantos como tu nivel (1 a nivel 1).
 - **CA**: 10 + bonos de armadura y escudo que lleves.
 - **Bono de ataque**: el de tu clase.
 - **Bono de pruebas**: para cada atributo, anota **modificador + ½ nivel** ya sumado (a nivel 1, +1). Esto es lo que cantas al tirar; no lo recalcules en mesa.
@@ -45,7 +47,7 @@ Elige **3 [habilidades](habilidades.md)** (4 si tu clase lo indica) que encajen 
 Lo que debe quedar escrito y *no* recalcularse:
 
 - Cada atributo con su **bono total de prueba** ya sumado (modificador + ½ nivel).
-- **Bono de ataque**, **CA**, **puntos de golpe**, **dados de golpe**.
+- **Bono de ataque**, **CA**, **Aguante**, **puntos de golpe** y **dados de aguante**.
 - Las **3–4 habilidades** marcadas (recordatorio: dan ventaja).
 - **Luck: 3.**
 - Conjuros y contador de **[DDM](../magia/ddm.md)** si lanzas.

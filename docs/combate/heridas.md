@@ -1,16 +1,48 @@
 # Daño y heridas
 
-El daño se resta de los **puntos de golpe** (pg). Mientras te queden pg, aguantas. Lo que pasa al llegar a 0 es lo que hace a Hagstone un juego de frontera: **a 0 pg no mueres de golpe, caes herido** — pero la herida deja marca.
+Cada personaje lleva **dos reservas** distintas: el **Aguante**, que es aliento y suerte, y los **puntos de golpe (PG)**, que es la carne. El daño corriente se come el Aguante; herirse de verdad es otra cosa.
 
-## Puntos de golpe
+Lo que pasa al llegar a 0 PG es lo que hace a Hagstone un juego de frontera: **a 0 PG no mueres de golpe, caes herido** — pero la herida deja marca.
 
-- Al crear el personaje, tus pg iniciales salen de tu clase (su **dado de golpe**) + modificador de CON.
-- Al [subir de nivel](../avance/avance.md), sumas un dado de golpe de tu clase + CON.
-- Se recuperan descansando: ver **[Descansos](../nucleo/descansos.md)**.
+## Las dos reservas
+
+### Aguante (AG)
+
+Es la reserva grande, la que crece como los pg de D&D. Representa reflejos, aguante y esa suerte que hace que un hachazo te roce en vez de abrirte.
+
+- **A nivel 1**: dado de aguante máximo de tu clase + el mayor de tus modificadores de **CON o VOL**.
+- **Cada nivel**: suma **+1 dado de aguante** de tu clase (tirado o media, lo que decida el grupo) + el mayor de **CON o VOL**.
+- Se recupera gastando **dados de aguante** en un [descanso corto](../nucleo/descansos.md).
+
+### Puntos de golpe (PG)
+
+Es la reserva pequeña y casi fija: tu carne. Poca, y crece muy despacio.
+
+| Dado de aguante de la clase | Clases | AG a nivel 1 | PG iniciales |
+|---|---|---|---|
+| d4 | Mago | 4 + CON/VOL | **4 + CON** |
+| d6 | Pícaro, Bardo | 6 + CON/VOL | **5 + CON** |
+| d8 | Explorador, Clérigo, Druida | 8 + CON/VOL | **6 + CON** |
+| d10 | Guerrero, Caballero | 10 + CON/VOL | **7 + CON** |
+| d12 | Bárbaro | 12 + CON/VOL | **8 + CON** |
+
+- Al subir de nivel **no** ganas PG corrientes: solo **+1 PG a niveles 5 y 9**. A nivel 12 un personaje tiene entre 5 y 10 PG.
+- Solo se recuperan con un **[descanso largo](../nucleo/descansos.md)**, magia o remedios. Un descanso corto no toca los PG.
+- Las cicatrices y secuelas de la tabla de heridas no se curan descansando.
+
+> *«CON/VOL» = el que sea más alto entre tu modificador de Constitución y el de Voluntad.*
+
+## Cómo se aplica el daño
+
+1. **Golpe normal → Aguante.** Si el daño supera el Aguante que te queda, el **sobrante pasa a PG**.
+2. **Crítico (20 natural) → todo el daño va directo a PG**, ignorando el Aguante. Es la vía corriente por la que un golpe te hiere de verdad.
+3. **Daño que no puedes esquivar** (trampas, caídas, veneno, fuego sin escapatoria) → también directo a PG, a criterio del director.
+4. **AG a 0**: no caes. Quedas **sin aliento**; a partir de ahí, cualquier daño va a PG.
+5. **PG a 0**: fuera de combate y tirada en la **tabla de heridas**.
 
 ## Caer a 0 puntos de golpe
 
-Cuando llegas a 0 pg quedas **fuera de combate** y **gravemente herido**. En vez de morir sin más, tiras en la **tabla de heridas** (d12): el resultado va de «un susto y una cicatriz» a «esto te va a matar si nadie actúa ya».
+Cuando llegas a 0 PG quedas **fuera de combate** y **gravemente herido**. En vez de morir sin más, tiras en la **tabla de heridas** (d12): el resultado va de «un susto y una cicatriz» a «esto te va a matar si nadie actúa ya».
 
 > *(Abierto: la tabla de heridas definitiva se cierra con la de Low Fantasy Gaming adaptada. Borrador funcional abajo.)*
 
@@ -18,8 +50,8 @@ Cuando llegas a 0 pg quedas **fuera de combate** y **gravemente herido**. En vez
 
 | d12 | Herida |
 |---|---|
-| 1–2 | **Aturdido**: inconsciente 1d6 asaltos, luego a 1 pg. Sin secuela. |
-| 3–5 | **Sangrando**: a 0 pg e inconsciente; pierdes 1 pg por asalto hasta que alguien te estabilice (prueba de Boticario/INT DC 12, o media acción si hay calma). |
+| 1–2 | **Aturdido**: inconsciente 1d6 asaltos, luego a 1 PG. Sin secuela. |
+| 3–5 | **Sangrando**: a 0 PG e inconsciente; pierdes 1 PG por asalto (bajas a −1, −2…) y a −3 mueres. Estabilizar (prueba de Boticario o INT, DC 12) detiene la pérdida. |
 | 6–8 | **Tullido temporal**: inconsciente; al despertar, una extremidad inútil hasta un descanso largo (desventaja con ese miembro). |
 | 9–10 | **Herida grave**: como sangrando, pero estabilizar es DC 15 y queda **cicatriz permanente** (secuela narrativa menor a elegir). |
 | 11 | **Al borde**: te mueres en 1d6 asaltos salvo auxilio mágico o un boticario con herramientas; si sobrevives, −1 permanente al modificador de un atributo físico (mínimo −2). |
@@ -27,10 +59,15 @@ Cuando llegas a 0 pg quedas **fuera de combate** y **gravemente herido**. En vez
 
 ## Gastar Luck para no caer
 
-Puedes gastar **[Luck](../nucleo/luck.md)** para repetir el ataque enemigo que te dejaría a 0, o la propia tirada en la tabla de heridas, como cualquier otra tirada. Es, muchas veces, lo que separa una cicatriz de una tumba.
+Puedes gastar **[Luck](../nucleo/luck.md)** para repetir el ataque enemigo que te tumbaría a 0 PG (un crítico, o un golpe que rebasa tu Aguante), o la propia tirada en la tabla de heridas, como cualquier otra tirada. Es, muchas veces, lo que separa una cicatriz de una tumba.
 
 ## Estabilizar y curar
 
-- **Estabilizar** a alguien que sangra: prueba de **Boticario** o INT contra la DC que marque la herida; detiene la pérdida de pg y lo deja a 1 pg inconsciente.
-- **Curar de verdad** (recuperar pg) exige **descanso** o magia. No hay pociones a cada esquina: la [magia es escasa](../magia/magia.md) y los remedios cuestan.
+- **Estabilizar** a alguien que sangra: prueba de **Boticario** o INT contra la DC que marque la herida; detiene la pérdida de PG y lo deja a 1 PG inconsciente.
+- **Recuperar PG** exige **descanso largo** o magia. No hay pociones a cada esquina: la [magia es escasa](../magia/magia.md) y los remedios cuestan.
+- **Recuperar Aguante** es más fácil: dados de aguante en un descanso corto.
 - Las heridas con **secuela** (filas 9–11) no se borran descansando: quedan como cicatriz, igual que las de la [hagstone](../hagstone/corrupcion.md), y son ganchos de historia.
+
+## Monstruos y PNJ
+
+No llevan doble reserva: sus **pg** son una sola cifra que se resta hasta que caen. Un crítico contra ellos se narra como una herida fea; la cuenta no cambia.

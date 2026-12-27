@@ -5,14 +5,16 @@ Recuperarse exige tiempo y seguridad. Hay tres grados de descanso.
 | Descanso | Dura | Dónde | Recuperas |
 |---|---|---|---|
 | **Respiro** | ~1 hora | Cualquier sitio razonablemente tranquilo | Recobras el aliento: quitas condiciones leves y efectos de «un asalto». Poco más. |
-| **Descanso corto** | Una noche completa | Un campamento, una posada, un refugio | Recuperas **dados de golpe** (ver abajo). No recupera Luck. |
-| **Descanso largo** | Varios días | Un lugar **seguro**: un pueblo, una fortaleza aliada | Todo lo del corto + recuperas **1 punto de [Luck](luck.md)** gastado + **reinicia el contador de [magia peligrosa](../magia/ddm.md)**. |
+| **Descanso corto** | Una noche completa | Un campamento, una posada, un refugio | Recuperas **Aguante** gastando dados de aguante (ver abajo). No recupera PG ni Luck. |
+| **Descanso largo** | Varios días | Un lugar **seguro**: un pueblo, una fortaleza aliada | Todo lo del corto + **PG al máximo** + recuperas **1 punto de [Luck](luck.md)** gastado + **reinicia el contador de [magia peligrosa](../magia/ddm.md)**. |
 
-## Recuperar puntos de golpe
+## Recuperar Aguante y PG
 
-En un **descanso corto** (una noche), cada personaje puede gastar **dados de golpe** para curarse: tira un dado de golpe de tu clase, suma tu modificador de CON y recupera esos puntos. Tienes tantos dados de golpe por descanso como tu nivel; se reponen con un descanso largo.
+En un **descanso corto** (una noche), cada personaje puede gastar **dados de aguante** para recuperar **Aguante**: tira el dado de aguante de su clase, suma el mayor de sus modificadores de **CON o VOL** y recupera esos puntos. Tienes tantos dados de aguante como tu nivel; se reponen **todos** en un descanso largo (que además te deja el Aguante al máximo).
 
-> *(Abierto: queda por afinar cuántos dados de golpe se reponen en corto vs largo. Borrador: en descanso corto recuperas hasta la mitad de tus dados de golpe; en largo, todos y además quedas a pg máximos.)*
+Los **PG** no se tocan en un descanso corto: solo se recuperan con un **descanso largo**, magia o remedios.
+
+> *(Abierto: queda por cerrar si el respiro de una hora devuelve algo de Aguante — borrador: como mucho 1d4, o nada; a decidir en mesa.)*
 
 ## Por qué importan los grados
 

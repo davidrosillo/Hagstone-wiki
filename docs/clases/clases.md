@@ -1,12 +1,12 @@
 # Clases
 
-Hagstone usa las **clases de Low Fantasy Gaming Deluxe**: arquetipos reconocibles de fantasía de frontera, sin sobrecarga de subclases. Cada clase aporta su **dado de golpe**, su **bono de ataque** por nivel, sus competencias y, para los lanzadores, su lista de conjuros.
+Hagstone usa las **clases de Low Fantasy Gaming Deluxe**: arquetipos reconocibles de fantasía de frontera, sin sobrecarga de subclases. Cada clase aporta su **dado de aguante** (el dado que usas para el Aguante y los dados que gastas al descansar), su bono de ataque por nivel, sus competencias y, para los lanzadores, su lista de conjuros. El dado de aguante también marca tus PG iniciales (d4 → 4, d6 → 5, d8 → 6, d10 → 7, d12 → 8, más CON): ver **[Daño y heridas](../combate/heridas.md)**.
 
 > *(Abierto: las fichas completas de cada clase —progresión nivel a nivel, conjuros, equipo inicial— se detallan en una página por clase a medida que se preparen para la campaña. Esta página es el índice y el resumen.)*
 
 ## Las clases
 
-| Clase | Dado de golpe | Papel | Magia |
+| Clase | Dado de aguante | Papel | Magia |
 |---|---|---|---|
 | **Guerrero (Fighter)** | d10 | Combatiente de primera línea; el rey de los [exploits](../combate/exploits.md) | No |
 | **Bárbaro (Barbarian)** | d12 | Furia, aguante, golpes brutales | No |
@@ -29,7 +29,7 @@ Las clases lanzadoras (Clérigo, Mago, Druida, y las menores Explorador/Bardo) *
 
 ## Clases prestadas de otros juegos
 
-*(Abierto.)* Shadowdark y otros OSR traen clases que podrían convertirse a Hagstone (son chasis simples: dado de golpe + un par de rasgos). Si en la campaña hace falta una, se adapta puntualmente; no están en el núcleo todavía.
+*(Abierto.)* Shadowdark y otros OSR traen clases que podrían convertirse a Hagstone (son chasis simples: dado de aguante + un par de rasgos). Si en la campaña hace falta una, se adapta puntualmente; no están en el núcleo todavía.
 
 ## Crear el personaje
 

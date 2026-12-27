@@ -20,14 +20,16 @@ No hay cuadrícula obligatoria: se juega por posición narrada («estás en la p
 
 ### Crítico y pifia
 
-- **20 natural** = crítico: **daño doble** (tira los dados de daño dos veces, o duplica el resultado; elige una convención y mantenla).
+- **20 natural** = crítico: **daño doble** (tira los dados de daño dos veces, o duplica el resultado; elige una convención y mantenla). Además, el daño del crítico va **directo a los PG**, ignorando el Aguante.
 - **1 natural** = pifia: fallas y algo va mal (arma trabada, pierdes posición, el director narra una complicación o tira en una tabla de pifias). Nunca te hieres a ti mismo salvo que la ficción lo pida.
 
 ## Daño
 
-Daño = **dado del arma + modificador** (FUE cuerpo a cuerpo, DES en algunas armas arrojadizas/finas). Los dados de arma son los habituales (daga d4, espada d8, mandoble d10/d12…). El daño se resta de los **puntos de golpe**.
+Daño = **dado del arma + modificador** (FUE cuerpo a cuerpo, DES en algunas armas arrojadizas/finas). Los dados de arma son los habituales (daga d4, espada d8, mandoble d10/d12…).
 
-Qué pasa al llegar a 0 pg y cómo funcionan las heridas: **[Daño y heridas](heridas.md)**.
+El daño se resta del **Aguante**. Solo el **sobrante** (cuando el golpe supera el Aguante que te queda), los **críticos** y el daño que no puedes esquivar tocan los **PG**.
+
+Cómo se reparten Aguante y PG y qué pasa al llegar a 0: **[Daño y heridas](heridas.md)**.
 
 ## Maniobras y trucos
 
