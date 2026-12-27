@@ -1,0 +1,52 @@
+# Dirigir Hagstone
+
+Guía para el director. Si vienes de D&D o del OSR, ya sabes casi todo: aquí van las diferencias que importan y cómo mantener el tono.
+
+## Tu trabajo en una frase
+
+Describe la frontera, sé honesto con las consecuencias, y **pon la DC en voz alta antes de que tiren**. El resto lo hace el motor.
+
+## Las tres reglas de oro
+
+1. **La ficción manda.** Si una regla choca con lo que es obviamente verdad en la escena, gana la ficción. Haz un *ruling* rápido y sigue; ya lo revisarás después.
+2. **Di la dificultad antes de la tirada.** El jugador debe saber contra qué tira. Nada de DC secretas salvo que ocultarla sea el punto (una cerradura cuya dificultad no se ve).
+3. **No tires por los jugadores.** Ellos tiran sus pruebas, ataques y saves. Tú pones la DC, narras el resultado y manejas a los monstruos.
+
+## Fijar la DC
+
+Usa la escala de [5e](../nucleo/pruebas.md): **10 fácil, 15 normal, 20 difícil, 25 muy difícil, 30 casi imposible**. Ante la duda, 15. Recuerda que los personajes suman su bono (modificador + ½ nivel), así que una DC 15 a nivel 5 ya no es lo que era a nivel 1: eso es el progreso funcionando, no un error.
+
+**No multipliques tiradas.** Una acción, una tirada. Si el grupo entero quiere trepar, tira el peor (o el mejor ayuda al resto con ventaja), no cinco veces.
+
+## El ritmo del West Marches
+
+La campaña es de exploración con **sesión mensual** y grupo pequeño:
+
+- **Cada sesión es autosuficiente**: salir del hub, una expedición, volver. Que se pueda cerrar en ~4 horas.
+- **El [descanso largo](../nucleo/descansos.md) exige volver al hub**: eso crea la tensión de «¿seguimos o volvemos?».
+- **Un nivel por expedición** ([avance](../avance/avance.md)): el progreso es visible sin llevar cuentas entre sesiones.
+- Ajusta siempre los módulos a **3 jugadores**: ver [Convertir módulos](../conversion/conversion.md).
+
+## La magia como amenaza, no como grifo
+
+La [magia](../magia/magia.md) y el [DDM](../magia/ddm.md) están para que lanzar sea una **decisión**. Como director:
+
+- Deja que el contador crezca; no «perdones» tiradas de DDM. El miedo a detonar es el juego.
+- Haz **sensorial la saturación** de una veta de [hagstone](../hagstone/mineral.md): la llama azul, la leche cortada. Que los jugadores aprendan a leer el entorno.
+- Las [cicatrices](../hagstone/corrupcion.md) son **ganchos**, no castigos muertos: saca «Cuervos» cuando quieras anunciar su llegada, «La marca» cuando una bruja la reconozca. Una cicatriz usada en la ficción vale más que diez olvidadas en la ficha.
+
+## Mantener el tono: dark fantasy folk
+
+- Peligro real, pero **no gore ni nihilismo**: cuervos, promesas rotas, sombras, sal, nombres perdidos.
+- La magia es rara y temida; un conjuro debe sentirse como algo que no todo el mundo puede ni quiere hacer.
+- Los PNJ de la frontera son gente con problemas concretos (una deuda, un hijo desaparecido, una veta que alguien quiere), no proveedores de misiones.
+
+## Qué tiras tú (el director)
+
+- **Monstruos**: sus ataques, saves y pruebas, con el bono de su bloque convertido ([conversión](../conversion/conversion.md)).
+- **Pifias y caos**: la tabla de pifia en combate y la **tabla de caos** del [DDM](../magia/ddm.md) cuando detona.
+- **Nada más por los jugadores.** Su suerte, sus heridas y sus tiradas son suyas.
+
+## Preparar una sesión
+
+El método y la plantilla de sesión están en la skill `grimwild-director` (adaptables a Hagstone): recap, arcos activos, escena de apertura, 2–3 PNJ con deseo, 1–2 encuentros con su bloque convertido, un gancho por jugador, loot/handout y cierre. Guarda cada sesión en la carpeta de la campaña.

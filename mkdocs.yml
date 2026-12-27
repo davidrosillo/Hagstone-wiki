@@ -1,0 +1,75 @@
+site_name: Hagstone
+site_description: Reglamento de rol de dark fantasy de frontera.
+site_url: https://davidrosillo.github.io/hagstone-wiki/
+docs_dir: docs
+use_directory_urls: true
+
+theme:
+  name: material
+  language: es
+  palette:
+    scheme: slate
+    primary: black
+    accent: red
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+
+plugins:
+  - search:
+      lang: es
+
+nav:
+  - Inicio: index.md
+  - Núcleo:
+      - Cómo se juega: nucleo/como-se-juega.md
+      - Atributos: nucleo/atributos.md
+      - Pruebas y dificultad: nucleo/pruebas.md
+      - Habilidades: nucleo/habilidades.md
+      - Crear un personaje: nucleo/personaje.md
+      - Suerte (Luck): nucleo/luck.md
+      - Descansos: nucleo/descansos.md
+  - Combate:
+      - Reglas de combate: combate/combate.md
+      - Daño y heridas: combate/heridas.md
+      - Exploits: combate/exploits.md
+  - Magia:
+      - Lanzar conjuros: magia/magia.md
+      - Magia oscura y peligrosa (DDM): magia/ddm.md
+  - Hagstone (el mineral):
+      - Qué es: hagstone/mineral.md
+      - Reglas de la piedra: hagstone/reglas.md
+      - Corrupción y cicatrices: hagstone/corrupcion.md
+  - Personajes:
+      - Clases: clases/clases.md
+      - Rasgos únicos: avance/rasgos-unicos.md
+  - Avance:
+      - Subir de nivel: avance/avance.md
+  - Equipo:
+      - Equipo y dinero: equipo/equipo.md
+  - El director:
+      - Dirigir Hagstone: mesa/director.md
+      - Convertir módulos OSR: conversion/conversion.md
