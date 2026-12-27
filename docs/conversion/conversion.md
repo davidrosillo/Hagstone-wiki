@@ -29,7 +29,7 @@ Los módulos OSR expresan muchas probabilidades como «X-en-6» (forzar puertas,
 
 ## Habilidades especiales y tesoro
 
-- **Habilidad especial potente** de un monstruo (paraliza, drena, petrifica) → dala en un **ataque con éxito** o pídele al objetivo un **save** (d20 + atributo vs DC del monstruo). Si el original la ata a un número bajo, modela como «ocurre con un 18–20 natural del monstruo».
+- **Habilidad especial potente** de un monstruo (paraliza, drena, petrifica) → dala en un **ataque con éxito** o pídele al objetivo un **save** (d20 + modificador del atributo adecuado vs DC del monstruo). Si el original la ata a un número bajo, modela como «ocurre con un 18–20 natural del monstruo».
 - **Experiencia (XP)**: **ignórala**. En Hagstone [no se sube con XP](../avance/avance.md).
 - **Tesoro**: solo cuenta su **valor en oro y objetos**; el oro no da niveles. Convierte cualquier objeto mágico raro a algo del tono (muchas veces, una [hagstone](../hagstone/mineral.md)).
 

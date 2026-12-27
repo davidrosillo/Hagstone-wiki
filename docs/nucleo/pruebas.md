@@ -31,7 +31,7 @@ Subir de nivel te hace mejor **en todo**, no solo en combate. El bono por nivel 
 | 9–10 | +5 |
 | 11–12 | +6 |
 
-Esto hace que las DC altas sigan importando a nivel alto, en vez de volverse trámite. Un héroe de nivel 12 con un gran atributo (+4) tira a +10: la dificultad «difícil» (DC 20) aún le falla casi la mitad de las veces, y existe DC 25 para lo que de verdad es una proeza.
+Esto hace que las DC altas sigan importando a nivel alto, en vez de volverse trámite. Un héroe de nivel 12 con un buen atributo (+2) tira a +8: la dificultad «difícil» (DC 20) aún le falla más de la mitad de las veces, y existe DC 25 para lo que de verdad es una proeza.
 
 ## Ventaja y desventaja
 

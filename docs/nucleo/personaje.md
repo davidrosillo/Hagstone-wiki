@@ -8,13 +8,12 @@ Una frase: *«un cazador de la frontera que huyó de una deuda»*, *«una novici
 
 ## 2. Atributos
 
-Genera los siete [atributos](atributos.md):
+Reparte los siete [atributos](atributos.md) directamente como modificadores (no hay valores 3–18 que convertir):
 
-- **Un 15 fijo** donde quieras (tu atributo principal).
-- Los otros seis: **4d6 descartando el dado más bajo** cada uno, repartidos a gusto.
-- (Alternativa del director, buena para noveles: array fijo **15, 14, 13, 12, 10, 8**.)
+- **Array fijo**: **+2, +1, +1, +0, +0, +0, −1**, repartidos a gusto (el +2 en el atributo principal).
+- **Azar**: tira **1d6** por atributo y anota: 1 → −1 · 2–3 → +0 · 4–5 → +1 · 6 → +2.
 
-Anota el **modificador** de cada valor con la tabla de [atributos](atributos.md#del-atributo-al-modificador). Ese modificador es lo que usarás.
+Lo que escribes en la ficha es el modificador tal cual; al lado irá después el bono total de prueba (modificador + ½ nivel).
 
 ## 3. Clase
 

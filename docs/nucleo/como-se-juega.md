@@ -26,7 +26,7 @@ Es la misma escala de dificultad que usa Dungeons & Dragons 5ª edición: si alg
 
 ## Las tres piezas que modifican una tirada
 
-1. **Tu modificador de atributo** (de −4 a +4) — [atributos](atributos.md).
+1. **Tu modificador de atributo** (entre −2 y +4; al crear el personaje, de −1 a +2) — [atributos](atributos.md).
 2. **+½ de tu nivel**, redondeando hacia arriba — ya sumado en la ficha. Subir de nivel te hace mejor en todo.
 3. **Ventaja**, si una de tus **[habilidades](habilidades.md)** aplica a lo que haces: tiras **dos d20 y te quedas el mejor**. La desventaja (circunstancias malas) es al revés: dos d20, el peor.
 

@@ -2,6 +2,8 @@
 
 Cada personaje tiene **siete atributos** y, aparte, un recurso llamado **[Luck](luck.md)**.
 
+Un atributo **es** su modificador: un número pequeño, ya con su signo, que se escribe tal cual en la ficha. No hay valores 3–18 ni tabla de conversión; lo que ves es lo que sumas al d20.
+
 | Atributo | Abrev. | Mide |
 |---|---|---|
 | Fuerza | FUE | Cargar, forzar, golpear cuerpo a cuerpo |
@@ -12,33 +14,24 @@ Cada personaje tiene **siete atributos** y, aparte, un recurso llamado **[Luck](
 | Voluntad | VOL | Temple, resistir miedo y encantamientos |
 | Carisma | CAR | Convencer, mentir, mandar, caer bien |
 
-## Del atributo al modificador
+## Qué números se usan
 
-Lo que importa en mesa es el **modificador**, no el valor. El modificador se escribe en la ficha y es lo que sumas al d20.
+- Al crear el personaje, los atributos se mueven entre **−1 y +2** (lo habitual: uno o dos positivos, el resto a cero y alguno en contra).
+- El techo absoluto es **+4**; el suelo, **−2**. Subir de nivel no aumenta los atributos: solo bajan, por heridas o cicatrices.
+- Si un número te obliga a hacer cuentas raras, es que está mal: en la ficha va **el modificador** y, al lado, el **bono total de prueba** (modificador + ½ nivel) ya sumado.
 
-| Valor | Modificador |
-|---|---|
-| 3 | −4 |
-| 4–5 | −3 |
-| 6–7 | −2 |
-| 8–9 | −1 |
-| 10–11 | 0 |
-| 12–13 | +1 |
-| 14–15 | +2 |
-| 16–17 | +3 |
-| 18 | +4 |
-
-> **El jugador nunca calcula el modificador en mesa.** Se anota una vez al crear el personaje y queda escrito. En la ficha, junto a cada atributo, va el número que de verdad se usa.
+> **El jugador nunca calcula en mesa.** Los números se eligen y se suman una vez, al crear o al subir de nivel, y quedan escritos.
 
 ## Generar los atributos
 
-Al [crear un personaje](personaje.md):
+Al [crear un personaje](personaje.md), reparte estos modificadores entre los siete atributos como prefieras:
 
-1. **Un 15 fijo** que colocas donde quieras (el atributo principal de tu personaje).
-2. Los otros seis: tira **4d6 y descarta el dado más bajo** para cada uno, y repártelos como prefieras.
-3. Anota el modificador de cada valor usando la tabla de arriba.
+| Método | Reparto |
+|---|---|
+| **Array fijo** (recomendado) | **+2, +1, +1, +0, +0, +0, −1** |
+| **Azar** | Tira **1d6** por atributo: 1 → **−1** · 2–3 → **+0** · 4–5 → **+1** · 6 → **+2** |
 
-Opción del director (más previsible, buena para noveles): usar un **array fijo** — 15, 14, 13, 12, 10, 8 — repartido a gusto. Evita personajes tullidos por los dados en la primera partida.
+El **+2 del array** (o el +1 que más te guste del azar) va en el atributo principal de tu concepto: el guerrero en FUE, el pícaro en DES, el lanzador en INT o VOL. El **−1**, en lo que menos te pegue. Si tu concepto no admite ningún punto débil, el director puede perdonarte ese −1 a cambio de renunciar a un +0.
 
 ## Qué atributo usa cada cosa
 
