@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Hagstone">
+  <path fill="#d9ceb6" d="M29 4c2-1 5-1 7 0 5 1 10 3 14 7 4 3 6 7 8 12 2 6 3 12 1 18-2 6-5 11-10 14-5 3-11 4-17 5-5 0-10-1-14-4-5-3-8-8-11-13-2-5-3-10-2-15 1-6 4-11 8-15 5-4 10-6 16-9Z"/>
+  <path fill="#13100c" d="M29 18c7-1 13 4 14 11 1 8-4 14-11 15-8 1-14-5-14-12 0-8 4-13 11-14Z"/>
+  <path fill="none" stroke="#8f836a" stroke-width="1.5" stroke-linecap="round" d="M45 11c3 2 4 5 3 9M11 35c4 0 7 2 9 6M38 49c3 1 5 3 6 6"/>
+</svg>

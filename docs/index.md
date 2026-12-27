@@ -1,36 +1,75 @@
-# Hagstone
+<div class="hz-hero">
+  <div class="hz-hero__inner">
+    <span class="hz-hero__kicker">Reglamento de rol · borrador v0.3</span>
+    <h1 class="hz-hero__title">Hagstone</h1>
+    <p class="hz-hero__sub">Folk, hierro y una magia vieja que se paga cara.</p>
+  </div>
+</div>
 
-*Un juego de rol de dark fantasy de frontera: folk, hierro y una magia vieja que se paga cara.*
+<div class="hz-quote">
+Un juego de rol de dark fantasy de frontera para campañas de exploración y supervivencia. Un solo motor, dados que siempre se tiran al alza y un número ya escrito en la ficha: el jugador tira, suma y canta el total.
+</div>
 
-Hagstone es un reglamento ligero para campañas de exploración y supervivencia (estilo West Marches). Un motor único, dados que siempre se tiran al alza y un número ya escrito en la ficha: el jugador tira, suma y canta el total.
-
-> **Estado:** borrador vivo (v0.3). El reglamento está en desarrollo; las reglas marcadas *(abierto)* aún no están cerradas.
-
-## Qué necesitas para jugar
-- Un dado de veinte caras (d20) por persona, más los dados de daño habituales (d4–d12) y un d100 para la magia peligrosa.
-- Lápiz, papel o la hoja virtual.
-- Un director y de dos a cinco jugadores.
+<p>Hagstone se juega en los márgenes de un mundo cansado: landas brumosas, túmulos viejos, promesas rotas y una piedra con un agujero que mira al otro lado. Un reglamento ligero para campañas estilo <em>West Marches</em>, pensado para jugar en sesiones cortas y que cualquiera pueda leer una regla y aplicar.</p>
 
 ## Las tres cosas que definen el juego
+
 1. **Todo se tira al alza.** d20 + modificador contra una dificultad (DC). No hay tiradas «por debajo»: una sola dirección, siempre.
 2. **La magia es vieja y sucia.** Pocos conjuros, caros de lanzar; cada uno acerca el desastre. El mineral **hagstone** —la piedra bruja que da nombre al juego— permite forzar la magia, al precio de tu suerte y tu cordura.
 3. **Avanzas por jugar, no por matar.** No hay puntos de experiencia por combate: subes de nivel por expedición completada. El oro es oro, no es progreso.
 
+> **Estado:** borrador vivo. El reglamento está en desarrollo; las reglas marcadas *(abierto)* aún no están cerradas.
+
+## Mapa del reglamento
+
+<div class="hz-grid">
+<a class="hz-card" href="nucleo/como-se-juega/">
+  <span class="hz-card__title">Núcleo</span>
+  <span class="hz-card__desc">Cómo se juega, atributos, pruebas, habilidades, personaje, Luck y descansos.</span>
+</a>
+<a class="hz-card" href="combate/combate/">
+  <span class="hz-card__title">Combate</span>
+  <span class="hz-card__desc">Asaltos, ataque contra CA, crítico y pifia, heridas y exploits.</span>
+</a>
+<a class="hz-card" href="magia/magia/">
+  <span class="hz-card__title">Magia</span>
+  <span class="hz-card__desc">Lanzar conjuros y la magia oscura y peligrosa: el contador DDM.</span>
+</a>
+<a class="hz-card" href="hagstone/mineral/">
+  <span class="hz-card__title">Hagstone</span>
+  <span class="hz-card__desc">La piedra bruja: qué es, qué hace y qué cobra. Corrupción y cicatrices.</span>
+</a>
+<a class="hz-card" href="clases/clases/">
+  <span class="hz-card__title">Clases</span>
+  <span class="hz-card__desc">Los arquetipos de la frontera y sus rasgos únicos.</span>
+</a>
+<a class="hz-card" href="avance/avance/">
+  <span class="hz-card__title">Avance</span>
+  <span class="hz-card__desc">Subir de nivel por expedición, sin puntos de experiencia.</span>
+</a>
+<a class="hz-card" href="equipo/equipo/">
+  <span class="hz-card__title">Equipo</span>
+  <span class="hz-card__desc">Armas, armadura, dinero y lo que cuesta sobrevivir.</span>
+</a>
+<a class="hz-card" href="mesa/director/">
+  <span class="hz-card__title">El director</span>
+  <span class="hz-card__desc">Dirigir Hagstone y convertir módulos OSR sin reescribirlos.</span>
+</a>
+</div>
+
+## Qué necesitas para jugar
+
+- Un dado de veinte caras (d20) por persona, más los dados de daño habituales (d4–d12) y un d100 para la magia peligrosa.
+- Lápiz, papel o la hoja virtual.
+- Un director y de dos a cinco jugadores.
+
 ## Por dónde empezar
+
 - **[Cómo se juega](nucleo/como-se-juega.md)** — el motor en una página.
 - **[Pruebas y dificultad](nucleo/pruebas.md)** — d20 + modificador vs DC, ventaja, +½ nivel.
 - **[Crear un personaje](nucleo/personaje.md)** — atributos, habilidades, clase.
 - **[Suerte (Luck)](nucleo/luck.md)** — tu red de seguridad.
 
-## Mapa del reglamento
-- **Núcleo**: [cómo se juega](nucleo/como-se-juega.md) · [atributos](nucleo/atributos.md) · [pruebas](nucleo/pruebas.md) · [habilidades](nucleo/habilidades.md) · [personaje](nucleo/personaje.md) · [Luck](nucleo/luck.md) · [descansos](nucleo/descansos.md)
-- **Combate**: [reglas de combate](combate/combate.md) · [daño y heridas](combate/heridas.md) · [exploits](combate/exploits.md)
-- **Magia**: [lanzar conjuros](magia/magia.md) · [magia oscura y peligrosa (DDM)](magia/ddm.md)
-- **Hagstone (el mineral)**: [qué es](hagstone/mineral.md) · [reglas de la piedra](hagstone/reglas.md) · [corrupción y cicatrices](hagstone/corrupcion.md)
-- **Personajes**: [clases](clases/clases.md) · [rasgos únicos](avance/rasgos-unicos.md)
-- **Avance**: [subir de nivel](avance/avance.md)
-- **Equipo**: [equipo y dinero](equipo/equipo.md)
-- **El director**: [dirigir Hagstone](mesa/director.md) · [convertir módulos OSR](conversion/conversion.md)
-
 ---
+
 *Hagstone usa como base [Low Fantasy Gaming](https://lowfantasygaming.com/) (Stephen J. Grodzicki) y toma la resolución al alza de Shadowdark. Este reglamento es material derivado de uso doméstico para la mesa de David Rosillo; no es un producto a la venta.*
