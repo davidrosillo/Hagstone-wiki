@@ -1,0 +1,30 @@
+name: Diagnóstico de configuración de Pages
+on:
+  push:
+    paths:
+      - '.github/workflows/diag-pages.yml'
+
+permissions:
+  pages: read
+  contents: write
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Consultar configuración de Pages
+        run: |
+          code=$(curl -s -o pages.json -w '%{http_code}' \
+            -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/pages")
+          echo "HTTP $code" > pages-status.txt
+          cat pages-status.txt pages.json
+      - name: Publicar resultado en el repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pages.json pages-status.txt
+          git commit -m "diag: configuración de Pages" || true
+          git push
