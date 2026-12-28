@@ -76,6 +76,8 @@ Si tienes un enemigo en cuerpo a cuerpo contigo, tus ataques a distancia tienen 
 | **Envenenado** | Un dado de desventaja en ataque y pruebas físico-competitivas según el veneno. |
 | **Inconsciente** | No actúas, no oyes; los ataques contra ti tienen un dado de ventaja y los cuerpo a cuerpo que aciertan van directos a PG. |
 
+Son **condiciones leves** las cinco que se quitan con un [respiro](../nucleo/descansos.md): **aturdido, cegado, derribado, apresado y asustado**. **Inconsciente** pide despertar o curación; **envenenado** pide antídoto o lo que diga el veneno; y las heridas de la [tabla de heridas](heridas.md#tabla-de-heridas-d12) tienen su propia vía.
+
 Las condiciones duran lo que diga su fuente (un conjuro, un veneno, un asalto) o hasta que alguien gaste una acción en quitarlas (lavar ojos, levantar a un aliado, etc.).
 
 ## Maniobras sueltas

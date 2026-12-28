@@ -83,8 +83,10 @@ La **CA** no suma el modificador de DES: es la tabla y los bonos de armadura, y 
 | Símbolo sagrado o muérdago | 1 gp |
 | Laúd u otro instrumento | 10 gp |
 | Libro de conjuros | 15 gp |
-| **Remedio de boticario** (recupera 2d6 de Aguante; también estabiliza) | 25 gp |
+| **Remedio de boticario** (2d6 de Aguante y 1 PG; administrado, estabiliza sin tirada) | 25 gp |
 | **Antídoto** (cura un veneno común) | 20 gp |
+
+- Los **vendajes** sirven para estabilizar a un herido: con ellos, cualquiera tira en normal; sin ellos, con desventaja. Ver [Estabilizar y curar](../combate/heridas.md#estabilizar-y-curar).
 
 ## Servicios y monturas
 
@@ -98,6 +100,8 @@ La **CA** no suma el modificador de DES: es la tabla y los bonos de armadura, y 
 | Mercenario o aliado (por día) | 5 gp |
 | Barca a través del río | 1–5 gp |
 | Estancia en el refugio entre expediciones | 5 gp |
+
+La **estancia en el refugio** (y cualquier cama que se pague) es el precio de tener dónde descansar: precio narrativo, sin regla aparte. Si el grupo se cuenta con medios propios, no se paga.
 
 ## Precios de frontera
 

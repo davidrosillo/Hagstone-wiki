@@ -39,13 +39,13 @@ Todos reciben el **equipo de aventurero** de serie; el paquete inicial de su cla
 
 | Dado de aguante | Clases | Aguante a nivel 1 | PG iniciales |
 |---|---|---|---|
-| d4 | Mago | 4 + CON/VOL | 6 + CON |
-| d6 | Bardo, Pícaro | 6 + CON/VOL | 7 + CON |
-| d8 | Clérigo, Druida, Explorador | 8 + CON/VOL | 8 + CON |
-| d10 | Caballero, Guerrero | 10 + CON/VOL | 9 + CON |
-| d12 | Bárbaro | 12 + CON/VOL | 10 + CON |
+| d4 | Mago | 4 + CON + VOL | 6 + CON |
+| d6 | Bardo, Pícaro | 6 + CON + VOL | 7 + CON |
+| d8 | Clérigo, Druida, Explorador | 8 + CON + VOL | 8 + CON |
+| d10 | Caballero, Guerrero | 10 + CON + VOL | 9 + CON |
+| d12 | Bárbaro | 12 + CON + VOL | 10 + CON |
 
-- **Cada nivel**: +1 dado de aguante de tu clase (tirado o media, lo que fije el grupo) + el mayor de **CON o VOL** al Aguante.
+- **Cada nivel**: +1 dado de aguante de tu clase (tirado dos veces y te quedas el mayor) + **CON + VOL** al Aguante.
 - **PG**: **no suben con el nivel como norma**: los iniciales de tu clase + CON. Excepción: **Guerrero, Bárbaro y Caballero** ganan **+1 PG + tu modificador de CON** en los niveles **5 y 9** (ver cada clase). Si cambia tu CON (rasgo único o herida), cambian también los PG.
 - Reglas completas de daño: **[Daño y heridas](../combate/heridas.md)**.
 

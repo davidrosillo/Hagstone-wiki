@@ -25,7 +25,7 @@ En Hagstone **no hay puntos de experiencia** y **no se sube de nivel matando**. 
 | 11 | +6 | 11 | — | — | — | — |
 | 12 | +6 | 12 | — | +1 | — | 4.º |
 
-- **Dados de aguante**: cada nivel suma **1 dado de aguante** de tu clase (tirado o media, lo que fije el grupo) **+ el mayor de CON o VOL** al Aguante.
+- **Dados de aguante**: cada nivel suma **1 dado de aguante** de tu clase (tirado **dos veces** y te quedas el mayor) **+ CON + VOL** al Aguante.
 - **Pruebas**: el [bono de prueba](../nucleo/pruebas.md) sube con el nivel: +1 en 1–2, +2 en 3–4, +3 en 5–6, +4 en 7–8, +5 en 9–10, +6 en 11–12. Es automático; reescribe los bonos de la ficha.
 - **Ataque**: sube cuando lo marque la tabla de tu [clase](../clases/clases.md).
 - **Conjuros**: los nuevos salen de la tabla de tu clase, si lanzas.
@@ -47,6 +47,6 @@ El tesoro no compra nivel; compra la próxima expedición.
 
 ## Al subir de nivel, reescribe la ficha
 
-Sube tu Aguante (dado de aguante + CON/VOL), actualiza el bono de ataque, reescribe los **bonos de prueba** con el nuevo ½ nivel y, si toca, elige tu **habilidad nueva** (4, 8, 12), apunta **conjuros nuevos** y negocia tu **[rasgo único](rasgos-unicos.md)** con el director (3/6/9/12). Una vez hecho, en mesa solo se lee.
+Sube tu Aguante (dado de aguante tirado dos veces, te quedas el mayor, + CON + VOL), actualiza el bono de ataque, reescribe los **bonos de prueba** con el nuevo ½ nivel y, si toca, elige tu **habilidad nueva** (4, 8, 12), apunta **conjuros nuevos** y negocia tu **[rasgo único](rasgos-unicos.md)** con el director (3/6/9/12). Una vez hecho, en mesa solo se lee.
 
 Cómo se recuperan Aguante y PG entre expediciones: **[Descansos](../nucleo/descansos.md)**.

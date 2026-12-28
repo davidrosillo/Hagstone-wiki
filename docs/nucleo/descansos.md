@@ -4,27 +4,35 @@ Recuperarse exige tiempo y seguridad. Hay tres grados de descanso.
 
 | Descanso | Dura | Dónde | Recuperas |
 |---|---|---|---|
-| **Respiro** | ~1 hora | Cualquier sitio razonablemente tranquilo | Recobras el aliento: quitas condiciones leves y efectos de «un asalto». Poco más. |
-| **Descanso corto** | Una noche completa | Un campamento, una posada, un refugio | Recuperas **Aguante** gastando dados de aguante (ver abajo). No recupera PG ni Suerte. |
-| **Descanso largo** | Varios días | Un lugar **seguro**: un pueblo, una fortaleza aliada | Todo lo del corto + **PG al máximo** + recuperas **1 punto de [Suerte](suerte.md)** gastado + **reinicia el contador de [magia peligrosa](../magia/mop.md)**. |
+| **Respiro** | ~1 hora | Cualquier sitio tranquilo | **1d6 de Aguante** y se quitan las [condiciones leves](../combate/combate.md#condiciones) |
+| **Descanso corto** | Una noche | Un campamento, una posada, un refugio | Gastas **dados de aguante**: por cada uno, tu dado de clase + CON + VOL |
+| **Descanso largo** | Varios días | Un lugar **seguro**: un pueblo, una fortaleza aliada, un refugio | Todos los dados de aguante, **1 punto de [Suerte](suerte.md)** gastada, el contador de [MOP](../magia/mop.md) a 0, los conjuros por día, y **PG hasta la mitad de tu máximo** |
 
-## Recuperar Aguante y PG
+## Respiro
 
-En un **descanso corto** (una noche), cada personaje puede gastar **dados de aguante** para recuperar **Aguante**: tira el dado de aguante de su clase, suma el mayor de sus modificadores de **CON o VOL** y recupera esos puntos. Tienes tantos dados de aguante como tu nivel; se reponen **todos** en un descanso largo (que además te deja el Aguante al máximo).
+Una hora sin peligro: recuperas **1d6 de Aguante** y se quitan las **condiciones leves**. Lo que lo limita es el tiempo: no gasta dados de aguante.
 
-Los **PG** no se tocan en un descanso corto: solo se recuperan con un **descanso largo**, magia o remedios.
+## Descanso corto
 
-En un **respiro** (1 hora) puedes recuperar **1d4 de Aguante** si hay al menos una hora sin peligro; una vez entre descansos.
+Una noche sin interrupciones en un sitio tranquilo. Gastas los **dados de aguante** que quieras: por cada uno tiras el dado de aguante de tu clase y sumas tus modificadores de **CON y VOL**. Un dado gastado no vuelve hasta el [descanso largo](#descanso-largo).
 
-Los descansos **largo** exigen un lugar seguro: pueblo, fortaleza aliada o refugio; el **corto**, cualquier sitio razonablemente tranquilo (una noche). Si el sitio no es seguro, no cuenta como descanso.
+Cabe un descanso corto por noche, sin tope mientras haya noches.
 
-## Qué exige cada descanso
+## Descanso largo
 
-- **Respiro**: una hora sin peligro. No cura PG ni devuelve Suerte.
-- **Corto**: una noche en un campamento, posada o refugio, sin interrupciones. Solo recupera Aguante con dados.
-- **Largo**: varios días en un lugar **seguro**: pueblo, fortaleza aliada o refugio permanente. El único que cura PG, devuelve Suerte y limpia el MOP.
+Varios días en un lugar **seguro**.
+
+- Se reponen **todos** los dados de aguante y el Aguante queda al máximo.
+- Recuperas **1 punto de [Suerte](suerte.md)** gastado, hasta el máximo de 3.
+- El contador de **[magia peligrosa (MOP)](../magia/mop.md)** vuelve a «solo 20» y se renuevan los conjuros por día.
+- Los **PG** suben hasta la **mitad de tu máximo** (redondeando hacia arriba); si ya tienes más de esa mitad, se quedan como están.
+
+## La estancia
+
+Para descansar hace falta tener dónde: la **estancia en el refugio** (5 gp) es el precio de poder dormir allí. Es precio narrativo, sin regla aparte; ver [Equipo y dinero](../equipo/equipo.md#servicios-y-monturas).
 
 ## Interacción con la magia y la hagstone
 
 - El contador de **[magia peligrosa (MOP)](../magia/mop.md)** solo se reinicia con un **descanso largo**. Lanzar mucho sin volver a casa es acumular riesgo.
-- La **[corrupción de la hagstone](../hagstone/corrupcion.md)** (Suerte quemada y cicatrices) **no** se cura con descanso: necesita su propia vía.
+- La **[corrupción de la hagstone](../hagstone/corrupcion.md)** (Suerte quemada y cicatrices) no se cura con descanso: necesita su propia vía.
+- Dormir a oscuras no cuenta como descanso solo para quien tiene la cicatriz **Peso en la mirada** (ver [Corrupción](../hagstone/corrupcion.md)).

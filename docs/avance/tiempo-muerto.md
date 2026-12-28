@@ -10,7 +10,7 @@ Entre una expedición y la siguiente cada personaje tiene **una acción de tiemp
 | **Encargar** | Un objeto poco común (cota, placas, arma rara) | Mitad del precio por adelantado; llega a la siguiente expedición |
 | **Investigar** | Un rumor concreto y verdadero sobre un lugar, una persona o una cosa | 10 gp |
 | **Peregrinar** | Recuperar **1 punto de [Suerte](../nucleo/suerte.md) quemada** | El precio que fije el director en la campaña |
-| **Reposo** | Un [descanso largo](../nucleo/descansos.md): PG al máximo, 1 Suerte gastada y el MOP a 0 | Gratis |
+| **Reposo** | Un [descanso largo](../nucleo/descansos.md) con cuidados: **PG al máximo** y se tratan las heridas de la [tabla de heridas](../combate/heridas.md#tabla-de-heridas-d12) | El de la estancia (5 gp) o el techo que se use; gratis si el grupo se cuenta con medios propios |
 | **[Juerga](juerga.md)** | Salir de juerga por el refugio | Tira 1d100: lo que diga la fila |
 
 Los remedios, el equipo y los servicios (posada, herrero, mercader) se pagan aparte, cuando se quieran: ver [Equipo y dinero](../equipo/equipo.md).
