@@ -16,11 +16,11 @@ En Hagstone **no hay puntos de experiencia** y **no se sube de nivel matando**. 
 | 2 | +1 | 2 | — | — | — | — |
 | 3 | +2 | 3 | — | — | — | 1.º |
 | 4 | +2 | 4 | — | +1 | — | — |
-| 5 | +3 | 5 | **+1** | — | Nivel 5 | — |
+| 5 | +3 | 5 | **+1+CON**† | — | Nivel 5 | — |
 | 6 | +3 | 6 | — | — | — | 2.º |
 | 7 | +4 | 7 | — | — | — | — |
 | 8 | +4 | 8 | — | +1 | — | — |
-| 9 | +5 | 9 | **+1** | — | Nivel 9 | 3.º |
+| 9 | +5 | 9 | **+1+CON**† | — | Nivel 9 | 3.º |
 | 10 | +5 | 10 | — | — | — | — |
 | 11 | +6 | 11 | — | — | — | — |
 | 12 | +6 | 12 | — | +1 | — | 4.º |
@@ -29,7 +29,7 @@ En Hagstone **no hay puntos de experiencia** y **no se sube de nivel matando**. 
 - **Pruebas**: el [bono de prueba](../nucleo/pruebas.md) sube con el nivel: +1 en 1–2, +2 en 3–4, +3 en 5–6, +4 en 7–8, +5 en 9–10, +6 en 11–12. Es automático; reescribe los bonos de la ficha.
 - **Ataque**: sube cuando lo marque la tabla de tu [clase](../clases/clases.md).
 - **Conjuros**: los nuevos salen de la tabla de tu clase, si lanzas.
-- **PG**: no suben con el nivel como norma general: los iniciales de tu clase + CON, más **+1 PG en los niveles 5 y 9**, y nada más. Si cambia tu CON (rasgo único o herida), cambian también los PG.
+- **PG**: no suben con el nivel como norma general: los iniciales de tu clase + CON. Excepción (†): **Guerrero, Bárbaro y Caballero** ganan **+1 PG y tu modificador de CON** en los niveles **5 y 9**; las demás clases, nada. Si cambia tu CON (rasgo único o herida), cambian también los PG.
 - **Habilidad nueva**: en los niveles **4, 8 y 12** eliges una habilidad más de la lista, a tu gusto. Además se pueden entrenar habilidades en el [tiempo muerto](tiempo-muerto.md).
 - **[Rasgo único](rasgos-unicos.md)**: en los niveles **3, 6, 9 y 12**.
 

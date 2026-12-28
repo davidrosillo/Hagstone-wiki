@@ -46,7 +46,7 @@ Todos reciben el **equipo de aventurero** de serie; el paquete inicial de su cla
 | d12 | Bárbaro | 12 + CON/VOL | 8 + CON |
 
 - **Cada nivel**: +1 dado de aguante de tu clase (tirado o media, lo que fije el grupo) + el mayor de **CON o VOL** al Aguante.
-- **PG**: **no suben con el nivel como norma**, salvo **+1 PG en los niveles 5 y 9** (y nada más). Si cambia tu CON (rasgo único o herida), cambian también los PG.
+- **PG**: **no suben con el nivel como norma**: los iniciales de tu clase + CON. Excepción: **Guerrero, Bárbaro y Caballero** ganan **+1 PG + tu modificador de CON** en los niveles **5 y 9** (ver cada clase). Si cambia tu CON (rasgo único o herida), cambian también los PG.
 - Reglas completas de daño: **[Daño y heridas](../combate/heridas.md)**.
 
 ---
@@ -57,6 +57,7 @@ Todos reciben el **equipo de aventurero** de serie; el paquete inicial de su cla
 
 - **Nivel 1 — Furia**: una vez por combate, como acción gratuita, entras en furia hasta que caes o el combate acaba: **un dado de ventaja en ataques cuerpo a cuerpo** y **+2 al daño**; los ataques contra ti tienen **un dado de ventaja**.
 - **Nivel 9 — Indomable**: un dado de ventaja en las tiradas de salvación de CON y VOL.
+- **PG extra**: en los niveles **5 y 9**, ganas **+1 PG y tu modificador de CON**.
 
 **Equipo inicial**: hacha de guerra **o** hacha a dos manos, armadura de cuero, daga, lanza; bolsa 20 gp (7 con el hacha a dos manos) ([detalle](../equipo/equipo.md#equipo-inicial)).
 
@@ -78,6 +79,7 @@ Todos reciben el **equipo de aventurero** de serie; el paquete inicial de su cla
 - **Nivel 1 — Montado**: mientras combates montado, un dado de ventaja en ataques contra enemigos a pie. Tu caballo tiene CA 12, 6 PG, ataque +2, daño d6; si cae, lo pierdes hasta el próximo descanso largo.
 - **Nivel 5 — Escudo del grupo**: cuando un aliado adyacente es atacado, puedes interponerte: el ataque se resuelve contra tu CA.
 - **Nivel 9 — Nombre que pesa**: una vez por expedición, un PNJ razonable te concede un favor pequeño por tu reputación.
+- **PG extra**: en los niveles **5 y 9**, ganas **+1 PG y tu modificador de CON**.
 
 **Equipo inicial**: espada larga, escudo, armadura de cuero, lanza; bolsa 12 gp. El caballo es parte del rasgo **Montado** ([detalle](../equipo/equipo.md#equipo-inicial)).
 
@@ -117,6 +119,7 @@ Todos reciben el **equipo de aventurero** de serie; el paquete inicial de su cla
 - **Nivel 1 — Maestría marcial**: cuando resuelves una [proeza](../combate/proezas.md) mayor, si ganas la tirada enfrentada el efecto se aplica **y además** infliges el daño de tu arma.
 - **Nivel 5 — Segundo aliento**: una vez entre descansos, como acción, recuperas **1d10 + tu nivel** de Aguante.
 - **Nivel 9 — Inquebrantable**: cuando un crítico te dejaría a 0 PG, gastas 1 punto de [Suerte](../nucleo/suerte.md) y te quedas a 1 PG.
+- **PG extra**: en los niveles **5 y 9**, ganas **+1 PG y tu modificador de CON**.
 
 **Equipo inicial**: espada larga **o** hacha de guerra, escudo, armadura de cuero, lanza, daga; bolsa 10 gp ([detalle](../equipo/equipo.md#equipo-inicial)).
 
