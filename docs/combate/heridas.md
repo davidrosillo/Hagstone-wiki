@@ -16,7 +16,7 @@ Es la reserva grande, la que crece con cada nivel. Representa reflejos, aguante 
 
 ### Puntos de golpe (PG)
 
-Es la reserva pequeña y casi fija: tu carne. Poca, y crece muy despacio.
+Es la reserva pequeña y casi fija: tu carne. Poca, y no crece con el nivel.
 
 | Dado de aguante de la clase | Clases | AG a nivel 1 | PG iniciales |
 |---|---|---|---|
@@ -26,7 +26,7 @@ Es la reserva pequeña y casi fija: tu carne. Poca, y crece muy despacio.
 | d10 | Caballero, Guerrero | 10 + CON/VOL | **7 + CON** |
 | d12 | Bárbaro | 12 + CON/VOL | **8 + CON** |
 
-- Al subir de nivel **no** ganas PG corrientes: solo **+1 PG a niveles 5 y 9**. A nivel 12 un personaje tiene entre 5 y 10 PG.
+- Al subir de nivel **no** ganas PG: quedan los iniciales de tu clase + tu CON. Solo cambian si cambia tu CON (por un [rasgo único](../avance/rasgos-unicos.md) o la secuela de una herida).
 - Solo se recuperan con un **[descanso largo](../nucleo/descansos.md)**, magia o remedios. Un descanso corto no toca los PG.
 - Las cicatrices y secuelas de la tabla de heridas no se curan descansando.
 

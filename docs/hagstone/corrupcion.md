@@ -6,7 +6,7 @@ Mirar demasiado al otro lado, o abusar del polvo, deja **marca**: un punto de Su
 
 Cuando algo «te ve mirar» (fallas la VOL DC 15 al [mirar por el agujero](reglas.md#2-mirar-a-traves-del-agujero), o la ficción lo dicta), recibes una **marca de corrupción**, que son dos cosas a la vez:
 
-1. **Suerte quemada**: pierdes **1 punto de [Suerte](../nucleo/suerte.md) de forma permanente**. Tu máximo baja (de 3 a 2, y así). No vuelve al reiniciar la sesión ni con un descanso normal.
+1. **Suerte quemada**: pierdes **1 punto de [Suerte](../nucleo/suerte.md) de forma permanente**. Tu máximo baja (de 3 a 2, y así). No vuelve al empezar otra expedición ni con un descanso normal.
 2. **Una cicatriz**: tiras (o eliges) en la **tabla d20** de abajo y la anotas en la ficha como una frase. El director la usa como gancho, un dado de desventaja puntual o impedimento narrativo cuando encaje.
 
 **Recuperar una marca** no es trivial: exige una peregrinación a un lugar sagrado, un pacto con algo del otro lado o el precio que fije el director en la campaña. Una cicatriz deja efecto permanente salvo que esa vía diga lo contrario; la Suerte quemada vuelve con la misma vía.
@@ -32,7 +32,7 @@ Tira o elige. Si repites una que ya tienes, tira otra.
 | 13 | **Mano fría** | Tus manos siempre están frías: recelo de animales y niños. |
 | 14 | **Cuervos** | Te siguen; donde llegas, hay cuervos: delatan tu llegada. |
 | 15 | **La marca** | Palabras viejas alrededor del tobillo; nadie sabe leerlas, las brujas sí. |
-| 16 | **Mala ronda** | Una vez por sesión, el director puede darte una pifia (1 natural). |
+| 16 | **Mala ronda** | Una vez por expedición, el director puede darte una pifia (1 natural). |
 | 17 | **El hambre** | El doble de raciones; la comida te sabe a poco. |
 | 18 | **Sin reflejo** | No apareces en espejos ni en agua quieta; los animales no te miran. |
 | 19 | **Voz ajena** | Hablas dormido en otra lengua; quien duerma cerca, oye secretos. |

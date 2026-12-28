@@ -97,7 +97,7 @@ La **CA** no suma el modificador de DES: es la tabla y los bonos de armadura, y 
 | Guía local (por día) | 2 gp |
 | Mercenario o aliado (por día) | 5 gp |
 | Barca a través del río | 1–5 gp |
-| Alquiler de habitación en el refugio (por caso) | 5 gp/día |
+| Estancia en el refugio entre expediciones | 5 gp |
 
 ## Precios de frontera
 

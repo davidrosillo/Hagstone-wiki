@@ -34,7 +34,7 @@ En cualquier tirada con **d20 + modificador**, un **20 natural** es crítico y u
 
 El juego está pensado para campañas de exploración por expediciones:
 
-- **Cada sesión puede cerrarse en sí misma**: salir de un lugar seguro, cumplir un objetivo, volver. Es la forma más fácil de jugar en sesiones cortas o espaciadas.
+- **Cada expedición puede cerrarse en sí misma**: salir de un lugar seguro, cumplir un objetivo, volver. Es la forma más fácil de jugar en sesiones cortas o espaciadas.
 - **El [descanso largo](../nucleo/descansos.md) exige un lugar seguro**: de ahí la tensión de «¿seguimos o volvemos?».
 - **Un nivel por expedición** ([avance](../avance/avance.md)): el progreso se ve sin llevar cuentas.
 - Con **menos de cuatro jugadores**, recorta los encuentros o usa esbirros: ver [Convertir módulos](../conversion/conversion.md#ajuste-para-grupo-pequeno).

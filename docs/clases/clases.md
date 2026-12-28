@@ -46,7 +46,7 @@ Todos reciben el **equipo de aventurero** de serie; el paquete inicial de su cla
 | d12 | Bárbaro | 12 + CON/VOL | 8 + CON |
 
 - **Cada nivel**: +1 dado de aguante de tu clase (tirado o media, lo que fije el grupo) + el mayor de **CON o VOL** al Aguante.
-- **PG**: +1 en los niveles **5 y 9**, y nada más.
+- **PG**: los iniciales, y **no suben con el nivel**: solo cambian si cambia tu CON.
 - Reglas completas de daño: **[Daño y heridas](../combate/heridas.md)**.
 
 ---
@@ -66,7 +66,7 @@ Todos reciben el **equipo de aventurero** de serie; el paquete inicial de su cla
 
 - **Nivel 1 — Inspirar**: como acción, una vez entre descansos, das un dado de ventaja a un aliado a quien puedas ver oír en su siguiente tirada.
 - **Nivel 5 — Burla mordaz**: como proeza menor, además de atacar, eliges a un enemigo que te oiga: tirada enfrentada de CAR; si ganas, tiene un dado de desventaja en su próximo ataque.
-- **Nivel 9 — Coro**: una vez por sesión, das un dado de ventaja a todo el grupo en su siguiente tirada.
+- **Nivel 9 — Coro**: una vez por expedición, das un dado de ventaja a todo el grupo en su siguiente tirada.
 
 **Equipo inicial**: espada corta, armadura de cuero, laúd, daga; bolsa 21 gp ([detalle](../equipo/equipo.md#equipo-inicial)).
 
@@ -77,7 +77,7 @@ Todos reciben el **equipo de aventurero** de serie; el paquete inicial de su cla
 - **Nivel 1 — Nombre y blasón**: tienes posición, tierras o crédito en el refugio. Un dado de ventaja en CAR para tratar con señores, guardias y autoridades.
 - **Nivel 1 — Montado**: mientras combates montado, un dado de ventaja en ataques contra enemigos a pie. Tu caballo tiene CA 12, 6 PG, ataque +2, daño d6; si cae, lo pierdes hasta el próximo descanso largo.
 - **Nivel 5 — Escudo del grupo**: cuando un aliado adyacente es atacado, puedes interponerte: el ataque se resuelve contra tu CA.
-- **Nivel 9 — Nombre que pesa**: una vez por sesión, un PNJ razonable te concede un favor pequeño por tu reputación.
+- **Nivel 9 — Nombre que pesa**: una vez por expedición, un PNJ razonable te concede un favor pequeño por tu reputación.
 
 **Equipo inicial**: espada larga, escudo, armadura de cuero, lanza; bolsa 12 gp. El caballo es parte del rasgo **Montado** ([detalle](../equipo/equipo.md#equipo-inicial)).
 
@@ -87,7 +87,7 @@ Todos reciben el **equipo de aventurero** de serie; el paquete inicial de su cla
 
 - **Nivel 1 — Imponer manos**: una vez entre descansos, como acción, tocas a un aliado y le recuperas **1d8 + ½ nivel** (redondeando arriba) de Aguante. Si está a 0 PG, lo estabilizas y lo dejas a 1 PG.
 - **Nivel 5 — Luz que escuece**: +1d8 de daño contra no-muertos y horrores, con armas y conjuros.
-- **Nivel 9 — Intercesión**: una vez por sesión, cuando un aliado que ves cae a 0 PG, se queda a 1 PG en su lugar.
+- **Nivel 9 — Intercesión**: una vez por expedición, cuando un aliado que ves cae a 0 PG, se queda a 1 PG en su lugar.
 
 **Equipo inicial**: maza, escudo, armadura de cuero, daga, símbolo sagrado; bolsa 22 gp ([detalle](../equipo/equipo.md#equipo-inicial)).
 

@@ -4,10 +4,10 @@ La suerte es tu red de seguridad contra una mala racha de dados. No es un atribu
 
 ## Lo esencial
 
-- Empiezas **cada sesión con 3 puntos de Suerte**.
+- Empiezas **cada expedición con 3 puntos de Suerte**.
 - **Gastar 1 de Suerte**: repites una tirada que acabas de hacer (la tuya). Tienes que quedarte con el segundo resultado, aunque sea peor. Si ese segundo resultado es un **20 natural**, es crítico; si es un **1 natural**, es pifia.
-- Se **reinicia a 3 al empezar cada sesión**: no se acumula de una sesión a otra.
-- Un **[descanso largo](descansos.md)** (varios días en lugar seguro) devuelve **1 punto** gastado, hasta el máximo de 3 de esa sesión.
+- Se **reinicia a 3 al empezar cada expedición**: no se acumula de una a otra.
+- Un **[descanso largo](descansos.md)** (varios días en lugar seguro) devuelve **1 punto** gastado, hasta el máximo de 3 de esa expedición.
 
 ## Qué puedes hacer con un punto
 
@@ -18,4 +18,4 @@ No se gasta Suerte por otros ni se «presta». Cada personaje administra el suyo
 
 ## Suerte quemada
 
-La **[corrupción de la hagstone](../hagstone/corrupcion.md)** puede **quemar** un punto de Suerte: lo pierdes de forma permanente, no vuelve ni al reiniciar la sesión ni con un descanso. Tu máximo baja de 3 a 2 (y así sucesivamente). La Suerte quemada **no vuelve** con descanso ni al reiniciar sesión: se recupera con una peregrinación, un pacto con algo del otro lado o el precio que fije el director en la campaña.
+La **[corrupción de la hagstone](../hagstone/corrupcion.md)** puede **quemar** un punto de Suerte: lo pierdes de forma permanente, no vuelve ni al empezar otra expedición ni con un descanso. Tu máximo baja de 3 a 2 (y así sucesivamente). La Suerte quemada **no vuelve** con descanso ni al empezar otra expedición: se recupera con una peregrinación (ver [tiempo muerto](../avance/tiempo-muerto.md)), un pacto con algo del otro lado o el precio que fije el director en la campaña.

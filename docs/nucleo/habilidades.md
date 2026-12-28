@@ -1,10 +1,11 @@
 # Habilidades
 
-Una habilidad es algo que tu personaje sabe hacer de oficio. Sirve para dos cosas: te da **un dado de ventaja** cuando aplica y abre las **tiradas con habilidad entrenada**.
+Una habilidad es algo que tu personaje sabe hacer de oficio. Sirve para dos cosas: te da **un dado de ventaja** cuando aplica (**dos** si eres **Experto**) y abre las **tiradas con habilidad entrenada**.
 
 ## Qué te da una habilidad
 
 - **Un dado de ventaja.** Cuando intentas algo que una de tus habilidades cubre, declaras la habilidad y tiras con **un dado de ventaja** (1d6 de más, ver [Pruebas y dificultad](pruebas.md#dados-de-ventaja-y-desventaja)). Se acumula con las demás fuentes: ayuda, equipo, posición.
+- **Dos dados de ventaja si eres Experto** en ella.
 - **Las tiradas con habilidad entrenada** que correspondan a esa habilidad.
 
 ## Tiradas con habilidad entrenada
@@ -16,7 +17,7 @@ Algunas tareas exigen una técnica o un saber que no salen de la intuición: lee
 - Quien la tiene tira con su dado de ventaja, como en cualquier prueba con habilidad.
 - Quien no la tiene no tira: la tarea le queda fuera de alcance.
 
-No hay grados ni especialidades: o tienes la habilidad o no. Sin la habilidad que toca, todo lo demás se tira normal: no estás impedido, solo no eres especialista.
+No hay más grados que **Experto**: una habilidad se tiene o no se tiene, y quien se entrena a Experto en una que ya tiene tira **dos dados de ventaja** en vez de uno (cómo, en [Tiempo muerto](../avance/tiempo-muerto.md#entrenar)). Sin la habilidad que toca, todo lo demás se tira normal: no estás impedido, solo no eres especialista.
 
 ## Lista de habilidades
 
@@ -59,6 +60,8 @@ Al [crear el personaje](personaje.md), elige **3 habilidades** a tu gusto. Adem�
 | **Guerrero** | Atletismo |
 | **Mago** | Arcano, Historia |
 | **Pícaro** | Sigilo, Juego de manos, Engaño |
+
+Además, **al subir de nivel ganas una habilidad nueva en los niveles 4, 8 y 12** (a tu gusto, de la lista), y se puede **entrenar** una en el [tiempo muerto](../avance/tiempo-muerto.md#entrenar). El techo es la lista entera: 17.
 
 ## Idiomas
 

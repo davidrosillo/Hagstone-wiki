@@ -18,7 +18,7 @@ Un juego de rol de fantasía oscura de frontera para campañas de exploración y
 2. **La magia es vieja y sucia.** Pocos conjuros, caros de lanzar; cada uno acerca el desastre. El mineral **hagstone** —la piedra bruja que da nombre al juego— permite forzar la magia, al precio de tu suerte y tu cordura.
 3. **Avanzas por jugar, no por matar.** No hay puntos de experiencia por combate: subes de nivel por expedición completada. El oro es oro, no es progreso.
 
-> **Estado:** reglamento de mesa completo (v0.4) con la revisión v0.5 en curso. Se revisa y se ajusta jugando.
+> **Estado:** reglamento de mesa completo (v0.5 en curso: núcleo y avance revisados). Se revisa y se ajusta jugando.
 
 ## Mapa del reglamento
 
@@ -45,7 +45,7 @@ Un juego de rol de fantasía oscura de frontera para campañas de exploración y
 </a>
 <a class="hz-card" href="avance/avance/">
   <span class="hz-card__title">Avance</span>
-  <span class="hz-card__desc">Subir de nivel por expedición, sin puntos de experiencia.</span>
+  <span class="hz-card__desc">Subir de nivel por expedición, tiempo muerto y la juerga.</span>
 </a>
 <a class="hz-card" href="equipo/equipo/">
   <span class="hz-card__title">Equipo</span>

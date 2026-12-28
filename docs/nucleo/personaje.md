@@ -39,7 +39,7 @@ Elige **3 [habilidades](habilidades.md)** a tu gusto y suma las **imprescindible
 - **CA**: 10 + bonos de armadura y escudo que lleves.
 - **Bono de ataque**: el de tu clase.
 - **Bono de pruebas**: para cada atributo, anota **modificador + ½ nivel** ya sumado (a nivel 1, +1). Esto es lo que cantas al tirar; no lo recalcules en mesa.
-- **Suerte**: **3** (se reinicia a 3 al empezar cada sesión).
+- **Suerte**: **3** (se reinicia a 3 al empezar cada expedición).
 
 ## 5. Equipo
 

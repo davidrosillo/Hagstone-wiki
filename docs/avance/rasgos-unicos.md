@@ -13,17 +13,23 @@ No hay lista cerrada. En el nivel que toca, **el jugador propone un rasgo** que 
 El director equilibra con tres preguntas:
 
 1. **¿Qué permite hacer?** Cuanto más poderoso, mayor el coste o la restricción.
-2. **¿Cada cuánto?** Una vez por combate, por escena, por día, por sesión; o siempre con un límite.
+2. **¿Cada cuánto?** Una vez por combate, por escena, por expedición; o siempre con un límite.
 3. **¿Qué cuesta?** Gastar [Suerte](../nucleo/suerte.md), arriesgar una tirada, un recurso, un dado de desventaja asociado, un disparador narrativo.
 
-La regla de oro: un rasgo único debe **abrir juego nuevo**, no solo sumar un número. «Golpeo más fuerte» es aburrido; «puedo hablar con los cuervos que me siguen» o «una vez por combate, mi finta cuenta como proeza mayor sin gastar la acción» abren decisiones.
+### Límites
+
+- **Atributos**: un rasgo puede dar **+1 a un atributo**, una sola vez en toda la carrera (ningún atributo sube dos veces por rasgos) y nunca por encima del techo **+4** de la ficha. Si el +1 va a CON, sube también los PG. Fuera de eso, los atributos no suben por nivel.
+- **Nada permanente**: ningún rasgo da bonos fijos a tiradas, a la CA ni a los dados de daño. Las ventajas son situacionales o gastan algo.
+- **Todo lo demás, con uso y coste**: una vez por combate, por expedición o por día; siempre con un límite o un disparador; y a menudo con un precio.
+- **Abre juego nuevo**: un rasgo debe dejarte hacer algo que antes no podías o cambiar cómo resuelves. La pregunta útil: ¿lo usarías para tomar una decisión distinta? «Golpeo más fuerte» no es un rasgo; «puedo hablar con los cuervos que me siguen» o «una vez por combate, mi finta cuenta como proeza mayor sin gastar la acción» sí.
 
 ## Ejemplos por tipo de personaje
 
-- **Marcial**: *Doble filo* — una vez por combate, haces un [proeza](../combate/proezas.md) mayor sin renunciar a tu ataque. · *Pared* — cuando defiendes a un aliado adyacente, este gana tu CA.
-- **Pícaro / explorador**: *Sombra larga* — en penumbra, tu primer ataque de la escena tiene un dado de ventaja. · *Lengua de camino* — entiendes cualquier lengua hablada, pero no la escribes.
-- **Lanzador**: *Mano firme* — una vez por sesión, ignoras una tirada de [MOP](../magia/mop.md). · *Grabador* — puedes sellar un conjuro conocido en una [hagstone](../hagstone/reglas.md) para lanzarlo más tarde sin memorizarlo*.
-- **Social**: *Nombre que pesa* — una vez por sesión, un PNJ razonable te concede un favor pequeño por tu reputación. · *Juramento* — si empeñas tu palabra en voz alta, ganas un dado de ventaja en todo lo que la cumpla, y una cicatriz si la rompes.
+- **Marcial**: *Doble filo* — una vez por combate, haces una [proeza](../combate/proezas.md) mayor sin renunciar a tu ataque. · *Pared* — cuando defiendes a un aliado adyacente, este gana tu CA.
+- **Pícaro / explorador**: *Puñal en la sombra* — una vez por combate, si atacas a alguien que no te ha visto, el ataque impacta sin tirada. · *Lengua de camino* — entiendes cualquier lengua hablada, pero no la escribes.
+- **Lanzador**: *Mano firme* — una vez por expedición, ignoras una tirada de [MOP](../magia/mop.md). · *Oído de veta* — con solo tocar una [hagstone](../hagstone/mineral.md) sabes si está intacta, agrietada o viciada.
+- **Social**: *Nombre que pesa* — una vez por expedición, un PNJ razonable te concede un favor pequeño por tu reputación. · *Juramento* — si empeñas tu palabra en voz alta, ganas un dado de ventaja en todo lo que la cumpla, y una cicatriz si la rompes.
+- **De atributo**: *Cuerpo curtido* — +1 a CON (una sola vez; los PG suben con ella).
 
 ## Relación con la hagstone
 
