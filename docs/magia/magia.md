@@ -9,7 +9,7 @@ Las clases lanzadoras (ver **[Clases](../clases/clases.md)**) conocen una **list
 ## Cómo se lanza
 
 1. Declaras el conjuro y a qué/quién afecta.
-2. Si el conjuro **ataca** o exige acierto, se resuelve con el motor normal: prueba o ataque contra DC/CA. Si pide que la víctima resista, esta hace un **tirada de resistencia** (d20 + modificador del atributo adecuado vs DC del conjuro).
+2. Si el conjuro **ataca** o exige acierto, se resuelve con el motor normal: prueba o ataque contra DC/CA. Si pide que la víctima resista, esta hace una **tirada de salvación** (d20 + modificador del atributo adecuado vs DC del conjuro).
 3. **Después de lanzar**, tiras por la **[magia oscura y peligrosa (MOP)](mop.md)**: la cuenta que acerca el desastre. Este paso es obligatorio y es el precio real de cada hechizo.
 
 ## El precio: el contador MOP

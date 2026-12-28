@@ -13,7 +13,7 @@ Es sencillo a propósito: tres rescates por sesión, siempre la misma mecánica,
 
 ## Qué puedes hacer con un punto
 
-- **Repetir una tirada propia** que acaba de salir (prueba, ataque, resistencia). Una vez por tirada.
+- **Repetir una tirada propia** que acaba de salir (prueba, ataque, tirada de salvación). Una vez por tirada.
 - El director puede permitir gastar 1 Suerte para **convertir un fallo por muy poco** (fallaste por 1 o 2) en un éxito justo, si la ficción lo admite.
 
 No se gasta Suerte por otros ni se «presta». Cada personaje administra el suyo.

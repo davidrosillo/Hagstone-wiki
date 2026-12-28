@@ -10,7 +10,7 @@ Describe la frontera, sé honesto con las consecuencias, y **pon la DC en voz al
 
 1. **La ficción manda.** Si una regla choca con lo que es obviamente verdad en la escena, gana la ficción. Haz un *ruling* rápido y sigue; ya lo revisarás después.
 2. **Di la dificultad antes de la tirada.** El jugador debe saber contra qué tira. Nada de DC secretas salvo que ocultarla sea el punto (una cerradura cuya dificultad no se ve).
-3. **No tires por los jugadores.** Ellos tiran sus pruebas, ataques y resistencias. Tú pones la DC, narras el resultado y manejas a los monstruos.
+3. **No tires por los jugadores.** Ellos tiran sus pruebas, ataques y tiradas de salvación. Tú pones la DC, narras el resultado y manejas a los monstruos.
 
 ## Fijar la DC
 
@@ -43,7 +43,7 @@ La [magia](../magia/magia.md) y el [MOP](../magia/mop.md) están para que lanzar
 
 ## Qué tiras tú (el director)
 
-- **Monstruos**: sus ataques, resistencias y pruebas, con el bono de su bloque convertido ([conversión](../conversion/conversion.md)).
+- **Monstruos**: sus ataques, tiradas de salvación y pruebas, con el bono de su bloque convertido ([conversión](../conversion/conversion.md)).
 - **Pifias y caos**: la tabla de pifia en combate y la **tabla de caos** del [MOP](../magia/mop.md) cuando detona.
 - **Nada más por los jugadores.** Su suerte, sus heridas y sus tiradas son suyas.
 
