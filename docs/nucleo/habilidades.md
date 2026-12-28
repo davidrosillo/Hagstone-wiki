@@ -18,20 +18,20 @@ Son 15. El atributo entre paréntesis es el más habitual, pero manda la ficció
 | Habilidad | Atributo típico | Cubre |
 |---|---|---|
 | **Acrobacias** | DES | Trepar, saltar, equilibrio, caídas, soltarse de ataduras |
-| **Trato con bestias** | PER / CAR | Calmar, montar, adiestrar, leer a un animal |
-| **Boticario** | INT | Venenos, antídotos, remedios, identificar plantas |
+| **Alerta** | PER | Notar emboscadas, detalles, lo que está fuera de lugar |
 | **Arcano** | INT | Reconocer magia, runas, criaturas mágicas, rituales |
 | **Atletismo** | FUE | Forzar, cargar, nadar, aguante físico |
+| **Boticario** | INT | Venenos, antídotos, remedios, identificar plantas |
 | **Engaño** | CAR | Mentir, disfrazarse, fingir, hacer trampas |
-| **Alerta** | PER | Notar emboscadas, detalles, lo que está fuera de lugar |
 | **Indagar** | INT / CAR | Sonsacar, investigar, atar cabos, buscar en archivos |
-| **Saber** | INT | Historia, geografía, heráldica, cultura, idiomas |
-| **Perspicacia** | PER | Leer intenciones, detectar mentiras, intuir el ánimo |
-| **Liderazgo** | CAR | Mandar, inspirar, mantener la calma de otros |
-| **Persuasión** | CAR | Convencer de buena fe, negociar, seducir |
 | **Juego de manos** | DES | Robar, ocultar objetos, trucos, forzar cerraduras finas |
+| **Liderazgo** | CAR | Mandar, inspirar, mantener la calma de otros |
+| **Perspicacia** | PER | Leer intenciones, detectar mentiras, intuir el ánimo |
+| **Persuasión** | CAR | Convencer de buena fe, negociar, seducir |
+| **Saber** | INT | Historia, geografía, heráldica, cultura, idiomas |
 | **Sigilo** | DES | Moverse sin ser visto ni oído, esconderse, seguir a alguien |
 | **Supervivencia** | PER | Rastrear, orientarse, cazar, acampar, leer el tiempo |
+| **Trato con bestias** | PER / CAR | Calmar, montar, adiestrar, leer a un animal |
 
 ## Elegir habilidades
 
