@@ -2,7 +2,7 @@
 
 > *«No es erosión. Cada agujero es un ojo, o una herida. Los sabios aún discuten cuál de las dos.»*
 
-La hagstone (piedra bruja) es el mineral que da nombre al juego y el objeto mágico que vertebra la campaña. No es un sistema de magia aparte: es la llave que permite **forzar** la magia del mundo, siempre a un precio.
+La hagstone (piedra bruja) es el mineral que da nombre al juego y el objeto mágico que vertebra el juego. No es un sistema de magia aparte: es la llave que permite **forzar** la magia del mundo, siempre a un precio.
 
 ## Qué es
 
@@ -16,14 +16,6 @@ El agujero es, según quién lo cuente, el punto por donde «sale» la magia acu
 - **Alquimistas y sabios**, que la muelen en polvo o la estudian.
 - **Prestamistas y contrabandistas**, porque es el objeto mágico «barato» que todos quieren y pocos tienen.
 - **Las hadas la temen y la aborrecen**; los no-muertos recelan de ella.
-
-## En la frontera
-
-En la campaña (los alrededores de Brandonsford):
-
-- La **Bruja del Bosque** lleva una colgada al cuello.
-- La vieja **alquimista del pueblo** compra todas las que lleguen.
-- Hay una **veta bajo el túmulo de Sir Brandon**, y el dragón duerme donde duerme en parte porque su aliento corrompe la tierra y la cuaja en hagstone.
 
 ## Precio orientativo
 

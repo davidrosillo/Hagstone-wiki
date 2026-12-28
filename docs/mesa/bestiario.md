@@ -51,4 +51,4 @@
 
 ---
 
-*Cada campaña añade sus propios bichos en la carpeta de la campaña. Lo que no esté aquí, se improvisa con un bloque parecido y se apunta.*
+*Lo que no esté aquí se improvisa con un bloque parecido y se anota en las notas de la campaña.*

@@ -1,6 +1,6 @@
 # Dirigir Hagstone
 
-Guía para el director: fijar dificultades, llevar el ritmo de la campaña y mantener el tono de la frontera.
+Guía para el director: fijar dificultades, llevar el ritmo de la campaña y mantener el tono.
 
 ## Tu trabajo en una frase
 
@@ -18,14 +18,14 @@ Usa la [escala de dificultad](../nucleo/pruebas.md): **10 fácil, 15 normal, 20 
 
 **No multipliques tiradas.** Una acción, una tirada. Si el grupo entero quiere trepar, tira el peor (o el mejor ayuda al resto con ventaja), no cinco veces.
 
-## El ritmo de las marcas del oeste
+## Ritmo de campaña: expediciones
 
-La campaña es de exploración con **sesión mensual** y grupo pequeño:
+El juego está pensado para campañas de exploración por expediciones:
 
-- **Cada sesión es autosuficiente**: salir del hub, una expedición, volver. Que se pueda cerrar en ~4 horas.
-- **El [descanso largo](../nucleo/descansos.md) exige volver al hub**: eso crea la tensión de «¿seguimos o volvemos?».
-- **Un nivel por expedición** ([avance](../avance/avance.md)): el progreso es visible sin llevar cuentas entre sesiones.
-- Ajusta siempre los módulos a **3 jugadores**: ver [Convertir módulos](../conversion/conversion.md).
+- **Cada sesión puede cerrarse en sí misma**: salir de un lugar seguro, cumplir un objetivo, volver. Es la forma más fácil de jugar en sesiones cortas o espaciadas.
+- **El [descanso largo](../nucleo/descansos.md) exige un lugar seguro**: de ahí la tensión de «¿seguimos o volvemos?».
+- **Un nivel por expedición** ([avance](../avance/avance.md)): el progreso se ve sin llevar cuentas.
+- Con **menos de cuatro jugadores**, recorta los encuentros o usa esbirros: ver [Convertir módulos](../conversion/conversion.md#ajuste-para-grupo-pequeno).
 
 ## La magia como amenaza, no como grifo
 
@@ -45,11 +45,11 @@ La [magia](../magia/magia.md) y el [MOP](../magia/mop.md) están para que lanzar
 
 - **Monstruos**: sus ataques, tiradas de salvación y pruebas, con el bono de su bloque convertido ([conversión](../conversion/conversion.md)).
 - **Pifias y caos**: la tabla de pifia en combate y la **tabla de caos** del [MOP](../magia/mop.md) cuando detona.
-- **Nada más por los jugadores.** Su suerte, sus heridas y sus tiradas son suyas.
+- **Nada más por los jugadores.** Su Suerte, sus heridas y sus tiradas son suyas.
 
 ## Preparar una sesión
 
-Una sesión de 4 horas se prepara con esto, en una página:
+Una sesión se prepara con esto, en una página:
 
 1. **Recapitulación** de 3 líneas de lo anterior.
 2. **Ganchos abiertos**: qué dejó el grupo a medias (un favor, una deuda, una puerta sin abrir).
@@ -58,4 +58,4 @@ Una sesión de 4 horas se prepara con esto, en una página:
 5. **1–2 encuentros**: bloque de los bichos ya convertido (ver [Bestiario](bestiario.md) y [Convertir módulos](../conversion/conversion.md)).
 6. **Un gancho por jugador**: algo que le toque de cerca (su cicatriz, su deuda, su enemigo).
 7. **Tesoro o hallazgo**: qué pueden sacar de ahí (oro, una hagstone, una promesa).
-8. **Cierre**: cómo se vuelve al refugio, y qué ha cambiado.
+8. **Cierre**: cómo se vuelve a un lugar seguro, y qué ha cambiado.

@@ -10,7 +10,7 @@
 Un juego de rol de fantasía oscura de frontera para campañas de exploración y supervivencia. Un solo motor, dados que siempre se tiran al alza y un número ya escrito en la ficha: el jugador tira, suma y canta el total.
 </div>
 
-<p>Hagstone se juega en los márgenes de un mundo cansado: landas brumosas, túmulos viejos, promesas rotas y una piedra con un agujero que mira al otro lado. Un reglamento ligero para campañas estilo <em>marcas del oeste</em>, pensado para jugar en sesiones cortas y que cualquiera pueda leer una regla y aplicar.</p>
+<p>Hagstone se juega en los márgenes de un mundo cansado: landas brumosas, túmulos viejos, promesas rotas y una piedra con un agujero que mira al otro lado. Un reglamento ligero para campañas de exploración y supervivencia, pensado para jugar en sesiones cortas y que cualquiera pueda leer una regla y aplicar.</p>
 
 ## Las tres cosas que definen el juego
 
@@ -80,4 +80,4 @@ Un juego de rol de fantasía oscura de frontera para campañas de exploración y
 
 ---
 
-*Hagstone es un reglamento casero, de uso doméstico, para la mesa de David Rosillo; no es un producto a la venta.*
+*Hagstone es un reglamento casero, de uso doméstico; no es un producto a la venta.*

@@ -33,17 +33,17 @@ Los módulos expresan muchas probabilidades como «X-en-6» (forzar puertas, oí
 
 ## Hordas y grupos grandes
 
-Los módulos tiran «1d8 bandidos» o «2d6 kobolds». Con un grupo de **3 jugadores** eso machaca. Dos soluciones:
+Los módulos tiran «1d8 bandidos» o «2d6 trasgos». Con un grupo de **3 o 4 jugadores** eso puede machacar. Dos soluciones:
 
 1. **Recortar el número** al **65–75 %** del original (redondeando a la baja): «2d6 orcos» → un grupo de 3–4.
 2. **Regla de esbirros**: los secuaces sin nombre tienen **1 pg** y caen con cualquier golpe que acierte; atacan en grupo. Útil para que una horda dé sensación de horda sin alargar el combate.
 
 ## Ajuste para grupo pequeño
 
-Con **3 jugadores fijos** (y uno ocasional), por defecto:
+Con grupos pequeños (3–4 PJ), por defecto:
 
 - Enemigos al **65–75 %** del recuento del módulo.
-- Un **PNJ aliado o mercenario** (~5 gp/día) disponible en el hub para los sitios duros, que los jugadores pueden contratar.
+- Un **PNJ aliado o mercenario** (~5 gp/día) disponible en el lugar seguro para los sitios duros, que los jugadores pueden contratar.
 - Los módulos asumen 4–8 PJ; no los corras «a pelo» con 3 o será una carnicería.
 
 ## Flujo de trabajo del director
