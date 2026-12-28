@@ -40,6 +40,6 @@ Precios de frontera: sube todo un 20–50 % lejos de los pueblos, y baja en una 
 
 ## Luz y carga: sin minijuego
 
-Hagstone **descarta el contador de antorchas en tiempo real** de Shadowdark. La luz y los suministros se gestionan por sentido común y por ficción: si os adentráis sin luz ni comida, el director lo hace pesar en la narración y en pruebas de CON, pero no hay cuenta atrás de turnos ni registro de aceite al minuto. Igual con la carga: llevar demasiado da **desventaja en pruebas físicas** y punto, sin tabla de kilos.
+Hagstone no lleva contador de antorchas ni de raciones en tiempo real. La luz y los suministros se gestionan por sentido común y por ficción: si os adentráis sin luz ni comida, el director lo hace pesar en la narración y en pruebas de CON, pero no hay cuenta atrás de turnos ni registro de aceite al minuto. Igual con la carga: llevar demasiado da **desventaja en pruebas físicas** y punto, sin tabla de kilos.
 
 > Nota de diseño: se quitó el *gimmick* de las antorchas porque añade contabilidad sin aportar tensión real a una mesa mensual de noveles. La frontera ya es dura por los [descansos](../nucleo/descansos.md) y la [magia](../magia/mop.md).

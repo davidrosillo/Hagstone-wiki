@@ -72,4 +72,4 @@ Un juego de rol de fantasía oscura de frontera para campañas de exploración y
 
 ---
 
-*Hagstone usa como base [Low Fantasy Gaming](https://lowfantasygaming.com/) (Stephen J. Grodzicki) y toma la resolución al alza de Shadowdark. Este reglamento es material derivado de uso doméstico para la mesa de David Rosillo; no es un producto a la venta.*
+*Hagstone es un reglamento casero, de uso doméstico, para la mesa de David Rosillo; no es un producto a la venta.*

@@ -4,7 +4,7 @@ La magia en Hagstone es **escasa, vieja y peligrosa**. Pocos lanzadores, pocos c
 
 ## Quién lanza
 
-Las clases lanzadoras (ver **[Clases](../clases/clases.md)**) conocen una **lista de conjuros por nivel**, heredada de Low Fantasy Gaming (magia vanciana: aprendes conjuros concretos, no «puntos de maná»). Qué conjuros conoces y cuántos por día sale de tu clase y nivel.
+Las clases lanzadoras (ver **[Clases](../clases/clases.md)**) conocen una **lista de conjuros por nivel** (magia vanciana: aprendes conjuros concretos, no «puntos de maná»). Qué conjuros conoces y cuántos por día sale de tu clase y nivel.
 
 ## Cómo se lanza
 
@@ -31,4 +31,4 @@ La magia divina (clérigos) y la natural (druidas) **también** tiran MOP: en es
 
 ## Nota de diseño
 
-El MOP está **invertido** respecto al original de Low Fantasy Gaming (allí se tiraba por lo bajo) para que, como todo en Hagstone, la magia peligrosa también se resuelva **al alza**: cuanto más alto el d20, peor. Una sola dirección en toda la mesa.
+Como todo en Hagstone, la magia peligrosa también se resuelve **al alza**: cuanto más alto el d20, peor. Una sola dirección en toda la mesa.

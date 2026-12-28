@@ -8,7 +8,7 @@ Lo que pasa al llegar a 0 PG es lo que hace a Hagstone un juego de frontera: **a
 
 ### Aguante (AG)
 
-Es la reserva grande, la que crece como los pg de D&D. Representa reflejos, aguante y esa suerte que hace que un hachazo te roce en vez de abrirte.
+Es la reserva grande, la que crece con cada nivel. Representa reflejos, aguante y esa suerte que hace que un hachazo te roce en vez de abrirte.
 
 - **A nivel 1**: dado de aguante máximo de tu clase + el mayor de tus modificadores de **CON o VOL**.
 - **Cada nivel**: suma **+1 dado de aguante** de tu clase (tirado o media, lo que decida el grupo) + el mayor de **CON o VOL**.
@@ -44,7 +44,7 @@ Es la reserva pequeña y casi fija: tu carne. Poca, y crece muy despacio.
 
 Cuando llegas a 0 PG quedas **fuera de combate** y **gravemente herido**. En vez de morir sin más, tiras en la **tabla de heridas** (d12): el resultado va de «un susto y una cicatriz» a «esto te va a matar si nadie actúa ya».
 
-> *(Abierto: la tabla de heridas definitiva se cierra con la de Low Fantasy Gaming adaptada. Borrador funcional abajo.)*
+> *(Abierto: la tabla de heridas definitiva aún está por cerrar. Borrador funcional abajo.)*
 
 ### Tabla de heridas (borrador, d12)
 

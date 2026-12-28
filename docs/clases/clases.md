@@ -1,6 +1,6 @@
 # Clases
 
-Hagstone usa las **clases de Low Fantasy Gaming Deluxe**: arquetipos reconocibles de fantasía de frontera, sin sobrecarga de subclases. Cada clase aporta su **dado de aguante** (el dado que usas para el Aguante y los dados que gastas al descansar), su bono de ataque por nivel, sus competencias y, para los lanzadores, su lista de conjuros. El dado de aguante también marca tus PG iniciales (d4 → 4, d6 → 5, d8 → 6, d10 → 7, d12 → 8, más CON): ver **[Daño y heridas](../combate/heridas.md)**.
+Hagstone usa **nueve clases**: arquetipos reconocibles de fantasía de frontera, sin sobrecarga de subclases. Cada clase aporta su **dado de aguante** (el dado que usas para el Aguante y los dados que gastas al descansar), su bono de ataque por nivel, sus competencias y, para los lanzadores, su lista de conjuros. El dado de aguante también marca tus PG iniciales (d4 → 4, d6 → 5, d8 → 6, d10 → 7, d12 → 8, más CON): ver **[Daño y heridas](../combate/heridas.md)**.
 
 > *(Abierto: las fichas completas de cada clase —progresión nivel a nivel, conjuros, equipo inicial— se detallan en una página por clase a medida que se preparen para la campaña. Esta página es el índice y el resumen.)*
 
@@ -25,11 +25,11 @@ Las clases lanzadoras (Clérigo, Mago, Druida, y las menores Explorador/Bardo) *
 1. **Clase**: el chasis (pg, ataque, magia, competencias).
 2. **Atributos y modificadores**: [cómo de bueno eres en cada cosa](../nucleo/atributos.md).
 3. **Tres [habilidades](../nucleo/habilidades.md)** (cuatro algunas clases): dónde tienes ventaja.
-4. **[Rasgos únicos](../avance/rasgos-unicos.md)** en los niveles 3, 6, 9 y 12: lo que te hace irrepetible. Es la pieza más querida del motor LFG.
+4. **[Rasgos únicos](../avance/rasgos-unicos.md)** en los niveles 3, 6, 9 y 12: lo que te hace irrepetible. Es, en la mesa, la pieza que más ilusión despierta.
 
 ## Clases prestadas de otros juegos
 
-*(Abierto.)* Shadowdark y otros OSR traen clases que podrían convertirse a Hagstone (son chasis simples: dado de aguante + un par de rasgos). Si en la campaña hace falta una, se adapta puntualmente; no están en el núcleo todavía.
+*(Abierto.)* Si la campaña pide una clase que no está en el núcleo, se adapta puntualmente (son chasis simples: dado de aguante + un par de rasgos); las de fuera no están en el núcleo todavía.
 
 ## Crear el personaje
 

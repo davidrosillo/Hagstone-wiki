@@ -1,6 +1,6 @@
 # Dirigir Hagstone
 
-Guía para el director. Si vienes de D&D o del OSR, ya sabes casi todo: aquí van las diferencias que importan y cómo mantener el tono.
+Guía para el director. Si ya has dirigido juegos de la vieja escuela, casi todo te sonará: aquí van las diferencias que importan y cómo mantener el tono.
 
 ## Tu trabajo en una frase
 
@@ -14,7 +14,7 @@ Describe la frontera, sé honesto con las consecuencias, y **pon la DC en voz al
 
 ## Fijar la DC
 
-Usa la escala de [5e](../nucleo/pruebas.md): **10 fácil, 15 normal, 20 difícil, 25 muy difícil, 30 casi imposible**. Ante la duda, 15. Recuerda que los personajes suman su bono (modificador + ½ nivel), así que una DC 15 a nivel 5 ya no es lo que era a nivel 1: eso es el progreso funcionando, no un error.
+Usa la [escala de dificultad](../nucleo/pruebas.md): **10 fácil, 15 normal, 20 difícil, 25 muy difícil, 30 casi imposible**. Ante la duda, 15. Recuerda que los personajes suman su bono (modificador + ½ nivel), así que una DC 15 a nivel 5 ya no es lo que era a nivel 1: eso es el progreso funcionando, no un error.
 
 **No multipliques tiradas.** Una acción, una tirada. Si el grupo entero quiere trepar, tira el peor (o el mejor ayuda al resto con ventaja), no cinco veces.
 

@@ -22,7 +22,7 @@ Esto vale para **todo**: trepar un muro, resistir un veneno, acertar con la espa
 | Muy difícil | 25 |
 | Casi imposible | 30 |
 
-Es la misma escala de dificultad que usa Dungeons & Dragons 5ª edición: si alguien viene de ahí, no hay nada que reaprender. Detalle y probabilidades en **[Pruebas y dificultad](pruebas.md)**.
+Es una escala de diez en diez y fácil de recordar: 10 fácil, 15 normal, 20 difícil… Detalle y probabilidades en **[Pruebas y dificultad](pruebas.md)**.
 
 ## Las tres piezas que modifican una tirada
 

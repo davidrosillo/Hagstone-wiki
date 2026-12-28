@@ -1,6 +1,6 @@
 # Convertir módulos OSR
 
-Hagstone está hecho para correr módulos de la familia OSR / B-X (Old-School Essentials, B/X, Basic Fantasy) **sin reescribirlos**. La campaña usa *El Wyrm Negro de Brandonsford*, y la conversión vale igual para *The Evils of Illmire*, *Nightmare Over Ragged Hollow* y similares.
+Hagstone está hecho para correr módulos de la vieja escuela (OSR) **sin reescribirlos**: la campaña actual y cualquier módulo de la misma familia.
 
 La idea: los bloques de monstruo OSR traen casi todo lo que necesitas; solo hay que **traducir cuatro campos**.
 
@@ -10,7 +10,7 @@ La idea: los bloques de monstruo OSR traen casi todo lo que necesitas; solo hay 
 |---|---|
 | **CA ascendente** [entre corchetes] | **CA tal cual**. Es la misma escala. Si solo da CA descendente, CA Hagstone ≈ 19 − (CA descendente). |
 | **Dados de Golpe (HD)** | **Puntos de golpe**: d8 por HD (media 4–5 por dado, o tirada). Un monstruo de 3 HD ≈ 14 pg. |
-| **THAC0 / ataque [+X]** | **Bono de ataque = +X** (el bono que OSE ya pone entre corchetes). Si solo hay THAC0: bono ≈ 20 − THAC0. |
+| **THAC0 / ataque [+X]** | **Bono de ataque = +X** (el bono que el módulo suele traer entre corchetes). Si solo hay THAC0: bono ≈ 20 − THAC0. |
 | **Tiradas de salvación** (Sv D14, W15…) | **d20 + 0 vs DC 15** por defecto. Jefe: +2 al dado o DC 12. Resistencia fácil del original: DC 12. |
 
 ## Pruebas «X-en-6» → DC

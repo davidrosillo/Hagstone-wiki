@@ -24,4 +24,4 @@ La **[corrupción de la hagstone](../hagstone/corrupcion.md)** puede **quemar** 
 
 ## Nota de diseño
 
-La Suerte sustituye por completo el viejo «tirar por debajo de la Suerte» de Low Fantasy Gaming: aquí nunca se tira *por debajo* de nada. La suerte solo se gasta.
+Aquí nunca se tira *por debajo* de nada: la Suerte no se tira, solo se gasta.

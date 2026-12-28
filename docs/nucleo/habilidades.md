@@ -2,7 +2,7 @@
 
 Las habilidades **no suman un número** ni cambian qué atributo se usa. Una habilidad que aplica a lo que haces te da **[ventaja](pruebas.md#ventaja-y-desventaja)**: tiras dos d20 y te quedas con el mejor.
 
-Es deliberado: con el +½ nivel que ya sube los totales de todos, un bono fijo adicional por habilidad dispararía los números. La ventaja te hace más **fiable** sin inflar la cuenta, y es el mismo «ventaja» que los jugadores de 5e ya conocen.
+Es deliberado: con el +½ nivel que ya sube los totales de todos, un bono fijo adicional por habilidad dispararía los números. La ventaja te hace más **fiable** sin inflar la cuenta, y la ventaja es una regla que cualquiera capta en diez segundos.
 
 ## Cómo funcionan
 
@@ -13,7 +13,7 @@ Es deliberado: con el +½ nivel que ya sube los totales de todos, un bono fijo a
 
 ## Lista de habilidades
 
-Son 15, heredadas de Low Fantasy Gaming. El atributo entre paréntesis es el más habitual, pero manda la ficción.
+Son 15. El atributo entre paréntesis es el más habitual, pero manda la ficción.
 
 | Habilidad | Atributo típico | Cubre |
 |---|---|---|

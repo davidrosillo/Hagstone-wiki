@@ -1,6 +1,6 @@
 # Magia oscura y peligrosa (MOP)
 
-*MOP = Magia Oscura y Peligrosa.* (En LFG se llama *Dark & Dangerous Magic*: el mismo contador, aquí resuelto al alza.) Es el precio de cada conjuro: una cuenta que crece y que, tarde o temprano, hace que la magia se tuerza. 
+*MOP = Magia Oscura y Peligrosa.* Es el precio de cada conjuro: una cuenta que crece y que, tarde o temprano, hace que la magia se tuerza. 
 
 ## El contador
 
@@ -22,9 +22,9 @@ El rango sigue creciendo mientras no descanses largo. Lanzar mucho sin volver a 
 
 ## Qué pasa al detonar
 
-Si el d20 cae **dentro del rango**, la magia se tuerce: tiras en la **tabla de caos mágico** (d100, heredada de LFG) y aplicas el resultado. Van de lo molesto (chispas, un olor a azufre, la vela se apaga) a lo grave (el conjuro afecta a quien no debía, una criatura cruza, el lanzador queda marcado).
+Si el d20 cae **dentro del rango**, la magia se tuerce: tiras en la **tabla de caos mágico** (d100) y aplicas el resultado. Van de lo molesto (chispas, un olor a azufre, la vela se apaga) a lo grave (el conjuro afecta a quien no debía, una criatura cruza, el lanzador queda marcado).
 
-> *(Abierto: la tabla d100 de caos se adapta de la de Low Fantasy Gaming; se incluirá entera en una página aparte cuando se cierre.)*
+> *(Abierto: la tabla d100 de caos se cerrará y se incluirá entera en una página aparte.)*
 
 **Al detonar, el contador se reinicia** a «solo 20»: la tormenta ha descargado.
 

@@ -1,6 +1,6 @@
 # Rasgos únicos
 
-Los **rasgos únicos** (Unique Features) son lo que hace que no haya dos personajes iguales, aunque compartan clase. Son la pieza más querida del motor de Low Fantasy Gaming, y en Hagstone se conservan **intactas**.
+Los **rasgos únicos** son lo que hace que no haya dos personajes iguales, aunque compartan clase. Son la pieza más personal de la ficha y se conservan **intactas**.
 
 ## Cuándo se ganan
 

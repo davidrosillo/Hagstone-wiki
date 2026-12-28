@@ -6,7 +6,7 @@ Cuando el resultado de una acción está en duda y hay algo en juego, se hace un
 
 Todo ese bono ya está escrito en la ficha. El jugador tira, suma, canta el total. Si iguala o supera la DC que el director anunció, lo consigue.
 
-## La escala de dificultad (idéntica a D&D 5e)
+## La escala de dificultad
 
 | Dificultad | DC | Cuándo |
 |---|---|---|
@@ -16,7 +16,7 @@ Todo ese bono ya está escrito en la ficha. El jugador tira, suma, canta el tota
 | Muy difícil | 25 | Al límite de lo humano |
 | Casi imposible | 30 | Hazaña legendaria |
 
-Se usa la escala de 5e a propósito: los jugadores que vienen de ahí ya la tienen interiorizada, y «DC 15» no necesita traducción. Un personaje competente de nivel bajo supera lo normal (DC 15) poco más de la mitad de las veces; lo difícil (DC 20) es una apuesta de verdad.
+La escala va de diez en diez a propósito: es fácil de recordar y «DC 15» no necesita traducción. Un personaje competente de nivel bajo supera lo normal (DC 15) poco más de la mitad de las veces; lo difícil (DC 20) es una apuesta de verdad.
 
 ## El +½ nivel: por qué está
 

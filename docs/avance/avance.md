@@ -25,7 +25,7 @@ Nada más. Sin menús de dotes que administrar: el personaje crece por el chasis
 
 ## El oro no es experiencia
 
-A diferencia del D&D clásico y de buena parte del OSR, en Hagstone **el tesoro no da niveles**. El oro sirve para:
+En Hagstone **el tesoro no da niveles**. El oro sirve para:
 
 - Comprar [equipo](../equipo/equipo.md), hagstones, servicios y refugio.
 - Pagar a un **aliado o mercenario** (unos 5 gp/día) cuando el grupo es pequeño.
