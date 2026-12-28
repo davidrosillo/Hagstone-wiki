@@ -37,4 +37,4 @@ Los lanzadores pagan más. Cada **veta** es, para el director, una localización
 
 ## Reglas
 
-Lo que la piedra *hace* en mesa —romper conjuros, mirar por el agujero, canalizar el polvo, la saturación de las vetas— está en **[Reglas de la hagstone](reglas.md)**. Lo que *cuesta* —el Suerte quemada y las cicatrices— en **[Corrupción y cicatrices](corrupcion.md)**.
+Lo que la piedra *hace* en mesa —romper conjuros, mirar por el agujero, canalizar el polvo, la saturación de las vetas— está en **[Reglas de la hagstone](reglas.md)**. Lo que *cuesta* —la Suerte quemada y las cicatrices— en **[Corrupción y cicatrices](corrupcion.md)**.

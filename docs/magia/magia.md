@@ -1,34 +1,46 @@
 # Lanzar conjuros
 
-La magia en Hagstone es **escasa, vieja y peligrosa**. Pocos lanzadores, pocos conjuros, y cada hechizo acerca el desastre. No es un recurso que se gasta a la ligera: es una decisión con consecuencias.
-
 ## Quién lanza
 
-Las clases lanzadoras (ver **[Clases](../clases/clases.md)**) conocen una **lista de conjuros por nivel** (magia vanciana: aprendes conjuros concretos, no «puntos de maná»). Qué conjuros conoces y cuántos por día sale de tu clase y nivel.
+**Mago** (arcana, INT), **Clérigo** (divina, VOL), **Druida** (natural, VOL), **Bardo** (menor, CAR) y **Explorador** (menor, VOL). Las listas están en **[Lista de conjuros](conjuros.md)**; cuántos lanzamientos tienes por día y de qué nivel, en la tabla de tu **[clase](../clases/clases.md)**.
+
+Puedes lanzar **cualquier conjuro de tu lista** del nivel para el que tengas lanzamientos disponibles ese día. Gastas un lanzamiento por conjuro.
+
+## Tu número de conjuro
+
+- **DC del conjuro** = 10 + tu bono de prueba del atributo de magia (modificador + ½ nivel).
+- **Ataque mágico** = d20 + tu bono de prueba del atributo de magia contra la CA del objetivo.
+- El atributo de magia lo fija tu clase: INT (Mago), VOL (Clérigo, Druida, Explorador), CAR (Bardo). Es el único caso en que una prueba no usa el atributo que pida la escena.
 
 ## Cómo se lanza
 
-1. Declaras el conjuro y a qué/quién afecta.
-2. Si el conjuro **ataca** o exige acierto, se resuelve con el motor normal: prueba o ataque contra DC/CA. Si pide que la víctima resista, esta hace una **tirada de salvación** (d20 + modificador del atributo adecuado vs DC del conjuro).
-3. **Después de lanzar**, tiras por la **[magia oscura y peligrosa (MOP)](mop.md)**: la cuenta que acerca el desastre. Este paso es obligatorio y es el precio real de cada hechizo.
+1. **Declaras** el conjuro, el objetivo o el área y gastas un lanzamiento del nivel correspondiente.
+2. **Resuelves**:
+   - Si el conjuro **ataca**, tiras ataque mágico contra la CA.
+   - Si el objetivo **resiste**, hace una **tirada de salvación** (d20 + su modificador del atributo adecuado, normalmente el que diga el conjuro) contra tu DC del conjuro.
+   - Si el conjuro no daña ni resiste, se aplica lo que dice su descripción.
+3. **Después de lanzar**, tiras por la **[magia oscura y peligrosa (MOP)](mop.md)**. Es obligatorio y no se puede saltar salvo con una hagstone.
 
-## El precio: el contador MOP
+## El contador MOP
 
-Cada lanzador lleva un **contador de MOP** que empieza la expedición en «solo detona con un 20» y, con cada conjuro lanzado, **se agranda el rango** (20 → 19-20 → 18-20…). Al lanzar, tiras un d20: si cae dentro del rango, la magia se tuerce y pasa algo malo (desde un efecto secundario hasta una catástrofe). El contador se reinicia solo con un **[descanso largo](../nucleo/descansos.md)**.
+Cada lanzador lleva su **contador de MOP**: empieza la expedición en «solo detona con un 20» y, con cada conjuro lanzado, el rango peligroso crece en 1 (20 → 19–20 → 18–20…). Al lanzar, tiras un d20: si cae dentro del rango, la magia se tuerce.
 
-Detalle completo, tabla y ejemplos: **[Magia oscura y peligrosa (MOP)](mop.md)**.
+Tabla de caos, ejemplos y saturación: **[Magia oscura y peligrosa (MOP)](mop.md)**.
 
-## Forzar la magia con hagstone
+## Limitaciones
 
-El mineral **[hagstone](../hagstone/mineral.md)** interactúa directamente con esto:
+- **No hay conjuros de nivele superior a los que da tu tabla de clase.**
+- **Toda magia tira MOP**: arcana, divina, natural y menor. La saturación de una veta de [hagstone](../hagstone/mineral.md) afecta a todos los lanzadores.
+- **No se puede lanzar en silencio, atado y amordazado, ni con las manos libres ocupadas** en conjuros que requieran gesto o palabra (todos, salvo que el director diga otra cosa).
+- **Llevar armadura** no impide lanzar en Hagstone; la limitación es del equipo de cada clase.
+- **Un lanzamiento que no has gastado no se guarda**: los conjuros por día se renuevan con el [descanso largo](../nucleo/descansos.md) (y el contador de MOP vuelve a «solo 20»).
 
-- **Romper el conjuro**: gastas una piedra bruja para **anular la tirada de MOP** de ese conjuro (la piedra se agrieta y queda polvo). Magia segura, por una vez, a cambio de un recurso caro.
-- **Saturación**: dentro de una veta de hagstone, el contador MOP **empieza peor** (19-20) y afecta a todos los lanzadores. La magia ahí está ya envenenada.
+## Hagstone y la magia
 
-## Clérigos, druidas y lo divino
+- **Romper el conjuro**: gastas una hagstone intacta y anulas la tirada de MOP de ese conjuro (la piedra queda polvo). Reglas: **[La piedra](../hagstone/reglas.md)**.
+- **Saturación**: dentro de una veta, el contador empieza en 19–20 y un detonar suma +10 en la tabla de caos.
+- El **polvo de hagstone** no lanza conjuros: devuelve [Suerte](../nucleo/suerte.md) o repite una tirada, con su propio riesgo.
 
-La magia divina (clérigos) y la natural (druidas) **también** tiran MOP: en este mundo toda magia pasa por el mismo sustrato sucio, venga de un dios, de la naturaleza o de un libro. La saturación de una veta les afecta igual.
+## Rituales
 
-## Nota de diseño
-
-Como todo en Hagstone, la magia peligrosa también se resuelve **al alza**: cuanto más alto el d20, peor. Una sola dirección en toda la mesa.
+Solo el **Mago** (desde nivel 5, rasgo *Ojo de sabio*) puede lanzar conjuros de su lista como ritual: 10 minutos, sin gastar lanzamiento y sin tirada de MOP. En la wiki de juego, el director puede permitir a otros lanzadores rituales largos de 1 hora a cambio de algo (círculo, sangre, un objeto raro).

@@ -1,6 +1,6 @@
 <div class="hz-hero">
   <div class="hz-hero__inner">
-    <span class="hz-hero__kicker">Reglamento de rol · borrador v0.3</span>
+    <span class="hz-hero__kicker">Reglamento de rol</span>
     <h1 class="hz-hero__title">Hagstone</h1>
     <p class="hz-hero__sub">Folk, hierro y una magia vieja que se paga cara.</p>
   </div>
@@ -18,7 +18,7 @@ Un juego de rol de fantasía oscura de frontera para campañas de exploración y
 2. **La magia es vieja y sucia.** Pocos conjuros, caros de lanzar; cada uno acerca el desastre. El mineral **hagstone** —la piedra bruja que da nombre al juego— permite forzar la magia, al precio de tu suerte y tu cordura.
 3. **Avanzas por jugar, no por matar.** No hay puntos de experiencia por combate: subes de nivel por expedición completada. El oro es oro, no es progreso.
 
-> **Estado:** borrador vivo. El reglamento está en desarrollo; las reglas marcadas *(abierto)* aún no están cerradas.
+> **Estado:** versión de mesa completa (v0.4). Se revisa y se ajusta jugando.
 
 ## Mapa del reglamento
 
@@ -51,9 +51,17 @@ Un juego de rol de fantasía oscura de frontera para campañas de exploración y
   <span class="hz-card__title">Equipo</span>
   <span class="hz-card__desc">Armas, armadura, dinero y lo que cuesta sobrevivir.</span>
 </a>
+<a class="hz-card" href="magia/conjuros/">
+  <span class="hz-card__title">Conjuros</span>
+  <span class="hz-card__desc">Lista completa por clase y nivel, con alcance, duración y efecto.</span>
+</a>
+<a class="hz-card" href="mesa/bestiario/">
+  <span class="hz-card__title">Bestiario</span>
+  <span class="hz-card__desc">Bloques listos para jugar: animales, humanoides, no-muertos y horrores.</span>
+</a>
 <a class="hz-card" href="mesa/director/">
   <span class="hz-card__title">El director</span>
-  <span class="hz-card__desc">Dirigir Hagstone y convertir módulos OSR sin reescribirlos.</span>
+  <span class="hz-card__desc">Dirigir Hagstone: dificultades, sesiones y convertir módulos.</span>
 </a>
 </div>
 

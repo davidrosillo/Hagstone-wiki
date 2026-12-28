@@ -8,8 +8,6 @@ En Hagstone **no hay puntos de experiencia** y **no se sube de nivel matando**. 
 - El avance se resuelve en el **tiempo muerto**: entrenas, estudias, rezas, reflexionas sobre lo vivido. Narrativamente, la frontera te ha curtido.
 - Progresión de **nivel 1 a 12**.
 
-Esto encaja con una mesa de **sesión mensual**: nadie lleva la cuenta de XP entre partidas, y el progreso es visible y limpio —una expedición, un nivel—.
-
 ## Qué ganas al subir
 
 | Ganancia | Cuándo |
@@ -21,7 +19,7 @@ Esto encaja con una mesa de **sesión mensual**: nadie lleva la cuenta de XP ent
 | **Conjuros nuevos** (lanzadores) | Según la tabla de tu clase |
 | **[Rasgo único](rasgos-unicos.md)** | En los niveles **3, 6, 9 y 12** |
 
-Nada más. Sin menús de dotes que administrar: el personaje crece por el chasis de su clase y por los cuatro rasgos únicos, que son la parte creativa.
+No hay más ganancias: el personaje crece por la tabla de su clase y por sus cuatro rasgos únicos.
 
 ## El oro no es experiencia
 
@@ -31,7 +29,7 @@ En Hagstone **el tesoro no da niveles**. El oro sirve para:
 - Pagar a un **aliado o mercenario** (unos 5 gp/día) cuando el grupo es pequeño.
 - Sostener el **tiempo muerto** (entrenamiento, remedios, reparaciones).
 
-Esto quita el incentivo de «acumular oro por acumular» y lo pone en **usar** lo que ganas para sobrevivir a la siguiente expedición.
+El tesoro no compra nivel; compra la próxima expedición.
 
 ## Al subir de nivel, reescribe la ficha
 

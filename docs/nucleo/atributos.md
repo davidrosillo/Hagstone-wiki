@@ -17,10 +17,10 @@ Un atributo **es** su modificador: un número pequeño, ya con su signo, que se 
 ## Qué números se usan
 
 - Al crear el personaje, los atributos se mueven entre **−1 y +2** (lo habitual: uno o dos positivos, el resto a cero y alguno en contra).
-- El techo absoluto es **+4**; el suelo, **−2**. Subir de nivel no aumenta los atributos: solo bajan, por heridas o cicatrices.
-- Si un número te obliga a hacer cuentas raras, es que está mal: en la ficha va **el modificador** y, al lado, el **bono total de prueba** (modificador + ½ nivel) ya sumado.
+- El techo absoluto es **+4**; el suelo, **−2**. Subir de nivel no aumenta los atributos; solo pueden bajar por heridas o cicatrices.
+- En la ficha va **el modificador** y, al lado, el **bono total de prueba** (modificador + ½ nivel) ya sumado.
 
-> **El jugador nunca calcula en mesa.** Los números se eligen y se suman una vez, al crear o al subir de nivel, y quedan escritos.
+Los números se eligen y se suman una vez, al crear o al subir de nivel; en mesa solo se leen.
 
 ## Generar los atributos
 

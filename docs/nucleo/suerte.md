@@ -9,8 +9,6 @@ La suerte es tu red de seguridad contra una mala racha de dados. No es un atribu
 - Se **reinicia a 3 al empezar cada sesión**: no se acumula de una sesión a otra.
 - Un **[descanso largo](descansos.md)** (varios días en lugar seguro) devuelve **1 punto** gastado, hasta el máximo de 3 de esa sesión.
 
-Es sencillo a propósito: tres rescates por sesión, siempre la misma mecánica, sin cálculo.
-
 ## Qué puedes hacer con un punto
 
 - **Repetir una tirada propia** que acaba de salir (prueba, ataque, tirada de salvación). Una vez por tirada.
@@ -20,8 +18,4 @@ No se gasta Suerte por otros ni se «presta». Cada personaje administra el suyo
 
 ## Suerte quemada
 
-La **[corrupción de la hagstone](../hagstone/corrupcion.md)** puede **quemar** un punto de Suerte: lo pierdes de forma permanente, no vuelve ni al reiniciar la sesión ni con un descanso. Tu máximo baja de 3 a 2 (y así sucesivamente). Recuperar Suerte quemada no es trivial y depende de la campaña *(abierto: la vía de recuperación la fija el director)*.
-
-## Nota de diseño
-
-Aquí nunca se tira *por debajo* de nada: la Suerte no se tira, solo se gasta.
+La **[corrupción de la hagstone](../hagstone/corrupcion.md)** puede **quemar** un punto de Suerte: lo pierdes de forma permanente, no vuelve ni al reiniciar la sesión ni con un descanso. Tu máximo baja de 3 a 2 (y así sucesivamente). La Suerte quemada **no vuelve** con descanso ni al reiniciar sesión: se recupera con una peregrinación, un pacto con algo del otro lado o el precio que fije el director en la campaña.

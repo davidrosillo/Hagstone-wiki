@@ -19,10 +19,10 @@ Lo que escribes en la ficha es el modificador tal cual; al lado irá después el
 
 Elige una [clase](../clases/clases.md). De ella tomas:
 
-- **Dado de golpe** (para los pg).
+- **Dado de aguante** y **PG** iniciales.
 - **Bono de ataque** inicial.
 - **Competencias** (armas y armaduras que sabes usar).
-- Si es lanzadora, **conjuros conocidos** y por día.
+- Si es lanzadora, **lanzamientos por día** y la **lista de conjuros** de su clase.
 
 ## 4. Habilidades
 
@@ -52,5 +52,3 @@ Lo que debe quedar escrito y *no* recalcularse:
 - **Suerte: 3.**
 - Conjuros y contador de **[MOP](../magia/mop.md)** si lanzas.
 - Espacio para **cicatrices** y marcas, por si la [hagstone](../hagstone/corrupcion.md) hace de las suyas.
-
-> El principio de la ficha: el jugador lee un número y tira. Nunca resta, nunca «calcula qué necesita sacar». Toda la aritmética se hace una vez, al crear y al subir de nivel.

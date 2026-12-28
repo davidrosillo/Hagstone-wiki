@@ -1,6 +1,6 @@
 # Dirigir Hagstone
 
-Guía para el director. Si ya has dirigido juegos de la vieja escuela, casi todo te sonará: aquí van las diferencias que importan y cómo mantener el tono.
+Guía para el director: fijar dificultades, llevar el ritmo de la campaña y mantener el tono de la frontera.
 
 ## Tu trabajo en una frase
 
@@ -41,7 +41,7 @@ La [magia](../magia/magia.md) y el [MOP](../magia/mop.md) están para que lanzar
 - La magia es rara y temida; un conjuro debe sentirse como algo que no todo el mundo puede ni quiere hacer.
 - Los PNJ de la frontera son gente con problemas concretos (una deuda, un hijo desaparecido, una veta que alguien quiere), no proveedores de misiones.
 
-## Qué tiras tú (el director)
+## Qué tiras tú
 
 - **Monstruos**: sus ataques, tiradas de salvación y pruebas, con el bono de su bloque convertido ([conversión](../conversion/conversion.md)).
 - **Pifias y caos**: la tabla de pifia en combate y la **tabla de caos** del [MOP](../magia/mop.md) cuando detona.
@@ -49,4 +49,13 @@ La [magia](../magia/magia.md) y el [MOP](../magia/mop.md) están para que lanzar
 
 ## Preparar una sesión
 
-El método y la plantilla de sesión están en la skill `grimwild-director` (adaptables a Hagstone): recap, arcos activos, escena de apertura, 2–3 PNJ con deseo, 1–2 encuentros con su bloque convertido, un gancho por jugador, loot/handout y cierre. Guarda cada sesión en la carpeta de la campaña.
+Una sesión de 4 horas se prepara con esto, en una página:
+
+1. **Recapitulación** de 3 líneas de lo anterior.
+2. **Ganchos abiertos**: qué dejó el grupo a medias (un favor, una deuda, una puerta sin abrir).
+3. **Apertura**: la escena con la que empieza la sesión, en 2 frases.
+4. **2–3 PNJ** con un deseo claro cada uno y qué piden al grupo.
+5. **1–2 encuentros**: bloque de los bichos ya convertido (ver [Bestiario](bestiario.md) y [Convertir módulos](../conversion/conversion.md)).
+6. **Un gancho por jugador**: algo que le toque de cerca (su cicatriz, su deuda, su enemigo).
+7. **Tesoro o hallazgo**: qué pueden sacar de ahí (oro, una hagstone, una promesa).
+8. **Cierre**: cómo se vuelve al refugio, y qué ha cambiado.

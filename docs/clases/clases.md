@@ -1,36 +1,198 @@
 # Clases
 
-Hagstone usa **nueve clases**: arquetipos reconocibles de fantasía de frontera, sin sobrecarga de subclases. Cada clase aporta su **dado de aguante** (el dado que usas para el Aguante y los dados que gastas al descansar), su bono de ataque por nivel, sus competencias y, para los lanzadores, su lista de conjuros. El dado de aguante también marca tus PG iniciales (d4 → 4, d6 → 5, d8 → 6, d10 → 7, d12 → 8, más CON): ver **[Daño y heridas](../combate/heridas.md)**.
+Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono de ataque**, sus **competencias**, sus **rasgos de nivel** y, si lanza conjuros, su **lista de conjuros**.
 
-> *(Abierto: las fichas completas de cada clase —progresión nivel a nivel, conjuros, equipo inicial— se detallan en una página por clase a medida que se preparen para la campaña. Esta página es el índice y el resumen.)*
+## Las nueve clases
 
-## Las clases
+| Clase | Dado de aguante | Papel | Magia | Habilidades iniciales |
+|---|---|---|---|---|
+| **Guerrero** | d10 | Combatiente de primera línea; rey de las [proezas](../combate/proezas.md) | No | 3 |
+| **Bárbaro** | d12 | Furia, aguante, golpes brutales | No | 3 |
+| **Pícaro** | d6 | Sigilo, trampas, golpes certeros | No | 4 |
+| **Explorador** | d8 | Frontera, rastreo, arco | Menor | 4 |
+| **Clérigo** | d8 | Fe, curación, luz contra lo que acecha | Divina | 3 |
+| **Mago** | d4 | Conjuros arcanos; frágil y decisivo | Arcana | 3 |
+| **Druida** | d8 | Magia natural, bestias | Natural | 3 |
+| **Bardo** | d6 | Social, apoyo, un poco de todo | Menor | 4 |
+| **Caballero / Noble** | d10 | Liderazgo, monta, posición social | No | 4 |
 
-| Clase | Dado de aguante | Papel | Magia |
+## Bono de ataque por nivel
+
+| Nivel | Marciales (Guerrero, Bárbaro, Caballero) | Semimarciales (Pícaro, Explorador, Clérigo, Druida, Bardo) | Mago |
 |---|---|---|---|
-| **Guerrero** | d10 | Combatiente de primera línea; el rey de los [proezas](../combate/proezas.md) | No |
-| **Bárbaro** | d12 | Furia, aguante, golpes brutales | No |
-| **Pícaro** | d6 | Sigilo, trampas, golpes certeros, habilidades | No |
-| **Explorador** | d8 | Frontera, rastreo, arco, supervivencia | Menor |
-| **Clérigo** | d8 | Fe, curación, luz contra lo que acecha | Divina |
-| **Mago** | d4 | Conjuros arcanos, frágil, poderoso | Arcana |
-| **Druida** | d8 | Magia natural, formas, bestias | Natural |
-| **Bardo** | d6 | Social, apoyo, un poco de todo | Menor |
-| **Caballero / Noble** | d10 | Liderazgo, mando, posición social | No |
+| 1 | +2 | +1 | +0 |
+| 2 | +2 | +1 | +0 |
+| 3 | +3 | +2 | +1 |
+| 4 | +3 | +2 | +1 |
+| 5 | +4 | +3 | +2 |
+| 6 | +4 | +3 | +2 |
+| 7 | +5 | +4 | +3 |
+| 8 | +5 | +4 | +3 |
+| 9 | +6 | +5 | +4 |
+| 10 | +6 | +5 | +4 |
+| 11 | +7 | +6 | +5 |
+| 12 | +7 | +6 | +5 |
 
-Las clases lanzadoras (Clérigo, Mago, Druida, y las menores Explorador/Bardo) **tiran [MOP](../magia/mop.md)** como cualquier otra: la magia de Hagstone es una sola, sucia venga de donde venga.
+## Aguante y puntos de golpe
 
-## Qué define a un personaje de Hagstone
+| Dado de aguante | Clases | Aguante a nivel 1 | PG iniciales |
+|---|---|---|---|
+| d4 | Mago | 4 + CON/VOL | 4 + CON |
+| d6 | Pícaro, Bardo | 6 + CON/VOL | 5 + CON |
+| d8 | Explorador, Clérigo, Druida | 8 + CON/VOL | 6 + CON |
+| d10 | Guerrero, Caballero | 10 + CON/VOL | 7 + CON |
+| d12 | Bárbaro | 12 + CON/VOL | 8 + CON |
 
-1. **Clase**: el chasis (pg, ataque, magia, competencias).
-2. **Atributos y modificadores**: [cómo de bueno eres en cada cosa](../nucleo/atributos.md).
-3. **Tres [habilidades](../nucleo/habilidades.md)** (cuatro algunas clases): dónde tienes ventaja.
-4. **[Rasgos únicos](../avance/rasgos-unicos.md)** en los niveles 3, 6, 9 y 12: lo que te hace irrepetible. Es, en la mesa, la pieza que más ilusión despierta.
+- **Cada nivel**: +1 dado de aguante de tu clase (tirado o media, lo que fije el grupo) + el mayor de **CON o VOL** al Aguante.
+- **PG**: +1 en los niveles **5 y 9**, y nada más.
+- Reglas completas de daño: **[Daño y heridas](../combate/heridas.md)**.
 
-## Clases prestadas de otros juegos
+---
 
-*(Abierto.)* Si la campaña pide una clase que no está en el núcleo, se adapta puntualmente (son chasis simples: dado de aguante + un par de rasgos); las de fuera no están en el núcleo todavía.
+## Guerrero
 
-## Crear el personaje
+**Dado de aguante** d10 · **Ataque** marcial · **Competencias**: todas las armas y armaduras · **Habilidades** 3
 
-El paso a paso completo —generar atributos, elegir clase y habilidades, calcular pg y bonos, comprar equipo— está en **[Crear un personaje](../nucleo/personaje.md)**.
+- **Nivel 1 — Maestría marcial**: cuando resuelves una [proeza](../combate/proezas.md) mayor, si ganas la tirada enfrentada el efecto se aplica **y además** infliges el daño de tu arma.
+- **Nivel 5 — Segundo aliento**: una vez entre descansos, como acción, recuperas **1d10 + tu nivel** de Aguante.
+- **Nivel 9 — Inquebrantable**: cuando un crítico te dejaría a 0 PG, gastas 1 punto de [Suerte](../nucleo/suerte.md) y te quedas a 1 PG.
+
+**Equipo inicial**: espada larga, escudo, armadura de cuero, equipo de aventurero, 10 gp.
+
+## Bárbaro
+
+**Dado de aguante** d12 · **Ataque** marcial · **Competencias**: armas simples y marciales, armaduras ligeras y escudos · **Habilidades** 3
+
+- **Nivel 1 — Furia**: una vez por combate, como acción gratuita, entras en furia hasta que caes o el combate acaba: **ventaja en ataques cuerpo a cuerpo** y **+2 al daño**; los ataques contra ti tienen **ventaja**.
+- **Nivel 5 — Brutal**: tus críticos cuerpo a cuerpo se producen con **19–20**.
+- **Nivel 9 — Indomable**: ventaja en las tiradas de salvación de CON y VOL.
+
+**Equipo inicial**: hacha de guerra, armadura de cuero, equipo de aventurero, 5 gp.
+
+## Pícaro
+
+**Dado de aguante** d6 · **Ataque** semimarcial · **Competencias**: armas finas, armas a distancia ligeras, armadura ligera · **Habilidades** 4
+
+- **Nivel 1 — Golpe certero**: una vez por turno, si atacas con ventaja o a un enemigo que no puede verte, sumas **+1d6** al daño (a nivel 5, +2d6; a nivel 9, +3d6).
+- **Nivel 1 — Reflejos**: ventaja en iniciativa y en tu primera tirada de salvación de DES de cada combate.
+- **Nivel 5 — Esquiva prodigiosa**: cuando te acierta un ataque, puedes gastar 1 punto de Suerte para convertirlo en fallo.
+- **Nivel 9 — Ver venir**: no puedes ser sorprendido mientras estés consciente.
+
+**Equipo inicial**: dos dagas, espada corta, armadura de cuero, herramientas de ladrón, equipo de aventurero, 15 gp.
+
+## Explorador
+
+**Dado de aguante** d8 · **Ataque** semimarcial · **Competencias**: todas las armas, armaduras ligeras y escudos · **Habilidades** 4 · **Magia** menor (ver [conjuros](../magia/conjuros.md))
+
+- **Nivel 1 — Rastreador**: eliges un tipo de enemigo (bestias, no-muertos, hadas, humanos…) y un terreno (bosque, colinas, ciénaga…). Ventaja en pruebas de Supervivencia para rastrear y orientarte en ese terreno, y en las pruebas para seguir a ese tipo de enemigo.
+- **Nivel 5 — Puntería**: +2 al daño de tus ataques a distancia.
+- **Nivel 9 — Tirador**: tus críticos a distancia se producen con **19–20**.
+
+**Equipo inicial**: arco corto y 20 flechas, daga, armadura de cuero, equipo de aventurero, 10 gp.
+
+## Clérigo
+
+**Dado de aguante** d8 · **Ataque** semimarcial · **Competencias**: armas simples, armaduras ligeras y cota de malla, escudos · **Habilidades** 3 · **Magia** divina (VOL, ver [conjuros](../magia/conjuros.md))
+
+- **Nivel 1 — Imponer manos**: una vez entre descansos, como acción, tocas a un aliado y le recuperas **1d8 + ½ nivel** (redondeando arriba) de Aguante. Si está a 0 PG, lo estabilizas y lo dejas a 1 PG.
+- **Nivel 5 — Luz que escuece**: +1d8 de daño contra no-muertos y horrores, con armas y conjuros.
+- **Nivel 9 — Intercesión**: una vez por sesión, cuando un aliado que ves cae a 0 PG, se queda a 1 PG en su lugar.
+
+**Equipo inicial**: maza, escudo, cota de malla, símbolo sagrado, equipo de aventurero, 10 gp.
+
+## Mago
+
+**Dado de aguante** d4 · **Ataque** mago · **Competencias**: dagas, bastón, honda; sin armaduras · **Habilidades** 3 · **Magia** arcana (INT, ver [conjuros](../magia/conjuros.md))
+
+- **Nivel 1 — Escrito en sangre**: elige un conjuro de tu lista. La primera vez que lo lanzas en cada expedición, no tiras MOP.
+- **Nivel 5 — Ojo de sabio**: puedes lanzar cualquier conjuro de tu lista como **ritual** (10 minutos leyendo en voz baja): no gasta lanzamiento del día y no tira [MOP](../magia/mop.md). Si te interrumpen, el ritual se pierde.
+- **Nivel 9 — Palabra que duele**: cuando detona el MOP, puedes gastar 1 punto de [Suerte](../nucleo/suerte.md) para tirar dos veces en la tabla de caos y quedarte con el resultado que prefieras.
+
+**Equipo inicial**: bastón, daga, libro de conjuros, equipo de aventurero, 15 gp.
+
+## Druida
+
+**Dado de aguante** d8 · **Ataque** semimarcial · **Competencias**: armas simples, armadura ligera, escudo de madera · **Habilidades** 3 · **Magia** natural (VOL, ver [conjuros](../magia/conjuros.md))
+
+- **Nivel 1 — Forma de bestia**: como acción, te transformas en un animal de tamaño mediano o menor, una vez entre descansos. Mientras estás transformado: CA 12, ataque d20 + tu bono de ataque, daño d6, no puedes lanzar conjuros ni hablar. Vuelves a tu forma cuando quieras; si caes a 0 pg en forma de bestia, vuelves con 1 pg.
+- **Nivel 5 — Hijo de la tierra**: ventaja en tiradas de salvación de CON contra veneno y enfermedad; los animales y plantas no te atacan salvo que los provoques.
+- **Nivel 9 — Tormenta vieja**: tus conjuros de daño de área suman +1d6.
+
+**Equipo inicial**: bastón, armadura de cuero, muérdago sagrado, equipo de aventurero, 10 gp.
+
+## Bardo
+
+**Dado de aguante** d6 · **Ataque** semimarcial · **Competencias**: armas simples y finas, armadura ligera · **Habilidades** 4 · **Magia** menor (CAR, ver [conjuros](../magia/conjuros.md))
+
+- **Nivel 1 — Inspirar**: como acción, una vez entre descansos, das ventaja a un aliado a quien puedas ver oír en su siguiente tirada.
+- **Nivel 5 — Burla mordaz**: como proeza menor, además de atacar, eliges a un enemigo que te oiga: tirada enfrentada de CAR; si ganas, tiene desventaja en su próximo ataque.
+- **Nivel 9 — Coro**: una vez por sesión, das ventaja a todo el grupo en su siguiente tirada.
+
+**Equipo inicial**: espada corta, armadura de cuero, laúd, equipo de aventurero, 15 gp.
+
+## Caballero / Noble
+
+**Dado de aguante** d10 · **Ataque** marcial · **Competencias**: todas las armas y armaduras, monta · **Habilidades** 4
+
+- **Nivel 1 — Nombre y blasón**: tienes posición, tierras o crédito en el refugio. Ventaja en CAR para tratar con señores, guardias y autoridades.
+- **Nivel 1 — Montado**: mientras combates montado, ventaja en ataques contra enemigos a pie. Tu caballo tiene CA 12, 6 PG, ataque +2, daño d6; si cae, lo pierdes hasta el próximo descanso largo.
+- **Nivel 5 — Escudo del grupo**: cuando un aliado adyacente es atacado, puedes interponerte: el ataque se resuelve contra tu CA.
+- **Nivel 9 — Nombre que pesa**: una vez por sesión, un PNJ razonable te concede un favor pequeño por tu reputación.
+
+**Equipo inicial**: espada larga, escudo, cota de malla, caballo, equipo de aventurero, 20 gp.
+
+---
+
+## Conjuros por día
+
+Ver la **[lista de conjuros](../magia/conjuros.md)** y las reglas en **[Lanzar conjuros](../magia/magia.md)**.
+
+### Mago (arcano)
+
+| Nivel | 1.º | 2.º | 3.º | 4.º |
+|---|---|---|---|---|
+| 1 | 1 | — | — | — |
+| 2 | 2 | — | — | — |
+| 3 | 2 | 1 | — | — |
+| 4 | 3 | 1 | — | — |
+| 5 | 3 | 2 | — | — |
+| 6 | 3 | 2 | 1 | — |
+| 7 | 4 | 2 | 1 | — |
+| 8 | 4 | 3 | 1 | — |
+| 9 | 4 | 3 | 2 | — |
+| 10 | 4 | 3 | 2 | 1 |
+| 11 | 5 | 3 | 2 | 1 |
+| 12 | 5 | 3 | 3 | 1 |
+
+### Clérigo y Druida
+
+| Nivel | 1.º | 2.º | 3.º |
+|---|---|---|---|
+| 1 | 1 | — | — |
+| 2 | 2 | — | — |
+| 3 | 2 | — | — |
+| 4 | 2 | 1 | — |
+| 5 | 2 | 1 | — |
+| 6 | 3 | 1 | — |
+| 7 | 3 | 2 | — |
+| 8 | 3 | 2 | — |
+| 9 | 3 | 2 | 1 |
+| 10 | 4 | 2 | 1 |
+| 11 | 4 | 3 | 1 |
+| 12 | 4 | 3 | 1 |
+
+### Explorador y Bardo (magia menor)
+
+| Nivel | 1.º | 2.º |
+|---|---|---|
+| 1–2 | — | — |
+| 3 | 1 | — |
+| 4 | 1 | — |
+| 5 | 2 | — |
+| 6 | 2 | — |
+| 7 | 2 | 1 |
+| 8 | 3 | 1 |
+| 9 | 3 | 1 |
+| 10 | 3 | 2 |
+| 11 | 4 | 2 |
+| 12 | 4 | 2 |

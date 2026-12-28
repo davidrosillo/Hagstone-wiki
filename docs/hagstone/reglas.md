@@ -1,6 +1,6 @@
 # Reglas de la hagstone
 
-La piedra bruja no da conjuros nuevos: **quita o paga riesgos**. Mantiene la magia escasa y convierte cada piedra en una decisión. Es un consumible peligroso.
+La piedra bruja no da conjuros nuevos: **quita o paga riesgos**. Es un consumible peligroso y caro.
 
 ## 1. Romper el conjuro
 
@@ -31,7 +31,7 @@ Señales: velas de llama azul, leche cortada, animales que no entran.
 
 ## 5. Botín y facción
 
-Las piedras intactas son el **objeto mágico asequible** de la campaña: se venden, se roban, las compran brujas, sabios y prestamistas. No necesitas una tienda de objetos mágicos cuando cada veta es un tesoro andante y un motivo de disputa.
+Las piedras intactas se venden, se roban y las compran brujas, sabios y prestamistas. Cada veta es un tesoro andante y un motivo de disputa.
 
 ## Resumen rápido
 
@@ -41,5 +41,3 @@ Las piedras intactas son el **objeto mágico asequible** de la campaña: se vend
 | Mirar por el agujero | No consume | Ventaja en PER una escena | VOL DC 15 o corrupción |
 | Canalizar el polvo | 1 dosis | +1 de Suerte / repetir tirada | d20 1–2 → MOP; adicción |
 | Saturación (veta) | — (ambiental) | MOP peor para todos | +10 al caos si detona |
-
-> Idea aparcada *(abierto)*: un **[rasgo único](../avance/rasgos-unicos.md)** podría permitir «grabar» una característica o un conjuro en una hagstone. Sin decidir.

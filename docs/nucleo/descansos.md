@@ -14,11 +14,15 @@ En un **descanso corto** (una noche), cada personaje puede gastar **dados de agu
 
 Los **PG** no se tocan en un descanso corto: solo se recuperan con un **descanso largo**, magia o remedios.
 
-> *(Abierto: queda por cerrar si el respiro de una hora devuelve algo de Aguante — borrador: como mucho 1d4, o nada; a decidir en mesa.)*
+En un **respiro** (1 hora) puedes recuperar **1d4 de Aguante** si hay al menos una hora sin peligro; una vez entre descansos.
 
-## Por qué importan los grados
+Los descansos **largo** exigen un lugar seguro: pueblo, fortaleza aliada o refugio; el **corto**, cualquier sitio razonablemente tranquilo (una noche). Si el sitio no es seguro, no cuenta como descanso.
 
-En una campaña de exploración, **el descanso es un recurso de frontera**: un descanso largo exige volver a un lugar seguro, lo que hace que adentrarse lejos tenga coste. El respiro te mantiene en pie dentro de la mazmorra; el corto te rehace entre jornadas; el largo, el único que devuelve suerte y limpia la magia, obliga a replegarse. Esa tensión —seguir o volver— es el corazón de las marcas del oeste.
+## Qué exige cada descanso
+
+- **Respiro**: una hora sin peligro. No cura PG ni devuelve Suerte.
+- **Corto**: una noche en un campamento, posada o refugio, sin interrupciones. Solo recupera Aguante con dados.
+- **Largo**: varios días en un lugar **seguro**: pueblo, fortaleza aliada o refugio permanente. El único que cura PG, devuelve Suerte y limpia el MOP.
 
 ## Interacción con la magia y la hagstone
 

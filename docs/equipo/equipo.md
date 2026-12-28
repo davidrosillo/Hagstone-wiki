@@ -1,45 +1,91 @@
 # Equipo y dinero
 
-El equipo en Hagstone es sencillo y concreto: lo que llevas encima importa, pero no se contabilizan cada clavo ni cada ración al gramo. La escasez se nota en lo que de verdad cuesta —remedios, magia, refugio—.
+La moneda es la **pieza de oro (gp)**. Al crear el personaje tomas el **paquete inicial de tu clase** (ver **[Clases](../clases/clases.md)**) y tu dinero; si compras por separado, usas estas tablas.
 
-## Dinero
+## Armas
 
-La moneda es la **pieza de oro (gp)**, con sus fracciones (pieza de plata, pieza de cobre) a gusto del director. El dinero inicial sale de la clase (un paquete de inicio o una tirada de monedas iniciales).
+| Arma | Daño | Precio | Notas |
+|---|---|---|---|
+| Daga | d4 | 2 gp | **Fina**; arrojadiza (3 pasos) |
+| Espada corta | d6 | 7 gp | **Fina** |
+| Maza | d6 | 5 gp | — |
+| Bastón | d6 | 1 gp | A dos manos |
+| Lanza | d6 | 6 gp | Arrojadiza (10 pasos); a dos manos d8 |
+| Hacha de guerra | d8 | 12 gp | — |
+| Espada larga | d8 | 12 gp | — |
+| Arco corto | d6 | 15 gp | A distancia (30 pasos); dos manos |
+| Arco largo | d8 | 25 gp | A distancia (60 pasos); dos manos |
+| Ballesta ligera | d8 | 30 gp | A distancia (30 pasos); recargar 1 asalto |
+| Honda | d4 | 1 gp | A distancia (15 pasos) |
+| Alabarda | d10 | 18 gp | A dos manos |
+| Mandoble | d10 | 20 gp | A dos manos |
+| Hacha a dos manos | d12 | 25 gp | A dos manos |
 
-## Compra inicial
+- **Fina**: puedes usar tu modificador de DES en lugar de FUE para atacar y dañar.
+- **A dos manos**: necesitas las dos manos; no puedes usar escudo.
+- **A distancia**: usan DES para atacar y dañar.
+- Munición: 20 flechas o virotes, 2 gp.
 
-Elige una vía:
+## Armaduras y escudos
 
-- **Paquete de clase**: el equipo típico de tu arquetipo, ya listo. Rápido, recomendado para noveles.
-- **Compra libre**: tiras tu dinero inicial y compras de la lista. Más control, más tiempo.
+| Protección | CA | Precio | Notas |
+|---|---|---|---|
+| Sin armadura | 10 | — | — |
+| Gambesón / cuero | 12 | 15 gp | — |
+| Cota de malla | 15 | 60 gp | Desventaja en Sigilo y en nadar |
+| Placas | 17 | 150 gp | Desventaja en Sigilo; no puedes nadar |
+| Escudo | +2 | 10 gp | Ocupa una mano |
 
-## Qué cuesta (orientativo)
+La **CA** no suma el modificador de DES: es la tabla y los bonos de armadura, y punto. El director puede permitir en la ficción usar un objeto como cobertura improvisada (+2 CA, ver [combate](../combate/combate.md#cobertura)).
 
-| Objeto | Precio aprox. |
+## Equipo de aventurero
+
+| Objeto | Precio |
 |---|---|
-| Daga / honda | 2–3 gp |
-| Espada / hacha / arco | 8–12 gp |
-| Mandoble / arma a dos manos | 15 gp |
-| Armadura ligera (cuero) | 15 gp |
-| Armadura pesada (malla/placas) | 60–150 gp |
-| Escudo | 10 gp |
-| Equipo de aventurero (cuerda, antorchas, saco, yesca) | 10–20 gp el lote |
-| Ración de viaje (por día) | ~1 gp |
-| Posada (noche) | 1–2 gp |
-| Boticario: remedio o antídoto | 20–50 gp |
-| **[Hagstone](../hagstone/mineral.md)** usada / intacta / polvo | 50–100 / ~250 / 25 gp |
-| Mercenario o aliado (por día) | ~5 gp |
+| **Equipo de aventurero** (mochila, yesca, 6 antorchas, 2 raciones, odre, cuerda de 10 m, saco de dormir) | 15 gp |
+| Antorcha (cada una) | 0,1 gp |
+| Ración de viaje (1 día) | 0,5 gp |
+| Odre | 0,1 gp |
+| Cuerda de 10 m | 1 gp |
+| Yesca y pedernal | 0,5 gp |
+| Mochila | 2 gp |
+| Saco de dormir | 1 gp |
+| Espejo pequeño | 5 gp |
+| Gancho de escalar | 2 gp |
+| Palanca | 2 gp |
+| Pico | 2 gp |
+| Diez clavos | 0,5 gp |
+| Frasco de aceite | 0,2 gp |
+| Vendajes (3) | 1 gp |
+| Herramientas de ladrón | 15 gp |
+| Símbolo sagrado o muérdago | 1 gp |
+| Libro de conjuros | 15 gp |
+| **Remedio de boticario** (recupera 2d6 de Aguante; también estabiliza) | 25 gp |
+| **Antídoto** (cura un veneno común) | 20 gp |
 
-Precios de frontera: sube todo un 20–50 % lejos de los pueblos, y baja en una ciudad grande.
+## Servicios y monturas
 
-## Armas y armadura, en reglas
+| Servicio | Precio |
+|---|---|
+| Posada (noche, cama y comida) | 1 gp |
+| Comida en taberna | 0,2 gp |
+| Caballo | 50 gp |
+| Mula | 25 gp |
+| Guía local (por día) | 2 gp |
+| Mercenario o aliado (por día) | 5 gp |
+| Barca a través del río | 1–5 gp |
+| Alquiler de habitación en el refugio (por caso) | 5 gp/día |
 
-- **Armas**: definen el **dado de daño** (daga d4, espada d8, mandoble d10/d12, arco d8…). Algunas finas o arrojadizas usan DES en vez de FUE para dañar.
-- **Armadura**: sube tu **CA** (sin armadura CA 10; cuero +2–3; malla +5; placas +7, aproximado). La armadura pesada puede dar **desventaja en Sigilo** y en nadar.
-- **Escudo**: +1 a la CA; se puede **romper** para anular un golpe grave una vez (opción del director).
+## Precios de frontera
 
-## Luz y carga: sin minijuego
+Lejos de los pueblos, sube todo un 20–50 %. En una ciudad grande baja. Un **remedio** o un **antídoto** pueden no venderse en absoluto según dónde estés.
 
-Hagstone no lleva contador de antorchas ni de raciones en tiempo real. La luz y los suministros se gestionan por sentido común y por ficción: si os adentráis sin luz ni comida, el director lo hace pesar en la narración y en pruebas de CON, pero no hay cuenta atrás de turnos ni registro de aceite al minuto. Igual con la carga: llevar demasiado da **desventaja en pruebas físicas** y punto, sin tabla de kilos.
+## Hagstone
 
-> Nota de diseño: se quitó el *gimmick* de las antorchas porque añade contabilidad sin aportar tensión real a una mesa mensual de noveles. La frontera ya es dura por los [descansos](../nucleo/descansos.md) y la [magia](../magia/mop.md).
+| Forma | Precio |
+|---|---|
+| Dosis de polvo | 25 gp |
+| Piedra usada (agrietada, una carga) | 50–100 gp |
+| Piedra intacta | ~250 gp |
+
+Detalle en **[Hagstone — la piedra bruja](../hagstone/mineral.md)**.

@@ -16,9 +16,9 @@ Todo ese bono ya está escrito en la ficha. El jugador tira, suma, canta el tota
 | Muy difícil | 25 | Al límite de lo humano |
 | Casi imposible | 30 | Hazaña legendaria |
 
-La escala va de diez en diez a propósito: es fácil de recordar y «DC 15» no necesita traducción. Un personaje competente de nivel bajo supera lo normal (DC 15) poco más de la mitad de las veces; lo difícil (DC 20) es una apuesta de verdad.
+Escala de diez en diez. Un personaje competente de nivel bajo supera lo normal (DC 15) algo más de la mitad de las veces; lo difícil (DC 20) es una apuesta de verdad.
 
-## El +½ nivel: por qué está
+## El bono por nivel (½ nivel)
 
 Subir de nivel te hace mejor **en todo**, no solo en combate. El bono por nivel es **⌈nivel / 2⌉** (la mitad, redondeando hacia arriba):
 
@@ -31,7 +31,7 @@ Subir de nivel te hace mejor **en todo**, no solo en combate. El bono por nivel 
 | 9–10 | +5 |
 | 11–12 | +6 |
 
-Esto hace que las DC altas sigan importando a nivel alto, en vez de volverse trámite. Un héroe de nivel 12 con un buen atributo (+2) tira a +8: la dificultad «difícil» (DC 20) aún le falla más de la mitad de las veces, y existe DC 25 para lo que de verdad es una proeza.
+Un héroe de nivel 12 con un buen atributo (+2) tira a +8: la DC 20 aún le falla más de la mitad de las veces.
 
 ## Ventaja y desventaja
 
@@ -39,7 +39,7 @@ Esto hace que las DC altas sigan importando a nivel alto, en vez de volverse tr�
 - **Desventaja**: tiras **2d20 y te quedas con el peor**. La imponen las malas condiciones, las heridas o un entorno hostil.
 - **No se acumulan.** Dos fuentes de ventaja siguen siendo ventaja (un solo par de dados). Si tienes ventaja y desventaja a la vez, se cancelan y tiras un único d20.
 
-La ventaja vale, de media, unos **+4 a +5** en el tramo donde más importa (cuando necesitas 11+), y menos en los extremos. Por eso las habilidades dan ventaja en vez de un número: suben tu fiabilidad sin inflar los totales.
+La ventaja vale, de media, unos **+4 a +5** cuando necesitas 11 o más.
 
 ## Probabilidades (para el director)
 
@@ -57,7 +57,7 @@ Con **ventaja**, suma aproximadamente estos puntos porcentuales: +9 cuando part�
 
 ## Pifia y crítico en pruebas
 
-Por defecto, en pruebas que no son de combate **no hay** pifia ni crítico automáticos: un 1 natural es simplemente un total bajo y un 20 natural un total alto. (En **[combate](../combate/combate.md)** sí: 20 natural es crítico, 1 natural es pifia.) El director puede, si quiere, tratar un 20 natural como un éxito con un detalle a favor y un 1 natural como un fallo con una complicación.
+En las pruebas que no son de combate **no hay** pifia ni crítico automáticos: un 1 natural es un total bajo y un 20 natural, un total alto. En **[combate](../combate/combate.md)** sí: 20 natural es crítico y 1 natural, pifia. El director puede tratar un 20 natural como éxito con un detalle a favor y un 1 natural como fallo con complicación.
 
 ## Tiradas enfrentadas
 

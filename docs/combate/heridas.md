@@ -44,9 +44,7 @@ Es la reserva pequeña y casi fija: tu carne. Poca, y crece muy despacio.
 
 Cuando llegas a 0 PG quedas **fuera de combate** y **gravemente herido**. En vez de morir sin más, tiras en la **tabla de heridas** (d12): el resultado va de «un susto y una cicatriz» a «esto te va a matar si nadie actúa ya».
 
-> *(Abierto: la tabla de heridas definitiva aún está por cerrar. Borrador funcional abajo.)*
-
-### Tabla de heridas (borrador, d12)
+### Tabla de heridas (d12)
 
 | d12 | Herida |
 |---|---|

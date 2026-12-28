@@ -1,12 +1,10 @@
-# Convertir módulos OSR
+# Convertir módulos
 
-Hagstone está hecho para correr módulos de la vieja escuela (OSR) **sin reescribirlos**: la campaña actual y cualquier módulo de la misma familia.
-
-La idea: los bloques de monstruo OSR traen casi todo lo que necesitas; solo hay que **traducir cuatro campos**.
+Hagstone puede correr módulos de otros juegos **sin reescribirlos**: traen casi todo lo que hace falta en los bloques de monstruo y solo hay que **traducir cuatro campos**.
 
 ## Tabla de conversión rápida
 
-| Campo del módulo OSR | En Hagstone |
+| Campo del módulo | En Hagstone |
 |---|---|
 | **CA ascendente** [entre corchetes] | **CA tal cual**. Es la misma escala. Si solo da CA descendente, CA Hagstone ≈ 19 − (CA descendente). |
 | **Dados de Golpe (HD)** | **Puntos de golpe**: d8 por HD (media 4–5 por dado, o tirada). Un monstruo de 3 HD ≈ 14 pg. |
@@ -15,7 +13,7 @@ La idea: los bloques de monstruo OSR traen casi todo lo que necesitas; solo hay 
 
 ## Pruebas «X-en-6» → DC
 
-Los módulos OSR expresan muchas probabilidades como «X-en-6» (forzar puertas, oír ruidos, una trampa que salta). Conviértelas a DC buscando la probabilidad equivalente con un d20 a pelo (bono 0):
+Los módulos expresan muchas probabilidades como «X-en-6» (forzar puertas, oír ruidos, una trampa que salta). Conviértelas a DC buscando la probabilidad equivalente con un d20 a pelo (bono 0):
 
 | Original | Probabilidad | DC en Hagstone |
 |---|---|---|
@@ -40,13 +38,13 @@ Los módulos tiran «1d8 bandidos» o «2d6 kobolds». Con un grupo de **3 jugad
 1. **Recortar el número** al **65–75 %** del original (redondeando a la baja): «2d6 orcos» → un grupo de 3–4.
 2. **Regla de esbirros**: los secuaces sin nombre tienen **1 pg** y caen con cualquier golpe que acierte; atacan en grupo. Útil para que una horda dé sensación de horda sin alargar el combate.
 
-## Ajuste para grupo pequeño (3 + 1 ocasional)
+## Ajuste para grupo pequeño
 
-La campaña es de **3 jugadores fijos** y uno que viene a veces. Por defecto:
+Con **3 jugadores fijos** (y uno ocasional), por defecto:
 
 - Enemigos al **65–75 %** del recuento del módulo.
 - Un **PNJ aliado o mercenario** (~5 gp/día) disponible en el hub para los sitios duros, que los jugadores pueden contratar.
-- Los módulos OSR asumen 4–8 PJ; no los corras «a pelo» con 3 o será una carnicería.
+- Los módulos asumen 4–8 PJ; no los corras «a pelo» con 3 o será una carnicería.
 
 ## Flujo de trabajo del director
 

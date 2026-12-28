@@ -1,42 +1,84 @@
 # Combate
 
-El combate usa el mismo motor que todo lo demás: **d20 + bono ≥ número objetivo**. No hay reglas nuevas que aprender, solo dónde apuntar el d20.
-
 ## Secuencia de un asalto
 
-1. **Iniciativa**: al empezar el combate, cada bando (o cada personaje, a gusto del director) tira **d20 + modificador de DES**; actúa de mayor a menor. Se mantiene el orden toda la escena.
-2. En tu turno puedes **moverte y hacer una acción** (atacar, lanzar un conjuro, usar un objeto, una maniobra).
+1. **Iniciativa**: al empezar el combate, cada personaje tira **d20 + modificador de DES** (los enemigos tiran como bando; el director usa su bono). Actúa de mayor a menor; el orden se mantiene toda la escena.
+2. En tu turno puedes **moverte** y hacer **una acción** (atacar, lanzar un conjuro, usar un objeto, una proeza).
 3. El combate termina cuando un bando cae, huye o se rinde.
 
-No hay cuadrícula obligatoria: se juega por posición narrada («estás en la puerta», «te separan dos pasos»). Si usáis mapa en Foundry, las distancias son orientativas.
+No hay cuadrícula: se juega por posición narrada («estás en la puerta», «te separan dos pasos»). 1 paso = 1,5 m.
 
 ## Atacar
 
 > **d20 + bono de ataque + modificador (FUE cuerpo a cuerpo / DES a distancia) ≥ CA del objetivo**
 
-- El **bono de ataque** sale de tu clase y nivel; está escrito en la ficha. (A diferencia de las pruebas, en el ataque no se suma además el ½ nivel aparte: el bono de ataque de la clase ya incluye la progresión marcial.)
-- La **CA** (clase de armadura) es ascendente: cuanto más alta, más difícil acertar. Sin armadura es 10; la armadura y el escudo la suben. Compatible con los valores de CA ascendente de los módulos OSR.
-- Si igualas o superas la CA, **aciertas** y tiras daño.
+- El **bono de ataque** sale de la tabla de tu [clase](../clases/clases.md); está escrito en la ficha. No se suma el ½ nivel aparte: ya va incluido.
+- La **CA** es ascendente: sin armadura 10; armadura y escudo la suben (tabla en [Equipo](../equipo/equipo.md)).
+- Si igualas o superas la CA, **aciertas** y tiras daño: **dado del arma + modificador** (FUE cuerpo a cuerpo; DES si el arma es fina o es a distancia).
 
 ### Crítico y pifia
 
-- **20 natural** = crítico: **daño doble** (tira los dados de daño dos veces, o duplica el resultado; elige una convención y mantenla). Además, el daño del crítico va **directo a los PG**, ignorando el Aguante.
-- **1 natural** = pifia: fallas y algo va mal (arma trabada, pierdes posición, el director narra una complicación o tira en una tabla de pifias). Nunca te hieres a ti mismo salvo que la ficción lo pida.
+- **20 natural** = crítico: **daño doble** (tira el daño dos veces y suma las dos tiradas). Además, el daño del crítico va **directo a los PG**, ignorando el Aguante.
+- **1 natural** = pifia: fallas y tiras en la tabla de pifia.
+
+**Tabla de pifia (d6)**
+
+| d6 | Resultado |
+|---|---|
+| 1–2 | **Equilibrio**: desventaja en tu siguiente ataque. |
+| 3–4 | **Guardia baja**: el enemigo tiene ventaja en su siguiente ataque contra ti. |
+| 5–6 | **Mala suerte**: pierdes 1d4 de Aguante (rasguño, barro, empujón) y no pasa nada más. |
 
 ## Daño
 
-Daño = **dado del arma + modificador** (FUE cuerpo a cuerpo, DES en algunas armas arrojadizas/finas). Los dados de arma son los habituales (daga d4, espada d8, mandoble d10/d12…).
+El daño se resta del **Aguante**. Solo el **sobrante** (cuando el golpe supera el Aguante que te queda), los **críticos** y el daño que no puedes esquivar tocan los **PG**. Al llegar a 0 PG, tiras en la tabla de heridas: **[Daño y heridas](heridas.md)**.
 
-El daño se resta del **Aguante**. Solo el **sobrante** (cuando el golpe supera el Aguante que te queda), los **críticos** y el daño que no puedes esquivar tocan los **PG**.
+## Acciones en tu turno
 
-Cómo se reparten Aguante y PG y qué pasa al llegar a 0: **[Daño y heridas](heridas.md)**.
+| Acción | Qué hace |
+|---|---|
+| **Atacar** | Ataque cuerpo a cuerpo o a distancia contra un objetivo. |
+| **Lanzar conjuro** | Ver **[Lanzar conjuros](../magia/magia.md)**. |
+| **Proeza** | **[Proeza menor](proezas.md)**: acompaña a tu ataque. **Proeza mayor**: sustituye a tu ataque. |
+| **Esquivar** | Los ataques contra ti tienen desventaja hasta el inicio de tu siguiente turno. |
+| **Ayudar** | Un aliado que pueda verte u oír gana ventaja en su siguiente tirada. |
+| **Agarrar** | Tirada enfrentada de FUE contra FUE o DES: si ganas, el objetivo queda **apresado**. |
+| **Empujar** | Tirada enfrentada de FUE: si ganas, mueves al objetivo 1 paso (o lo derribas si te saca 5 o más). |
+| **Preparar** | Eliges una acción y un disparador («cuando cruce la puerta, disparo»); la haces cuando ocurra. |
+| **Usar objeto** | Beber un remedio, encender una antorcha, tirar polvo, abrir una puerta… |
+| **Huir** | Tirada enfrentada de DES contra el enemigo más cercano (CON en persecuciones largas); si ganas, te separas. Los enemigos tienen un ataque de oportunidad si estás en cuerpo a cuerpo. |
 
-## Maniobras y trucos
+**Moverte**: hasta unas 10 varas (15 pasos) por turno. No hay carreras con contadores: si necesitas más distancia, es una prueba de Atletismo.
 
-Para lo que no es «pego con el arma» (desarmar, empujar, cegar con arena, trabar a dos a la vez), el director pide una **prueba** del atributo que encaje contra una DC, o una **[tirada enfrentada](../nucleo/pruebas.md#tiradas-enfrentadas)** si hay un rival activo. Los **[proezas](proezas.md)** son la versión con nombre y efecto garantizado de estas maniobras.
+## Cobertura
+
+- **Media cobertura** (muro bajo, árbol, esquina): +2 CA contra ataques a distancia.
+- **Cobertura total**: no se te puede atacar con ataques normales; el director decide si un conjuro de área llega.
+
+## Atacar a distancia
+
+Si tienes un enemigo en cuerpo a cuerpo contigo, tus ataques a distancia tienen **desventaja**.
+
+## Condiciones
+
+| Condición | Efecto |
+|---|---|
+| **Aturdido** | Pierdes tu próxima acción; atacar contra ti tiene ventaja. |
+| **Cegado** | Desventaja en tus ataques de vista o a distancia; los ataques contra ti tienen ventaja. |
+| **Derribado** | Desventaja en tus ataques; los ataques cuerpo a cuerpo contra ti tienen ventaja. Te levantas gastando tu movimiento. |
+| **Apresado** | No puedes moverte; desventaja en ataques y en tiradas de DES. |
+| **Asustado** | Desventaja en tus tiradas mientras veas la fuente del miedo; no puedes acercarte a ella. |
+| **Envenenado** | Desventaja en ataque y pruebas físico-competitivas según el veneno. |
+| **Inconsciente** | No actúas, no oyes; los ataques contra ti tienen ventaja y en cuerpo a cuerpo son críticos si aciertan. |
+
+Las condiciones duran lo que diga su fuente (un conjuro, un veneno, un asalto) o hasta que alguien gaste una acción en quitarlas (lavar ojos, levantar a un aliado, etc.).
+
+## Maniobras sueltas
+
+Para lo que no es «pego con el arma» y no tiene proeza con nombre (cegar con arena, trabar una puerta, volcar una mesa), el director pide una **prueba** del atributo que encaje contra una DC, o una **[tirada enfrentada](../nucleo/pruebas.md#tiradas-enfrentadas)** si hay un rival activo.
 
 ## Defensa, huida y persecución
 
-- **Defenderte** de un peligro que no viene de tu propia acción (una trampa que salta, un aliento de dragón de área) es una **prueba** del atributo adecuado contra la DC del peligro (DES para esquivar, CON para aguantar, VOL para no quebrarte).
-- **Huir** de un combate es posible casi siempre, pero deja al enemigo un ataque de oportunidad o una persecución: tirada enfrentada de DES (o CON en terreno largo) para abrir hueco.
-- **Monstruos y PNJ**: cómo leer sus bloques y convertir módulos OSR en **[Convertir módulos](../conversion/conversion.md)**.
+- **Defenderte** de un peligro que no viene de tu acción (trampa, aliento de área) es una **prueba** del atributo adecuado contra la DC del peligro (DES para esquivar, CON para aguantar, VOL para no quebrarte).
+- **Persecución**: tres rondas de tiradas enfrentadas de CON (o DES en terreno complicado); el que gane dos, gana distancia. Si el perseguidor gana por 5 o más, alcanza.
+- **Monstruos y PNJ**: bloques en el **[Bestiario](../mesa/bestiario.md)** y cómo convertir módulos en **[Convertir módulos](../conversion/conversion.md)**.

@@ -1,6 +1,6 @@
 # Corrupción y cicatrices
 
-Mirar demasiado al otro lado, o abusar del polvo, deja **marca**. La corrupción de la hagstone es deliberadamente **ligera de mecánica**: un número que baja y una frase anotada en la ficha. El resto lo pone la historia.
+Mirar demasiado al otro lado, o abusar del polvo, deja **marca**: un punto de Suerte que se pierde y una frase anotada en la ficha.
 
 ## La marca de corrupción
 
@@ -9,11 +9,7 @@ Cuando algo «te ve mirar» (fallas la VOL DC 15 al [mirar por el agujero](regla
 1. **Suerte quemada**: pierdes **1 punto de [Suerte](../nucleo/suerte.md) de forma permanente**. Tu máximo baja (de 3 a 2, y así). No vuelve al reiniciar la sesión ni con un descanso normal.
 2. **Una cicatriz**: tiras (o eliges) en la **tabla d20** de abajo y la anotas en la ficha como una frase. El director la usa como gancho, desventaja puntual o impedimento narrativo cuando encaje.
 
-> **Recuperación** *(abierto)*: David quiere que el Suerte quemada y las cicatrices **se puedan** recuperar, pero que no sea trivial —una peregrinación, un pacto, un precio—. La vía concreta la fija la campaña. Hasta entonces, la marca se queda.
-
-## Tono
-
-Fantasía oscura rural, sin terror extremo: cuervos, sombras que tardan, sal que escuece, nombres perdidos. Nada de vísceras. La mitad de las cicatrices son puro sabor y el director las saca cuando vienen a cuento.
+**Recuperar una marca** no es trivial: exige una peregrinación a un lugar sagrado, un pacto con algo del otro lado o el precio que fije el director en la campaña. Una cicatriz deja efecto permanente salvo que esa vía diga lo contrario; la Suerte quemada vuelve con la misma vía.
 
 ## Tabla de cicatrices (d20)
 
@@ -41,5 +37,3 @@ Tira o elige. Si repites una que ya tienes, tira otra.
 | 18 | **Sin reflejo** | No apareces en espejos ni en agua quieta; los animales no te miran. |
 | 19 | **Voz ajena** | Hablas dormido en otra lengua; quien duerma cerca, oye secretos. |
 | 20 | **Lunático** | Con luna llena: desventaja en VOL y en trato social. |
-
-Las más duras mecánicamente son 5, 7, 16 y 20; las demás son, sobre todo, folk que el director teje en la ficción.

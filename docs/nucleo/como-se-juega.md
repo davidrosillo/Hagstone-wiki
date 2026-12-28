@@ -22,7 +22,7 @@ Esto vale para **todo**: trepar un muro, resistir un veneno, acertar con la espa
 | Muy difícil | 25 |
 | Casi imposible | 30 |
 
-Es una escala de diez en diez y fácil de recordar: 10 fácil, 15 normal, 20 difícil… Detalle y probabilidades en **[Pruebas y dificultad](pruebas.md)**.
+Escala de diez en diez: 10 fácil, 15 normal, 20 difícil, 25 muy difícil, 30 casi imposible. Detalle y probabilidades en **[Pruebas y dificultad](pruebas.md)**.
 
 ## Las tres piezas que modifican una tirada
 
@@ -40,6 +40,10 @@ Es una escala de diez en diez y fácil de recordar: 10 fácil, 15 normal, 20 dif
 
 Cada personaje tiene **[Suerte](suerte.md)**: puntos que gastas para repetir una tirada que acaba de salir mal. Es lo que convierte una mala racha de dados en algo soportable.
 
-## Y una advertencia
+## Ejemplo
 
-La magia de este mundo no es gratis. Cada conjuro acerca el **[desastre mágico](../magia/mop.md)**, y el mineral que permite forzarla —la **[hagstone](../hagstone/mineral.md)**— se cobra en suerte y en cordura. Aquí lanzar un hechizo es una decisión, no un recurso que se gasta sin pensar.
+*Ana quiere saltar una grieta. Su bono de Atletismo es +3 (Atributo +1, ½ nivel +2). El director dice «DC 15». Ana tira 13, canta 16: lo consigue. Si hubiera tenido Atletismo entre sus habilidades, habría tirado dos d20 y se habría quedado el mejor.*
+
+## La magia se paga
+
+Cada conjuro lanzado hace crecer el rango del **[contador de MOP](../magia/mop.md)**, y cuando detona se tira en la tabla de caos. La **[hagstone](../hagstone/mineral.md)** sirve para forzar la magia o anular ese riesgo, pero cuesta en Suerte y deja cicatrices.
