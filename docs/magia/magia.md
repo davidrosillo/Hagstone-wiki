@@ -21,6 +21,16 @@ Puedes lanzar **cualquier conjuro de tu lista** del nivel para el que tengas lan
    - Si el conjuro no daña ni resiste, se aplica lo que dice su descripción.
 3. **Después de lanzar**, tiras por la **[magia oscura y peligrosa (MOP)](mop.md)**. Es obligatorio y no se puede saltar salvo con una hagstone.
 
+## Crítico y pifia
+
+Las tiradas de magia siguen la regla general de [Pruebas y dificultad](../nucleo/pruebas.md#critico-y-pifia):
+
+- **Ataque mágico:** 20 natural = crítico: daño doble y directo a PG; si el conjuro añade otro efecto al acertar, también se aplica. 1 natural = pifia: falla y tiras en la tabla de pifia de [combate](../combate/combate.md#critico-y-pifia). El lanzamiento se ha hecho igual: gastas el lanzamiento y tiras MOP después.
+- **Tirada de salvación del objetivo:** 20 natural = éxito crítico: no recibe daño ni efecto secundario (si el conjuro hace la mitad de daño al salvar, no recibe nada). 1 natural = pifia: falla automáticamente, recibe el efecto completo y el director añade una complicación (duración máxima, condición añadida, 1d4 de AG extra…).
+- **Conjuros sin tirada** (ni ataque ni salvación): se aplican tal cual; no hay crítico ni pifia.
+- **Tirada enfrentada** (por ejemplo, *Rompehechizos*): 20 natural gana y 1 natural pierde, como cualquier tirada enfrentada.
+- **MOP:** no es una prueba con modificador; no tiene crítico ni pifia. Un 20 natural en MOP no es un crítico: si está dentro del rango, detona.
+
 ## El contador MOP
 
 Cada lanzador lleva su **contador de MOP**: empieza la expedición en «solo detona con un 20» y, con cada conjuro lanzado, el rango peligroso crece en 1 (20 → 19–20 → 18–20…). Al lanzar, tiras un d20: si cae dentro del rango, la magia se tuerce.

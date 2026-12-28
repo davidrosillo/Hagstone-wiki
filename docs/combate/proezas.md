@@ -13,6 +13,16 @@ Gana el total más alto; en empate, no pasa nada (el rival resiste). Si ganas, l
 - **Proeza mayor** (tumbar, desarmar, aturdir un asalto): se **declara antes de atacar** y **sustituye tu ataque** de ese turno. Arriesgas tu acción a cambio de un efecto fuerte.
 - **Proeza menor** (empujar un paso, distraer, ganar posición): **acompaña a tu ataque** normal; si aciertas el ataque, además resuelves la proeza con la tirada enfrentada.
 
+## Crítico y pifia
+
+Una proeza es una tirada enfrentada, así que también puede salir crítica o pifia. Se leen en la cara del d20 de cada participante:
+
+- **20 natural:** ganas la tirada aunque tu total sea menor (si ambos sacáis 20, gana el total más alto). Además, el rival tiene un dado de desventaja en su siguiente tirada.
+- **1 natural:** pierdes la tirada aunque tu total sea mayor (si ambos sacáis 1, pierde el total más bajo). Además, tiras en la tabla de pifia de [combate](combate.md#critico-y-pifia).
+- Si el 20 o el 1 es del rival, el efecto se aplica a tu contra: su crítico te deja con un dado de desventaja en tu siguiente tirada y su pifia le hace tirar en la tabla (y te deja ganar la proeza).
+
+El crítico o la pifia del ataque que acompaña a una proeza menor no se trasladan a la tirada de la proeza: son tiradas distintas y cada una tiene su propio 20 y su propio 1. Una proeza mayor no hace tirada de ataque: solo la enfrentada.
+
 ## Atributo de la proeza
 
 El atributo lo marca la maniobra: derribar y desarmar por fuerza → FUE; fintar, cegar, zancadillear → DES; amedrentar o romper la moral → CAR o VOL. El director dice cuál.

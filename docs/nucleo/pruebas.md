@@ -16,7 +16,7 @@ Todo ese bono ya está en la ficha. El jugador tira, suma, canta el total. Si ig
 | Muy difícil | 25 | Al límite de lo humano |
 | Casi imposible | 30 | Hazaña legendaria |
 
-Escala de diez en diez. Un personaje competente de nivel bajo supera lo normal (DC 15) algo más de la mitad de las veces; lo difícil (DC 20) es una apuesta de verdad.
+Escala de diez en diez. Un personaje competente de nivel bajo supera lo normal (DC 15) cerca de la mitad de las veces; lo difícil (DC 20) es una apuesta de verdad.
 
 ## El bono por nivel (½ nivel)
 
@@ -46,40 +46,60 @@ Cómo se tiran:
 - **Se cancelan uno a uno**: un dado de ventaja y uno de desventaja dejan la tirada normal; dos de ventaja y uno de desventaja dejan un dado de ventaja.
 - **Se acumulan** las fuentes: habilidad + ayuda + herramienta pueden darte dos o tres dados de ventaja. No hay tope; el máximo que suma un dado es **+6** (y el máximo que resta, **−6**).
 - **Solo un aliado** puede ayudar en la misma tirada. En combate, ayudar consume tu acción.
-- Los dados de ventaja no cambian el d20: lo tiras igual y sumas o restas el d6 que corresponda.
+- Los dados de ventaja no cambian el d20: lo tiras igual y sumas o restas el d6 que corresponda. **No tiran un segundo d20**, así que no aumentan la probabilidad de sacar un 20 natural ni un 1 natural.
 
 **Ejemplo.** Ana salta una grieta: bono total +3, DC 15. Tira 13: 16, lo consigue. Si además tiene la habilidad **Atletismo**, suma un dado de ventaja: tira 1d6, saca 4 y canta 20. Si tuviera un dado de desventaja (por ejemplo, barro hasta las rodillas), restaría el 1d6.
 
 ### Probabilidades
 
-Probabilidad de éxito con un solo d20, según tu bono total (modificador + ½ nivel):
+Probabilidad de éxito con un solo d20, contando ya que un **20 natural siempre acierta** y un **1 natural siempre falla**, según tu bono total (modificador + ½ nivel):
 
 | Bono total | DC 10 | DC 15 | DC 20 | DC 25 |
 |---|---|---|---|---|
-| +0 | 55 % | 30 % | 5 % | — |
-| +2 | 65 % | 40 % | 15 % | — |
+| +0 | 55 % | 30 % | 5 % | 5 % |
+| +2 | 65 % | 40 % | 15 % | 5 % |
 | +5 | 80 % | 55 % | 30 % | 5 % |
 | +7 | 90 % | 65 % | 40 % | 15 % |
-| +10 | 100 % | 80 % | 55 % | 30 % |
+| +10 | 95 % | 80 % | 55 % | 30 % |
 
 Con dados de ventaja, la probabilidad sube; con dados de desventaja, baja. Ejemplo para un bono total de **+3**:
 
 | Dados netos | DC 10 | DC 15 | DC 20 | DC 25 |
 |---|---|---|---|---|
-| 2 de desventaja | 48 % | 23 % | 2 % | — |
-| 1 de desventaja | 53 % | 28 % | 5 % | — |
-| Normal | 70 % | 45 % | 20 % | — |
-| 1 de ventaja | 87 % | 63 % | 38 % | 12 % |
-| 2 de ventaja | 92 % | 67 % | 42 % | 17 % |
-| 3 de ventaja | 95 % | 70 % | 45 % | 20 % |
+| 2 de desventaja | 48 % | 23 % | 6 % | 5 % |
+| 1 de desventaja | 53 % | 27 % | 8 % | 5 % |
+| Normal | 70 % | 45 % | 20 % | 5 % |
+| 1 de ventaja | 87 % | 63 % | 38 % | 13 % |
+| 2 de ventaja | 91 % | 67 % | 42 % | 18 % |
+| 3 de ventaja | 93 % | 70 % | 45 % | 20 % |
 
 Un dado de ventaja vale, de media, unos **+3,5** (lo que saca un d6), pero lo que importa es el **más alto** de todos los dados: por eso los dados extra adicionales dan cada vez menos. La ventaja se nota más cuando la tirada está difícil.
 
-## Pifia y crítico
+## Crítico y pifia
 
-- En una **prueba suelta** no hay crítico ni pifia automáticos: un 1 natural es un total bajo y un 20 natural, un total alto; se mira el total. El director puede tratar un 20 como éxito con un detalle a favor y un 1 como fallo con complicación.
-- En **[combate](../combate/combate.md)**, 20 natural es crítico y 1 natural, pifia, con sus consecuencias propias.
-- En un **[reto](#retos)**, 20 natural es crítico (cuenta como acierto y el siguiente tirador gana 1 dado de ventaja) y 1 natural es pifia (cuenta como fallo y el siguiente tirador gana 1 dado de desventaja). El crítico no cuenta doble y la pifia no tira en ninguna tabla.
+Toda tirada que use **1d20 + modificador** —pruebas, tiradas de salvación, ataques (de arma o de conjuro), iniciativa, tiradas enfrentadas, proezas, retos y cualquier otra que pida el director— puede salir **crítica** o **pifia**. Se leen en la cara del d20, antes de sumar:
+
+- **20 natural = crítico.** Éxito automático (si la acción era posible) y el efecto se refuerza según el tipo de tirada.
+- **1 natural = pifia.** Fallo automático, aunque el total llegue a la DC, y el efecto se complica según el tipo de tirada.
+
+No es crítico sacar un total de 20, sino un **20 natural**; no es pifia un total de 1, sino un **1 natural**. El modificador y los dados de ventaja no cambian esto: un 20 natural siempre es crítico y un 1 natural siempre es pifia. Los dados de ventaja no tiran un segundo d20, así que no aumentan la probabilidad de 20 ni de 1.
+
+| Tirada | 20 natural (crítico) | 1 natural (pifia) |
+|---|---|---|
+| **Prueba** de atributo o habilidad | Éxito automático + un beneficio extra | Fallo automático + una complicación |
+| **Tirada de salvación** | Éxito automático; no recibes daño ni efecto secundario (si el conjuro hace la mitad de daño al salvar, no recibes nada) | Fallo automático; recibes el efecto completo y una complicación (duración máxima, condición añadida, 1d4 de AG extra…) |
+| **Ataque** de arma o de conjuro | Acierto; daño doble y directo a PG. Si el conjuro no hace daño, efecto + un beneficio extra | Fallo + tira en la tabla de pifia de combate |
+| **Tirada enfrentada** | Ganas la tirada; si ambos sacan 20, gana el total más alto | Pierdes la tirada; si ambos sacan 1, gana el total más alto |
+| **Proeza o maniobra de combate** | Ganas la tirada y el rival tiene un dado de desventaja en su siguiente tirada | Pierdes la tirada y tiras en la tabla de pifia de combate |
+| **Reto** | Acierto + el siguiente tirador gana un dado de ventaja | Fallo + el siguiente tirador gana un dado de desventaja |
+| **Iniciativa** | Actúas el primero | Actúas el último |
+
+- Un **beneficio extra** es algo coherente con la escena: más información, terminar antes, pasar inadvertido, conservar el recurso, dejar al rival en desventaja… Lo concede el director.
+- Una **complicación** es una de las de [Consecuencias del fallo](#consecuencias-del-fallo).
+- Un crítico **no hace posible lo imposible**: si la acción no era posible, no se tira.
+- En una **tirada enfrentada de combate** (proeza, agarrar, empujar, huir, persecución), además del resultado, el que gana con un 20 natural impone al rival un dado de desventaja en su siguiente tirada, y el que pierde con un 1 natural tira en la tabla de pifia. Si ambos sacan 20 o ambos 1, se comparan totales y solo el que gana o pierde, respectivamente, obtiene ese efecto.
+- En **iniciativa**, si varios sacan 20, actúan primero entre ellos por total; si varios sacan 1, actúan últimos entre ellos por total.
+- **No son pruebas** las tiradas de d20 sin modificador que no resuelven una acción: MOP, polvo de hagstone y las tablas de heridas, cicatrices o caos. No tienen crítico ni pifia. En particular, en MOP un 20 natural no es un crítico: es el peor resultado si está dentro del rango.
 
 ## Retos
 
@@ -92,7 +112,7 @@ Un **reto** es una prueba de grupo que se resuelve en varias tiradas. Sirve para
 
 - **Objetivo: 3 aciertos antes de Y fallos.** Cada tirada que iguala o supera la DC es un acierto; la que no, un fallo. En cuanto se llega a 3 aciertos, el grupo lo logra; al llegar a Y fallos, fracasa.
 - **Por turnos.** Se tira de uno en uno, en un orden fijado antes de empezar (por ejemplo, el orden de la mesa). En su turno, el jugador describe qué hace; el director dice qué tira y a qué DC; y se resuelve. Nada de tiradas a la vez.
-- **Crítico y pifia.** Si en el d20 sale un **20 natural**, es crítico: acierto y el siguiente tirador recibe 1 dado de ventaja. Si sale un **1 natural**, es pifia: fallo y el siguiente tirador recibe 1 dado de desventaja. El dado se gasta en la tirada siguiente; si el siguiente ya tiene dados de desventaja, se cancelan.
+- **Crítico y pifia.** Si en el d20 sale un **20 natural**, es crítico: acierto y el siguiente tirador recibe 1 dado de ventaja. Si sale un **1 natural**, es pifia: fallo y el siguiente tirador recibe 1 dado de desventaja. El dado se gasta en la tirada siguiente; si el siguiente ya tiene dados de desventaja, se cancelan. En un reto, el crítico no cuenta doble y la pifia no tira en la tabla de pifia: su efecto es el dado para el siguiente.
 - **Y lo fija la situación**, y el director lo dice antes de la primera tirada: **2** muy duro, **3** tenso, **4** justo, **5** favorable.
 - Los dados de ventaja y de desventaja funcionan como en cualquier prueba: pueden venir de habilidades, ayuda, equipo, etc.
 - **Un reto no se repite.** Si el grupo fracasa, la situación cambia y se sigue desde ahí; no se vuelve a tirar lo mismo.
@@ -114,7 +134,7 @@ Un reto de 3 aciertos dura unas **4 tiradas** de media (una ronda y media con tr
 
 Un fallo nunca es «no pasa nada»: la escena cambia. El director tiene dos herramientas:
 
-- **Fallo por poco: «lo consigues, pero…».** Si el total se queda a 1-2 de la DC, el director puede ofrecer un éxito con coste. Aceptas una complicación (ver abajo) y la acción sale adelante. Si prefieres un éxito limpio, gasta 1 punto de **[Suerte](suerte.md)** (si el director lo permite; es la misma regla de Suerte de siempre).
+- **Fallo por poco: «lo consigues, pero…».** Si el total se queda a 1-2 de la DC, el director puede ofrecer un éxito con coste. Aceptas una complicación (ver abajo) y la acción sale adelante. Si prefieres un éxito limpio, gasta 1 punto de **[Suerte](suerte.md)** (si el director lo permite; es la misma regla de Suerte de siempre). Un **1 natural** no entra aquí: es pifia y no se convierte; se repite la tirada.
 - **Complicación.** El director elige una consecuencia concreta, no un «no»:
   - **Tiempo**: se acaba la luz, alguien llega, se cierra el paso.
   - **Ruido o aviso**: un guardia sospecha, un animal huye, se enciende una alarma.
@@ -127,4 +147,4 @@ En un **reto**, los fallos ya cuentan para Y y la escena avanza con cada uno; no
 
 ## Tiradas enfrentadas
 
-Cuando dos personajes compiten directamente (un pulso, una persecución a pie, una mentira contra una intuición), **ambos tiran d20 + bono** y gana el total más alto; empate, gana quien defiende o repite. Las **[proezas](../combate/proezas.md)** en combate funcionan así.
+Cuando dos personajes compiten directamente (un pulso, una persecución a pie, una mentira contra una intuición), **ambos tiran d20 + bono** y gana el total más alto; empate, gana quien defiende o repite. Un **20 natural** gana la tirada y un **1 natural** la pierde, aunque el total diga otra cosa; si ambos sacan 20 (o ambos 1), se comparan los totales. Las **[proezas](../combate/proezas.md)** en combate funcionan así y añaden los efectos de crítico y pifia de la tabla de [Crítico y pifia](#critico-y-pifia).

@@ -9,6 +9,7 @@ El director describe la situación. Los jugadores dicen qué hacen sus personaje
 - El **modificador** ya está escrito en la ficha (sale del atributo y de tu nivel; nunca lo calculas en mesa).
 - La **DC** (dificultad) la dice el director en voz alta *antes* de tirar.
 - Tiras el d20, sumas el modificador, cantas el total. Si iguala o supera la DC, lo consigues.
+- Un **20 natural** en el d20 es **crítico** y un **1 natural** es **pifia**, en cualquier tirada con modificador (pruebas, ataques, salvaciones, iniciativa…). Se leen en la cara del dado, antes de sumar; efectos en [Pruebas y dificultad](pruebas.md#critico-y-pifia).
 
 Esto vale para **todo**: trepar un muro, resistir un veneno, acertar con la espada, convencer a un guardia. Un dado, una dirección, un número.
 

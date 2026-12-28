@@ -6,7 +6,7 @@
 
 Cada lanzador lleva su propio contador. Al empezar una expedición (tras un [descanso largo](../nucleo/descansos.md)) el rango peligroso es **«solo 20»**.
 
-Cada vez que lanzas un conjuro, **después** de resolverlo, el rango crece en 1 y tiras d20:
+Cada vez que lanzas un conjuro, **después** de resolverlo, el rango crece en 1 y tiras d20. Esta tirada **no es una prueba**: no lleva modificador y no tiene crítico ni pifia. Solo se compara con el rango; por eso, en el primer conjuro, un 20 natural detona (no es un crítico: está dentro del rango).
 
 | Conjuro lanzado en la expedición | Rango peligroso | Detona si sale… |
 |---|---|---|

@@ -21,7 +21,7 @@ La regla de oro: un rasgo único debe **abrir juego nuevo**, no solo sumar un n�
 ## Ejemplos por tipo de personaje
 
 - **Marcial**: *Doble filo* — una vez por combate, haces un [proeza](../combate/proezas.md) mayor sin renunciar a tu ataque. · *Pared* — cuando defiendes a un aliado adyacente, este gana tu CA.
-- **Pícaro / explorador**: *Sombra larga* — en penumbra, tu primer ataque de la escena tiene un dado de ventaja y crítico ampliado (19–20). · *Lengua de camino* — entiendes cualquier lengua hablada, pero no la escribes.
+- **Pícaro / explorador**: *Sombra larga* — en penumbra, tu primer ataque de la escena tiene un dado de ventaja y, si ese ataque saca un 20 natural, el daño es triple. · *Lengua de camino* — entiendes cualquier lengua hablada, pero no la escribes.
 - **Lanzador**: *Mano firme* — una vez por sesión, ignoras una tirada de [MOP](../magia/mop.md). · *Grabador* — puedes sellar un conjuro conocido en una [hagstone](../hagstone/reglas.md) para lanzarlo más tarde sin memorizarlo*.
 - **Social**: *Nombre que pesa* — una vez por sesión, un PNJ razonable te concede un favor pequeño por tu reputación. · *Juramento* — si empeñas tu palabra en voz alta, ganas un dado de ventaja en todo lo que la cumpla, y una cicatriz si la rompes.
 

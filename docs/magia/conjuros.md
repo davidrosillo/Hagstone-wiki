@@ -5,6 +5,7 @@ Cada lanzador puede lanzar **cualquier conjuro de su lista** del nivel para el q
 - **DC del conjuro** = 10 + tu bono de prueba del atributo de magia (modificador + ½ nivel).
 - **Ataque mágico** = d20 + tu bono de prueba del atributo de magia contra la CA del objetivo.
 - **1 paso** = 1,5 m. **Radio** = cuántos pasos alcanza el área desde el punto elegido.
+- Un conjuro con **ataque mágico** o **tirada de salvación** puede salir crítico o pifia; los efectos están en [Lanzar conjuros](magia.md#critico-y-pifia). Los conjuros que no piden tirada (por ejemplo, *Dardo hechicero*) no tienen crítico ni pifia.
 
 ## Mago (arcano, INT) — hasta 4.º nivel
 

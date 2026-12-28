@@ -64,7 +64,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 **Dado de aguante** d12 · **Ataque** marcial · **Competencias**: armas simples y marciales, armaduras ligeras y escudos · **Habilidades** 3
 
 - **Nivel 1 — Furia**: una vez por combate, como acción gratuita, entras en furia hasta que caes o el combate acaba: **un dado de ventaja en ataques cuerpo a cuerpo** y **+2 al daño**; los ataques contra ti tienen **un dado de ventaja**.
-- **Nivel 5 — Brutal**: tus críticos cuerpo a cuerpo se producen con **19–20**.
+- **Nivel 5 — Brutal**: tus críticos cuerpo a cuerpo hacen **daño triple** (tira el daño tres veces y suma) en lugar de doble.
 - **Nivel 9 — Indomable**: un dado de ventaja en las tiradas de salvación de CON y VOL.
 
 **Equipo inicial**: hacha de guerra, armadura de cuero, equipo de aventurero, 5 gp.
@@ -86,7 +86,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 
 - **Nivel 1 — Rastreador**: eliges un tipo de enemigo (bestias, no-muertos, hadas, humanos…) y un terreno (bosque, colinas, ciénaga…). Un dado de ventaja en pruebas de Supervivencia para rastrear y orientarte en ese terreno, y en las pruebas para seguir a ese tipo de enemigo.
 - **Nivel 5 — Puntería**: +2 al daño de tus ataques a distancia.
-- **Nivel 9 — Tirador**: tus críticos a distancia se producen con **19–20**.
+- **Nivel 9 — Tirador**: tus críticos a distancia hacen **daño triple** (tira el daño tres veces y suma) en lugar de doble.
 
 **Equipo inicial**: arco corto y 20 flechas, daga, armadura de cuero, equipo de aventurero, 10 gp.
 

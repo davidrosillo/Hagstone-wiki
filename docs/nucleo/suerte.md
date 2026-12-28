@@ -5,14 +5,14 @@ La suerte es tu red de seguridad contra una mala racha de dados. No es un atribu
 ## Lo esencial
 
 - Empiezas **cada sesión con 3 puntos de Suerte**.
-- **Gastar 1 de Suerte**: repites una tirada que acabas de hacer (la tuya). Tienes que quedarte con el segundo resultado, aunque sea peor.
+- **Gastar 1 de Suerte**: repites una tirada que acabas de hacer (la tuya). Tienes que quedarte con el segundo resultado, aunque sea peor. Si ese segundo resultado es un **20 natural**, es crítico; si es un **1 natural**, es pifia.
 - Se **reinicia a 3 al empezar cada sesión**: no se acumula de una sesión a otra.
 - Un **[descanso largo](descansos.md)** (varios días en lugar seguro) devuelve **1 punto** gastado, hasta el máximo de 3 de esa sesión.
 
 ## Qué puedes hacer con un punto
 
 - **Repetir una tirada propia** que acaba de salir (prueba, ataque, tirada de salvación). Una vez por tirada.
-- El director puede permitir gastar 1 Suerte para **convertir un fallo por muy poco** (fallaste por 1 o 2) en un **éxito limpio**, si la ficción lo admite. Si el director ha ofrecido un éxito con coste por ese mismo fallo (ver [Pruebas y dificultad](pruebas.md#consecuencias-del-fallo)), la Suerte quita el coste.
+- El director puede permitir gastar 1 Suerte para **convertir un fallo por muy poco** (fallaste por 1 o 2, siempre que no sea un 1 natural: eso es pifia y no se convierte, hay que repetir la tirada) en un **éxito limpio**, si la ficción lo admite. Si el director ha ofrecido un éxito con coste por ese mismo fallo (ver [Pruebas y dificultad](pruebas.md#consecuencias-del-fallo)), la Suerte quita el coste.
 
 No se gasta Suerte por otros ni se «presta». Cada personaje administra el suyo.
 

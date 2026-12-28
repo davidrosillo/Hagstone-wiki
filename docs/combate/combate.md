@@ -2,7 +2,7 @@
 
 ## Secuencia de un asalto
 
-1. **Iniciativa**: al empezar el combate, cada personaje tira **d20 + modificador de DES** (los enemigos tiran como bando; el director usa su bono). Actúa de mayor a menor; el orden se mantiene toda la escena.
+1. **Iniciativa**: al empezar el combate, cada personaje tira **d20 + modificador de DES** (los enemigos tiran como bando; el director usa su bono). Actúa de mayor a menor; el orden se mantiene toda la escena. Un **20 natural** en iniciativa actúa el primero y un **1 natural**, el último; si hay varios, se ordenan entre ellos por total.
 2. En tu turno puedes **moverte** y hacer **una acción** (atacar, lanzar un conjuro, usar un objeto, una proeza).
 3. El combate termina cuando un bando cae, huye o se rinde.
 
@@ -20,6 +20,7 @@ No hay cuadrícula: se juega por posición narrada («estás en la puerta», «t
 
 - **20 natural** = crítico: **daño doble** (tira el daño dos veces y suma las dos tiradas). Además, el daño del crítico va **directo a los PG**, ignorando el Aguante.
 - **1 natural** = pifia: fallas y tiras en la tabla de pifia.
+- Esta es la misma regla para **cualquier ataque**, de arma o de conjuro: 20 natural crítico, 1 natural pifia. El resto de tiradas con d20 + modificador también puede criticar o pifiar; sus efectos están en [Pruebas y dificultad](../nucleo/pruebas.md#critico-y-pifia).
 
 **Tabla de pifia (d6)**
 
@@ -28,6 +29,8 @@ No hay cuadrícula: se juega por posición narrada («estás en la puerta», «t
 | 1–2 | **Equilibrio**: un dado de desventaja en tu siguiente ataque. |
 | 3–4 | **Guardia baja**: el enemigo tiene un dado de ventaja en su siguiente ataque contra ti. |
 | 5–6 | **Mala suerte**: pierdes 1d4 de Aguante (rasguño, barro, empujón) y no pasa nada más. |
+
+Los PNJ y monstruos también tiran en esta tabla cuando pifian un ataque.
 
 ## Daño
 
@@ -47,6 +50,8 @@ El daño se resta del **Aguante**. Solo el **sobrante** (cuando el golpe supera 
 | **Preparar** | Eliges una acción y un disparador («cuando cruce la puerta, disparo»); la haces cuando ocurra. |
 | **Usar objeto** | Beber un remedio, encender una antorcha, tirar polvo, abrir una puerta… |
 | **Huir** | Tirada enfrentada de DES contra el enemigo más cercano (CON en persecuciones largas); si ganas, te separas. Los enemigos tienen un ataque de oportunidad si estás en cuerpo a cuerpo. |
+
+**Agarrar, empujar y huir** son tiradas enfrentadas: un **20 natural** gana la tirada y un **1 natural** la pierde; en combate, el que pierde con un 1 natural tira en la tabla de pifia y el que gana con un 20 natural impone al rival un dado de desventaja en su siguiente tirada (ver [Pruebas y dificultad](../nucleo/pruebas.md#tiradas-enfrentadas)).
 
 **Moverte**: hasta unas 10 varas (15 pasos) por turno. No hay carreras con contadores: si necesitas más distancia, es una prueba de Atletismo.
 
@@ -69,7 +74,7 @@ Si tienes un enemigo en cuerpo a cuerpo contigo, tus ataques a distancia tienen 
 | **Apresado** | No puedes moverte; un dado de desventaja en ataques y en tiradas de DES. |
 | **Asustado** | Un dado de desventaja en tus tiradas mientras veas la fuente del miedo; no puedes acercarte a ella. |
 | **Envenenado** | Un dado de desventaja en ataque y pruebas físico-competitivas según el veneno. |
-| **Inconsciente** | No actúas, no oyes; los ataques contra ti tienen un dado de ventaja y en cuerpo a cuerpo son críticos si aciertan. |
+| **Inconsciente** | No actúas, no oyes; los ataques contra ti tienen un dado de ventaja y los cuerpo a cuerpo que aciertan van directos a PG. |
 
 Las condiciones duran lo que diga su fuente (un conjuro, un veneno, un asalto) o hasta que alguien gaste una acción en quitarlas (lavar ojos, levantar a un aliado, etc.).
 

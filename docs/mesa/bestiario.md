@@ -5,7 +5,7 @@
 **Nombre** · CA · PG · Ataque (bono que suma el monstruo al d20) · Daño · Movimiento (en pasos; 1 paso = 1,5 m) · Notas.
 
 - Los PNJ y monstruos **no llevan Aguante**: tienen una sola cifra de **PG**. Un crítico contra ellos se narra como una herida fea, pero la cuenta es la misma.
-- Atacan con **d20 + su bono de ataque** contra la CA del personaje; si sacan **20 natural**, crítico.
+- Atacan con **d20 + su bono de ataque** contra la CA del personaje; si sacan **20 natural**, crítico, y si sacan **1 natural**, pifia (fallan y el director tira en la tabla de pifia o aplica una complicación equivalente). También tiran pruebas y salvaciones con las mismas reglas: 20 natural crítico, 1 natural pifia.
 - Caen a **0 pg** (o huyen cuando el director vea que la batalla está perdida).
 - Un **paso** es 1,5 m; el movimiento se da como referencia por asalto.
 

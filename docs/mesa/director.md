@@ -26,6 +26,10 @@ Un fallo no para la partida: cambia la escena.
 - **Fallo normal.** No es «no pasa nada»: aplica una complicación y deja que la escena siga. El siguiente intento debe ser distinto o aprovechar lo ocurrido.
 - En un **[reto](../nucleo/pruebas.md#retos)** no hace falta añadir nada: cada fallo ya suma para Y y acerca el fracaso o el desgaste.
 
+## Crítico y pifia
+
+En cualquier tirada con **d20 + modificador**, un **20 natural** es crítico y un **1 natural** es pifia, aunque el total diga otra cosa. No los anules: aplica los efectos de [Pruebas y dificultad](../nucleo/pruebas.md#critico-y-pifia). Los PNJ y monstruos también pifian; cuando lo hagan en combate, tira en la tabla de pifia.
+
 ## Ritmo de campaña: expediciones
 
 El juego está pensado para campañas de exploración por expediciones:
@@ -52,7 +56,7 @@ La [magia](../magia/magia.md) y el [MOP](../magia/mop.md) están para que lanzar
 ## Qué tiras tú
 
 - **Monstruos**: sus ataques, tiradas de salvación y pruebas, con el bono de su bloque convertido ([conversión](../conversion/conversion.md)).
-- **Pifias y caos**: la tabla de pifia en combate y la **tabla de caos** del [MOP](../magia/mop.md) cuando detona.
+- **Pifias y caos**: la tabla de pifia en combate (para PJ y PNJ) y la **tabla de caos** del [MOP](../magia/mop.md) cuando detona.
 - **Nada más por los jugadores.** Su Suerte, sus heridas y sus tiradas son suyas.
 
 ## Preparar una sesión

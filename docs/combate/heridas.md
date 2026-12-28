@@ -35,7 +35,7 @@ Es la reserva pequeña y casi fija: tu carne. Poca, y crece muy despacio.
 ## Cómo se aplica el daño
 
 1. **Golpe normal → Aguante.** Si el daño supera el Aguante que te queda, el **sobrante pasa a PG**.
-2. **Crítico (20 natural) → todo el daño va directo a PG**, ignorando el Aguante. Es la vía corriente por la que un golpe te hiere de verdad.
+2. **Crítico (20 natural) → daño doble y todo va directo a PG**, ignorando el Aguante. Es la vía corriente por la que un golpe te hiere de verdad.
 3. **Daño que no puedes esquivar** (trampas, caídas, veneno, fuego sin escapatoria) → también directo a PG, a criterio del director.
 4. **AG a 0**: no caes. Quedas **sin aliento**; a partir de ahí, cualquier daño va a PG.
 5. **PG a 0**: fuera de combate y tirada en la **tabla de heridas**.
@@ -61,7 +61,7 @@ Puedes gastar **[Suerte](../nucleo/suerte.md)** para repetir el ataque enemigo q
 
 ## Estabilizar y curar
 
-- **Estabilizar** a alguien que sangra: prueba de **Boticario** o INT contra la DC que marque la herida; detiene la pérdida de PG y lo deja a 1 PG inconsciente.
+- **Estabilizar** a alguien que sangra: prueba de **Boticario** o INT contra la DC que marque la herida; detiene la pérdida de PG y lo deja a 1 PG inconsciente. Como cualquier prueba, un **20 natural** es crítico y un **1 natural** es pifia, con los efectos de [Pruebas y dificultad](../nucleo/pruebas.md#critico-y-pifia).
 - **Recuperar PG** exige **descanso largo** o magia. No hay pociones a cada esquina: la [magia es escasa](../magia/magia.md) y los remedios cuestan.
 - **Recuperar Aguante** es más fácil: dados de aguante en un descanso corto.
 - Las heridas con **secuela** (filas 9–11) no se borran descansando: quedan como cicatriz, igual que las de la [hagstone](../hagstone/corrupcion.md), y son ganchos de historia.
