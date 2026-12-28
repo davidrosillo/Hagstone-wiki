@@ -64,7 +64,8 @@ Puedes gastar **[Suerte](../nucleo/suerte.md)** para repetir el ataque enemigo q
 ## Estabilizar y curar
 
 - **Estabilizar** a alguien que sangra: prueba contra la DC que marque la herida; detiene la pérdida de PG y lo deja a 1 PG inconsciente. Con **vendajes** (1 gp, 3 usos) puede intentarlo cualquiera en tirada normal; sin vendajes, la tirada es con desventaja. Tener **Herboristería** suma su dado de ventaja, como en cualquier prueba. Un **remedio de boticario** administrado estabiliza sin tirada. Como cualquier prueba, un **20 natural** es crítico y un **1 natural** es pifia, con los efectos de [Pruebas y dificultad](../nucleo/pruebas.md#critico-y-pifia).
-- **Recuperar PG**: un [descanso largo](../nucleo/descansos.md) sube los PG hasta la mitad de tu máximo; la acción **Reposo** del [tiempo muerto](../avance/tiempo-muerto.md) los deja al máximo y trata las heridas de la tabla; un **remedio de boticario** devuelve **1 PG**; y la magia cura lo que diga el conjuro. La [magia es escasa](../magia/magia.md) y los remedios cuestan.
+- **Recuperar PG**: un [descanso largo](../nucleo/descansos.md) sube los PG hasta la mitad de tu máximo; la acción **Reposo** del [tiempo muerto](../avance/tiempo-muerto.md) los deja al máximo y trata las heridas de la tabla; un **remedio de boticario** devuelve **1 PG**; y los conjuros curan lo que diga su entrada. La [magia es escasa](../magia/magia.md) y los remedios cuestan.
+- **Curación mágica**: lo que cura un conjuro va **primero a PG**, hasta el máximo, y el **sobrante a Aguante**. Así, un conjuro puede devolver PG desde 0.
 - **Recuperar Aguante**: dados de aguante en un descanso corto, un **respiro** de 1d6 o un remedio (2d6).
 - Las heridas con **secuela** (filas 9–11) se tratan con la acción **Reposo** del tiempo muerto; quedan como cicatriz, igual que las de la [hagstone](../hagstone/corrupcion.md), y son ganchos de historia.
 
