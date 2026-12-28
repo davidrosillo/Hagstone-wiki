@@ -18,7 +18,7 @@ No hay cuadrícula: se juega por posición narrada («estás en la puerta», «t
 
 ### Crítico y pifia
 
-- **20 natural** = crítico: **daño doble** (tira el daño dos veces y suma las dos tiradas). Además, el daño del crítico va **directo a los PG**, ignorando el Aguante.
+- **20 natural** = crítico: todo el daño va **directo a los PG**, ignorando el Aguante.
 - **1 natural** = pifia: fallas y tiras en la tabla de pifia.
 - Esta es la misma regla para **cualquier ataque**, de arma o de conjuro: 20 natural crítico, 1 natural pifia. El resto de tiradas con d20 + modificador también puede criticar o pifiar; sus efectos están en [Pruebas y dificultad](../nucleo/pruebas.md#critico-y-pifia).
 

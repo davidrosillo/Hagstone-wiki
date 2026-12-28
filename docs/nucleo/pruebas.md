@@ -88,7 +88,7 @@ No es crítico sacar un total de 20, sino un **20 natural**; no es pifia un tota
 |---|---|---|
 | **Prueba** de atributo o habilidad | Éxito automático + un beneficio extra | Fallo automático + una complicación |
 | **Tirada de salvación** | Éxito automático; no recibes daño ni efecto secundario (si el conjuro hace la mitad de daño al salvar, no recibes nada) | Fallo automático; recibes el efecto completo y una complicación (duración máxima, condición añadida, 1d4 de AG extra…) |
-| **Ataque** de arma o de conjuro | Acierto; daño doble y directo a PG. Si el conjuro no hace daño, efecto + un beneficio extra | Fallo + tira en la tabla de pifia de combate |
+| **Ataque** de arma o de conjuro | Acierto; todo el daño va directo a PG, ignorando el Aguante. Si el conjuro no hace daño, efecto + un beneficio extra | Fallo + tira en la tabla de pifia de combate |
 | **Tirada enfrentada** | Ganas la tirada; si ambos sacan 20, gana el total más alto | Pierdes la tirada; si ambos sacan 1, gana el total más alto |
 | **Proeza o maniobra de combate** | Ganas la tirada y el rival tiene un dado de desventaja en su siguiente tirada | Pierdes la tirada y tiras en la tabla de pifia de combate |
 | **Reto** | Acierto + el siguiente tirador gana un dado de ventaja | Fallo + el siguiente tirador gana un dado de desventaja |
@@ -112,7 +112,7 @@ Un **reto** es una prueba de grupo que se resuelve en varias tiradas. Sirve para
 
 - **Objetivo: 3 aciertos antes de Y fallos.** Cada tirada que iguala o supera la DC es un acierto; la que no, un fallo. En cuanto se llega a 3 aciertos, el grupo lo logra; al llegar a Y fallos, fracasa.
 - **Por turnos.** Se tira de uno en uno, en un orden fijado antes de empezar (por ejemplo, el orden de la mesa). En su turno, el jugador describe qué hace; el director dice qué tira y a qué DC; y se resuelve. Nada de tiradas a la vez.
-- **Crítico y pifia.** Si en el d20 sale un **20 natural**, es crítico: acierto y el siguiente tirador recibe 1 dado de ventaja. Si sale un **1 natural**, es pifia: fallo y el siguiente tirador recibe 1 dado de desventaja. El dado se gasta en la tirada siguiente; si el siguiente ya tiene dados de desventaja, se cancelan. En un reto, el crítico no cuenta doble y la pifia no tira en la tabla de pifia: su efecto es el dado para el siguiente.
+- **Crítico y pifia.** Si en el d20 sale un **20 natural**, es crítico: acierto y el siguiente tirador recibe 1 dado de ventaja. Si sale un **1 natural**, es pifia: fallo y el siguiente tirador recibe 1 dado de desventaja. El dado se gasta en la tirada siguiente; si el siguiente ya tiene dados de desventaja, se cancelan. En un reto, el crítico no cuenta como dos aciertos y la pifia no tira en la tabla de pifia: su efecto es el dado para el siguiente.
 - **Y lo fija la situación**, y el director lo dice antes de la primera tirada: **2** muy duro, **3** tenso, **4** justo, **5** favorable.
 - Los dados de ventaja y de desventaja funcionan como en cualquier prueba: pueden venir de habilidades, ayuda, equipo, etc.
 - **Un reto no se repite.** Si el grupo fracasa, la situación cambia y se sigue desde ahí; no se vuelve a tirar lo mismo.

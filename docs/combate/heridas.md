@@ -35,7 +35,7 @@ Es la reserva pequeña y casi fija: tu carne. Poca, y crece muy despacio.
 ## Cómo se aplica el daño
 
 1. **Golpe normal → Aguante.** Si el daño supera el Aguante que te queda, el **sobrante pasa a PG**.
-2. **Crítico (20 natural) → daño doble y todo va directo a PG**, ignorando el Aguante. Es la vía corriente por la que un golpe te hiere de verdad.
+2. **Crítico (20 natural) → todo el daño va directo a PG**, ignorando el Aguante. Es la vía corriente por la que un golpe te hiere de verdad.
 3. **Daño que no puedes esquivar** (trampas, caídas, veneno, fuego sin escapatoria) → también directo a PG, a criterio del director.
 4. **AG a 0**: no caes. Quedas **sin aliento**; a partir de ahí, cualquier daño va a PG.
 5. **PG a 0**: fuera de combate y tirada en la **tabla de heridas**.
