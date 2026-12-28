@@ -41,4 +41,4 @@ El director elige el atributo según la ficción:
 - Recordar un dato, descifrar runas → INT · Ver la trampa, seguir el rastro → PER.
 - No huir de espanto, resistir un hechizo de encanto → VOL · Regatear, mentir, liderar → CAR.
 
-Las [habilidades](habilidades.md) no cambian qué atributo se usa: solo te dan **ventaja** cuando aplican.
+Las [habilidades](habilidades.md) no cambian qué atributo se usa: solo te dan **un dado de ventaja** cuando aplican.

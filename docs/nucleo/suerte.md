@@ -12,7 +12,7 @@ La suerte es tu red de seguridad contra una mala racha de dados. No es un atribu
 ## Qué puedes hacer con un punto
 
 - **Repetir una tirada propia** que acaba de salir (prueba, ataque, tirada de salvación). Una vez por tirada.
-- El director puede permitir gastar 1 Suerte para **convertir un fallo por muy poco** (fallaste por 1 o 2) en un éxito justo, si la ficción lo admite.
+- El director puede permitir gastar 1 Suerte para **convertir un fallo por muy poco** (fallaste por 1 o 2) en un **éxito limpio**, si la ficción lo admite. Si el director ha ofrecido un éxito con coste por ese mismo fallo (ver [Pruebas y dificultad](pruebas.md#consecuencias-del-fallo)), la Suerte quita el coste.
 
 No se gasta Suerte por otros ni se «presta». Cada personaje administra el suyo.
 

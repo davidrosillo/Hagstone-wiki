@@ -22,11 +22,11 @@ El atributo lo marca la maniobra: derribar y desarmar por fuerza → FUE; fintar
 | Proeza | Tipo | Efecto si ganas |
 |---|---|---|
 | **Desarmar** | Mayor | El rival suelta el arma (a sus pies o lejos, según el margen) |
-| **Derribar** | Mayor | El rival cae: desventaja a atacar y ventaja contra él hasta que se levante |
+| **Derribar** | Mayor | El rival cae: un dado de desventaja a atacar y un dado de ventaja contra él hasta que se levante |
 | **Aturdir** | Mayor | El rival pierde su próxima acción |
 | **Empujón** | Menor | Mueves al rival un paso (a un borde, al fuego, fuera de una línea) |
-| **Finta** | Menor | Ventaja en tu siguiente ataque contra ese rival |
-| **Amedrentar** | Menor | El rival tiene desventaja en su próximo ataque contra ti |
+| **Finta** | Menor | Un dado de ventaja en tu siguiente ataque contra ese rival |
+| **Amedrentar** | Menor | El rival tiene un dado de desventaja en su próximo ataque contra ti |
 
 El director puede inventar proezas nuevas sobre la marcha: si el jugador describe una maniobra plausible, se resuelve como proeza mayor o menor según lo fuerte que sea el efecto.
 

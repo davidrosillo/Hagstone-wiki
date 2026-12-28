@@ -11,7 +11,7 @@
 
 ## Animales
 
-**Lobo** · CA 12 · PG 6 · Ataque +2 · Daño d6 · Mov 13 pasos · *Manada*: si hay tres o más lobos, tienen ventaja contra un mismo objetivo mientras lo rodeen.
+**Lobo** · CA 12 · PG 6 · Ataque +2 · Daño d6 · Mov 13 pasos · *Manada*: si hay tres o más lobos, tienen un dado de ventaja contra un mismo objetivo mientras lo rodeen.
 
 **Oso pardo** · CA 13 · PG 20 · Ataque +4 · Daño 2d6 · Mov 10 pasos · *Zarpazo*: si acierta por 5 o más, el objetivo queda apresado.
 
@@ -23,7 +23,7 @@
 
 **Guardia de pueblo** · CA 15 (malla y escudo) · PG 8 · Ataque +2 · Daño d8 · Mov 9 pasos · No persigue a la oscuridad.
 
-**Trasgo** · CA 11 · PG 4 · Ataque +1 · Daño d6 · Mov 12 pasos · *Emboscada*: ventaja en el primer ataque si parte de oculto.
+**Trasgo** · CA 11 · PG 4 · Ataque +1 · Daño d6 · Mov 12 pasos · *Emboscada*: un dado de ventaja en el primer ataque si parte de oculto.
 
 **Orco** · CA 13 · PG 9 · Ataque +3 · Daño d8 · Mov 10 pasos · *Curtido*: si un crítico lo deja a 0 pg, se queda a 1 pg una vez por combate.
 
@@ -31,7 +31,7 @@
 
 **Zombi** · CA 10 · PG 9 · Ataque +1 · Daño d6 · Mov 6 pasos · *Lento*: actúa el último de cada asalto. *Sin dolor*: el primer golpe de cada asalto que lo llevaría a 0 pg lo deja a 1.
 
-**Bruja del páramo** · CA 12 · PG 12 · Ataque +2 · Daño d6+2 (cuchillo) · Mov 10 pasos · *Conjuros* (3 al día, como Mago de nivel 4; DC 12, ataque mágico +3): *Sueño*, *Aterrar*, *Estallido de fuego*. *Maldición*: una vez al día, un objetivo a 10 pasos: VOL DC 13 o desventaja en todas sus pruebas durante una hora.
+**Bruja del páramo** · CA 12 · PG 12 · Ataque +2 · Daño d6+2 (cuchillo) · Mov 10 pasos · *Conjuros* (3 al día, como Mago de nivel 4; DC 12, ataque mágico +3): *Sueño*, *Aterrar*, *Estallido de fuego*. *Maldición*: una vez al día, un objetivo a 10 pasos: VOL DC 13 o un dado de desventaja en todas sus pruebas durante una hora.
 
 ## No-muertos y horrores
 

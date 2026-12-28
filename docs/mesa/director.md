@@ -16,7 +16,15 @@ Describe la frontera, sé honesto con las consecuencias, y **pon la DC en voz al
 
 Usa la [escala de dificultad](../nucleo/pruebas.md): **10 fácil, 15 normal, 20 difícil, 25 muy difícil, 30 casi imposible**. Ante la duda, 15. Recuerda que los personajes suman su bono (modificador + ½ nivel), así que una DC 15 a nivel 5 ya no es lo que era a nivel 1: eso es el progreso funcionando, no un error.
 
-**No multipliques tiradas.** Una acción, una tirada. Si el grupo entero quiere trepar, tira el peor (o el mejor ayuda al resto con ventaja), no cinco veces.
+**No multipliques tiradas.** Una acción, una tirada. Si el grupo entero tiene que superar algo en varias tiradas, usa un **[reto](../nucleo/pruebas.md#retos)**: se tira por turnos y se compiten 3 aciertos antes de Y fallos (Y = 2 muy duro, 3 tenso, 4 justo, 5 favorable). No pidas cinco tiradas sueltas.
+
+## Fallos que avanzan
+
+Un fallo no para la partida: cambia la escena.
+
+- **Fallo por poco.** Si el total queda a 1–2 de la DC, ofrece «lo consigues, pero…» y una complicación (tiempo, ruido o aviso, recurso, posición, cuerpo, tercero). El jugador puede aceptar el coste o gastar 1 Suerte para evitarlo.
+- **Fallo normal.** No es «no pasa nada»: aplica una complicación y deja que la escena siga. El siguiente intento debe ser distinto o aprovechar lo ocurrido.
+- En un **[reto](../nucleo/pruebas.md#retos)** no hace falta añadir nada: cada fallo ya suma para Y y acerca el fracaso o el desgaste.
 
 ## Ritmo de campaña: expediciones
 

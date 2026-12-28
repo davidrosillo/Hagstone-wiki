@@ -10,7 +10,7 @@ Es la única forma de lanzar «seguro», y cuesta un recurso de 250 gp. Úsala p
 
 ## 2. Mirar a través del agujero
 
-Sostén la piedra ante el ojo durante una **escena**: obtienes **[ventaja](../nucleo/pruebas.md#ventaja-y-desventaja) en PER** para ver lo invisible, lo oculto y lo disfrazado —hadas, no-muertos, ilusiones, puertas que no están—.
+Sostén la piedra ante el ojo durante una **escena**: obtienes **[un dado de ventaja](../nucleo/pruebas.md#dados-de-ventaja-y-desventaja) en PER** para ver lo invisible, lo oculto y lo disfrazado —hadas, no-muertos, ilusiones, puertas que no están—.
 
 Al final de la escena, tira **VOL contra DC 15**. Si **fallas**, *algo te ha visto mirar*: sufres una **[marca de corrupción](corrupcion.md)** (quemas 1 punto de Suerte y ganas una cicatriz). Mirar al otro lado nunca es gratis.
 
@@ -18,7 +18,7 @@ Al final de la escena, tira **VOL contra DC 15**. Si **fallas**, *algo te ha vis
 
 Como acción, aspira o úntate una **dosis de polvo** (25 gp) para **recuperar 1 punto de [Suerte](../nucleo/suerte.md)** (o, si no te queda Suerte, repetir una tirada que acabas de fallar).
 
-Después, tira **d20**: si sale **1–2**, tiras por el [MOP](../magia/mop.md) con tu contador actual (el polvo también es magia sucia). El polvo es **adictivo**: una segunda dosis el mismo día te da **desventaja en todo lo demás** hasta que duermas.
+Después, tira **d20**: si sale **1–2**, tiras por el [MOP](../magia/mop.md) con tu contador actual (el polvo también es magia sucia). El polvo es **adictivo**: una segunda dosis el mismo día te da **un dado de desventaja en todo lo demás** hasta que duermas.
 
 ## 4. Saturación (dentro de una veta)
 
@@ -38,6 +38,6 @@ Las piedras intactas se venden, se roban y las compran brujas, sabios y prestami
 | Uso | Consumo | Qué hace | Riesgo |
 |---|---|---|---|
 | Romper el conjuro | 1 piedra intacta → polvo | Anula el MOP de un conjuro | Ninguno (ese conjuro) |
-| Mirar por el agujero | No consume | Ventaja en PER una escena | VOL DC 15 o corrupción |
+| Mirar por el agujero | No consume | Un dado de ventaja en PER una escena | VOL DC 15 o corrupción |
 | Canalizar el polvo | 1 dosis | +1 de Suerte / repetir tirada | d20 1–2 → MOP; adicción |
 | Saturación (veta) | — (ambiental) | MOP peor para todos | +10 al caos si detona |

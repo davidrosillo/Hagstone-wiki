@@ -17,11 +17,11 @@ Cada lanzador puede lanzar **cualquier conjuro de su lista** del nivel para el q
 | **Sueño** | 1 | 10 pasos | 1 min | Hasta 4 criaturas a 3 pasos: VOL DC o duermen 1d6 asaltos (despiertan si reciben daño). |
 | **Detectar lo oculto** | 1 | tú | 1 min | Sientes magia, trampas y objetos ocultos a 10 pasos. |
 | **Salto** | 1 | toque | 1 ronda | Saltas 3 veces tu distancia normal. |
-| **Bruma** | 1 | 3 pasos de radio | 10 min | Niebla espesa: ventaja en Sigilo para esconderse en ella. |
+| **Bruma** | 1 | 3 pasos de radio | 10 min | Niebla espesa: un dado de ventaja en Sigilo para esconderse en ella. |
 | **Estallido de fuego** | 2 | 10 pasos | inst. | 3d6 de fuego en 3 pasos de radio; DES DC para mitad. |
 | **Aterrar** | 2 | 10 pasos | 1 asalto | Un objetivo: VOL DC o pierde su próxima acción. |
 | **Levitar** | 2 | tú | 10 min | Te elevas hasta 6 pasos; avanzas empujando. |
-| **Invisibilidad** | 2 | toque | 1 hora o hasta atacar | Invisible; los ataques contra el objetivo tienen desventaja. |
+| **Invisibilidad** | 2 | toque | 1 hora o hasta atacar | Invisible; los ataques contra el objetivo tienen un dado de desventaja. |
 | **Abrir** | 2 | toque | inst. | Abre una cerradura, puerta atrancada o sello no mágico. |
 | **Lenguas** | 2 | tú | 1 hora | Entiendes y hablas cualquier lengua. |
 | **Bola de fuego** | 3 | 20 pasos | inst. | 5d6 de fuego en 3 pasos de radio; DES DC para mitad. |
@@ -38,7 +38,7 @@ Cada lanzador puede lanzar **cualquier conjuro de su lista** del nivel para el q
 
 | Conjuro | Niv | Alcance | Duración | Efecto |
 |---|---|---|---|---|
-| **Ayuda** | 1 | toque | 1 tirada | Un aliado gana ventaja en su siguiente tirada. |
+| **Ayuda** | 1 | toque | 1 tirada | Un aliado gana un dado de ventaja en su siguiente tirada. |
 | **Curar heridas** | 1 | toque | inst. | Recupera 1d8 + ½ nivel de Aguante; si está a 0 PG, lo estabiliza y lo deja a 1 PG. |
 | **Luz** | 1 | toque | 1 hora | Una luz de antorcha; puedes apagarla. |
 | **Detectar el mal** | 1 | 30 pasos | 1 min | Sientes no-muertos, hadas y lugares consagrados. |
@@ -49,7 +49,7 @@ Cada lanzador puede lanzar **cualquier conjuro de su lista** del nivel para el q
 | **Arma sagrada** | 2 | toque | 1 hora | Un arma: +1 al ataque y al daño; hiere a seres sin cuerpo. |
 | **Curación mayor** | 3 | toque | inst. | Recupera 3d8 + ½ nivel de Aguante y 1 PG. |
 | **Exorcizar** | 3 | 10 pasos | 1 día | No-muerto o hada: VOL DC o es expulsado de la región. |
-| **Plegaria** | 3 | tú y aliados a 10 pasos | 1 tirada | Todos ganan ventaja en su siguiente tirada. |
+| **Plegaria** | 3 | tú y aliados a 10 pasos | 1 tirada | Todos ganan un dado de ventaja en su siguiente tirada. |
 
 ## Druida (natural, VOL) — hasta 3.º nivel
 
@@ -63,7 +63,7 @@ Cada lanzador puede lanzar **cualquier conjuro de su lista** del nivel para el q
 | **Espinas** | 2 | 10 pasos | inst. | 2d6 en 3 pasos de radio; DES DC o apresado 1 asalto. |
 | **Purificar** | 2 | toque | inst. | Limpia de veneno agua y comida; cura veneno o enfermedad común. |
 | **Llamar a la presa** | 2 | 30 pasos | 1 escena | Un animal de la zona obedece órdenes simples. |
-| **Crecimiento** | 2 | tú | 10 min | Las plantas te ocultan: ventaja en Sigilo y no se te ve desde fuera. |
+| **Crecimiento** | 2 | tú | 10 min | Las plantas te ocultan: un dado de ventaja en Sigilo y no se te ve desde fuera. |
 | **Tormenta de piedras** | 3 | 20 pasos | inst. | 4d6 en 3 pasos de radio; DES DC para mitad. |
 | **Curación de la tierra** | 3 | toque | inst. | Recupera 3d8 + ½ nivel de Aguante y 1 PG. |
 | **Piel de robledal** | 3 | toque | 1 min | +4 CA a quien toques. |
@@ -84,10 +84,10 @@ Cada lanzador puede lanzar **cualquier conjuro de su lista** del nivel para el q
 
 | Conjuro | Niv | Alcance | Duración | Efecto |
 |---|---|---|---|---|
-| **Marca del cazador** | 1 | 10 pasos | 10 min | +1d6 al daño contra ese objetivo y ventaja en Supervivencia para rastrearlo. |
+| **Marca del cazador** | 1 | 10 pasos | 10 min | +1d6 al daño contra ese objetivo y un dado de ventaja en Supervivencia para rastrearlo. |
 | **Paso leve** | 1 | tú | 1 hora | No dejas rastro ni haces ruido al moverte. |
 | **Ojo de águila** | 1 | tú | 1 min | Ves con detalle a 100 pasos y en penumbra. |
 | **Vendas** | 1 | toque | inst. | Recupera 1d6 + ½ nivel de Aguante; estabiliza. |
-| **Flecha certera** | 2 | tú | 1 disparo | +2 al ataque; sin desventaja aunque tengas un enemigo en cuerpo a cuerpo. |
+| **Flecha certera** | 2 | tú | 1 disparo | +2 al ataque; sin dados de desventaja aunque tengas un enemigo en cuerpo a cuerpo. |
 | **Piel de oso** | 2 | tú | 10 min | +2 CA. |
 | **Olfato** | 2 | 30 pasos | 1 min | Sientes criaturas vivas a 30 pasos. |

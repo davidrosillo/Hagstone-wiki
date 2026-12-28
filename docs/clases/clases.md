@@ -63,9 +63,9 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 
 **Dado de aguante** d12 · **Ataque** marcial · **Competencias**: armas simples y marciales, armaduras ligeras y escudos · **Habilidades** 3
 
-- **Nivel 1 — Furia**: una vez por combate, como acción gratuita, entras en furia hasta que caes o el combate acaba: **ventaja en ataques cuerpo a cuerpo** y **+2 al daño**; los ataques contra ti tienen **ventaja**.
+- **Nivel 1 — Furia**: una vez por combate, como acción gratuita, entras en furia hasta que caes o el combate acaba: **un dado de ventaja en ataques cuerpo a cuerpo** y **+2 al daño**; los ataques contra ti tienen **un dado de ventaja**.
 - **Nivel 5 — Brutal**: tus críticos cuerpo a cuerpo se producen con **19–20**.
-- **Nivel 9 — Indomable**: ventaja en las tiradas de salvación de CON y VOL.
+- **Nivel 9 — Indomable**: un dado de ventaja en las tiradas de salvación de CON y VOL.
 
 **Equipo inicial**: hacha de guerra, armadura de cuero, equipo de aventurero, 5 gp.
 
@@ -73,8 +73,8 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 
 **Dado de aguante** d6 · **Ataque** semimarcial · **Competencias**: armas finas, armas a distancia ligeras, armadura ligera · **Habilidades** 4
 
-- **Nivel 1 — Golpe certero**: una vez por turno, si atacas con ventaja o a un enemigo que no puede verte, sumas **+1d6** al daño (a nivel 5, +2d6; a nivel 9, +3d6).
-- **Nivel 1 — Reflejos**: ventaja en iniciativa y en tu primera tirada de salvación de DES de cada combate.
+- **Nivel 1 — Golpe certero**: una vez por turno, si atacas con un dado de ventaja o a un enemigo que no puede verte, sumas **+1d6** al daño (a nivel 5, +2d6; a nivel 9, +3d6).
+- **Nivel 1 — Reflejos**: un dado de ventaja en iniciativa y en tu primera tirada de salvación de DES de cada combate.
 - **Nivel 5 — Esquiva prodigiosa**: cuando te acierta un ataque, puedes gastar 1 punto de Suerte para convertirlo en fallo.
 - **Nivel 9 — Ver venir**: no puedes ser sorprendido mientras estés consciente.
 
@@ -84,7 +84,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 
 **Dado de aguante** d8 · **Ataque** semimarcial · **Competencias**: todas las armas, armaduras ligeras y escudos · **Habilidades** 4 · **Magia** menor (ver [conjuros](../magia/conjuros.md))
 
-- **Nivel 1 — Rastreador**: eliges un tipo de enemigo (bestias, no-muertos, hadas, humanos…) y un terreno (bosque, colinas, ciénaga…). Ventaja en pruebas de Supervivencia para rastrear y orientarte en ese terreno, y en las pruebas para seguir a ese tipo de enemigo.
+- **Nivel 1 — Rastreador**: eliges un tipo de enemigo (bestias, no-muertos, hadas, humanos…) y un terreno (bosque, colinas, ciénaga…). Un dado de ventaja en pruebas de Supervivencia para rastrear y orientarte en ese terreno, y en las pruebas para seguir a ese tipo de enemigo.
 - **Nivel 5 — Puntería**: +2 al daño de tus ataques a distancia.
 - **Nivel 9 — Tirador**: tus críticos a distancia se producen con **19–20**.
 
@@ -115,7 +115,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 **Dado de aguante** d8 · **Ataque** semimarcial · **Competencias**: armas simples, armadura ligera, escudo de madera · **Habilidades** 3 · **Magia** natural (VOL, ver [conjuros](../magia/conjuros.md))
 
 - **Nivel 1 — Forma de bestia**: como acción, te transformas en un animal de tamaño mediano o menor, una vez entre descansos. Mientras estás transformado: CA 12, ataque d20 + tu bono de ataque, daño d6, no puedes lanzar conjuros ni hablar. Vuelves a tu forma cuando quieras; si caes a 0 pg en forma de bestia, vuelves con 1 pg.
-- **Nivel 5 — Hijo de la tierra**: ventaja en tiradas de salvación de CON contra veneno y enfermedad; los animales y plantas no te atacan salvo que los provoques.
+- **Nivel 5 — Hijo de la tierra**: un dado de ventaja en tiradas de salvación de CON contra veneno y enfermedad; los animales y plantas no te atacan salvo que los provoques.
 - **Nivel 9 — Tormenta vieja**: tus conjuros de daño de área suman +1d6.
 
 **Equipo inicial**: bastón, armadura de cuero, muérdago sagrado, equipo de aventurero, 10 gp.
@@ -124,9 +124,9 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 
 **Dado de aguante** d6 · **Ataque** semimarcial · **Competencias**: armas simples y finas, armadura ligera · **Habilidades** 4 · **Magia** menor (CAR, ver [conjuros](../magia/conjuros.md))
 
-- **Nivel 1 — Inspirar**: como acción, una vez entre descansos, das ventaja a un aliado a quien puedas ver oír en su siguiente tirada.
-- **Nivel 5 — Burla mordaz**: como proeza menor, además de atacar, eliges a un enemigo que te oiga: tirada enfrentada de CAR; si ganas, tiene desventaja en su próximo ataque.
-- **Nivel 9 — Coro**: una vez por sesión, das ventaja a todo el grupo en su siguiente tirada.
+- **Nivel 1 — Inspirar**: como acción, una vez entre descansos, das un dado de ventaja a un aliado a quien puedas ver oír en su siguiente tirada.
+- **Nivel 5 — Burla mordaz**: como proeza menor, además de atacar, eliges a un enemigo que te oiga: tirada enfrentada de CAR; si ganas, tiene un dado de desventaja en su próximo ataque.
+- **Nivel 9 — Coro**: una vez por sesión, das un dado de ventaja a todo el grupo en su siguiente tirada.
 
 **Equipo inicial**: espada corta, armadura de cuero, laúd, equipo de aventurero, 15 gp.
 
@@ -134,8 +134,8 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 
 **Dado de aguante** d10 · **Ataque** marcial · **Competencias**: todas las armas y armaduras, monta · **Habilidades** 4
 
-- **Nivel 1 — Nombre y blasón**: tienes posición, tierras o crédito en el refugio. Ventaja en CAR para tratar con señores, guardias y autoridades.
-- **Nivel 1 — Montado**: mientras combates montado, ventaja en ataques contra enemigos a pie. Tu caballo tiene CA 12, 6 PG, ataque +2, daño d6; si cae, lo pierdes hasta el próximo descanso largo.
+- **Nivel 1 — Nombre y blasón**: tienes posición, tierras o crédito en el refugio. Un dado de ventaja en CAR para tratar con señores, guardias y autoridades.
+- **Nivel 1 — Montado**: mientras combates montado, un dado de ventaja en ataques contra enemigos a pie. Tu caballo tiene CA 12, 6 PG, ataque +2, daño d6; si cae, lo pierdes hasta el próximo descanso largo.
 - **Nivel 5 — Escudo del grupo**: cuando un aliado adyacente es atacado, puedes interponerte: el ataque se resuelve contra tu CA.
 - **Nivel 9 — Nombre que pesa**: una vez por sesión, un PNJ razonable te concede un favor pequeño por tu reputación.
 

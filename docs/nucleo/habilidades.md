@@ -1,15 +1,15 @@
 # Habilidades
 
-Las habilidades **no suman un número** ni cambian qué atributo se usa. Una habilidad que aplica a lo que haces te da **[ventaja](pruebas.md#ventaja-y-desventaja)**: tiras dos d20 y te quedas con el mejor.
+Las habilidades **no suman un número** ni cambian qué atributo se usa. Una habilidad que aplica a lo que haces te da **[un dado de ventaja](pruebas.md#dados-de-ventaja-y-desventaja)**: tiras 1d6 de más y lo sumas al total.
 
-Es deliberado: con el +½ nivel que ya sube los totales de todos, un bono fijo adicional por habilidad dispararía los números. La ventaja te hace más **fiable** sin inflar la cuenta, y la ventaja es una regla que cualquiera capta en diez segundos.
+Es deliberado: con el +½ nivel que ya sube los totales de todos, un bono fijo adicional por habilidad dispararía los números. El dado de ventaja te hace más **fiable** sin inflar la cuenta, y se explica en una frase: «tira un d6 y súmalo».
 
 ## Cómo funcionan
 
 - Cada personaje empieza con **3 habilidades** (4 si la clase lo indica).
-- Cuando intentas algo que una de tus habilidades cubre, declaras la habilidad y tiras con ventaja.
+- Cuando intentas algo que una de tus habilidades cubre, declaras la habilidad y tiras con **un dado de ventaja**.
 - Si no tienes la habilidad, tiras normal: no estás *impedido*, solo no eres especialista. (Salvo que la tarea exija entrenamiento formal —leer un idioma muerto, cirugía— que el director puede vetar sin la habilidad.)
-- **La ventaja no se acumula.** Habilidad + buena posición siguen siendo una ventaja, no dos.
+- **Los dados de ventaja se acumulan**: habilidad + ayuda + herramienta pueden darte dos o tres dados. Tiras todos los d6 y sumas **solo el más alto**. Los dados de desventaja (malas condiciones) restan de la misma forma, y unos y otros se cancelan uno a uno.
 
 ## Lista de habilidades
 

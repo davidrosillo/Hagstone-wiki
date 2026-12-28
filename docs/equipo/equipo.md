@@ -32,8 +32,8 @@ La moneda es la **pieza de oro (gp)**. Al crear el personaje tomas el **paquete 
 |---|---|---|---|
 | Sin armadura | 10 | — | — |
 | Gambesón / cuero | 12 | 15 gp | — |
-| Cota de malla | 15 | 60 gp | Desventaja en Sigilo y en nadar |
-| Placas | 17 | 150 gp | Desventaja en Sigilo; no puedes nadar |
+| Cota de malla | 15 | 60 gp | Un dado de desventaja en Sigilo y en nadar |
+| Placas | 17 | 150 gp | Un dado de desventaja en Sigilo; no puedes nadar |
 | Escudo | +2 | 10 gp | Ocupa una mano |
 
 La **CA** no suma el modificador de DES: es la tabla y los bonos de armadura, y punto. El director puede permitir en la ficción usar un objeto como cobertura improvisada (+2 CA, ver [combate](../combate/combate.md#cobertura)).

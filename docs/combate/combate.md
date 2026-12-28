@@ -25,8 +25,8 @@ No hay cuadrícula: se juega por posición narrada («estás en la puerta», «t
 
 | d6 | Resultado |
 |---|---|
-| 1–2 | **Equilibrio**: desventaja en tu siguiente ataque. |
-| 3–4 | **Guardia baja**: el enemigo tiene ventaja en su siguiente ataque contra ti. |
+| 1–2 | **Equilibrio**: un dado de desventaja en tu siguiente ataque. |
+| 3–4 | **Guardia baja**: el enemigo tiene un dado de ventaja en su siguiente ataque contra ti. |
 | 5–6 | **Mala suerte**: pierdes 1d4 de Aguante (rasguño, barro, empujón) y no pasa nada más. |
 
 ## Daño
@@ -40,8 +40,8 @@ El daño se resta del **Aguante**. Solo el **sobrante** (cuando el golpe supera 
 | **Atacar** | Ataque cuerpo a cuerpo o a distancia contra un objetivo. |
 | **Lanzar conjuro** | Ver **[Lanzar conjuros](../magia/magia.md)**. |
 | **Proeza** | **[Proeza menor](proezas.md)**: acompaña a tu ataque. **Proeza mayor**: sustituye a tu ataque. |
-| **Esquivar** | Los ataques contra ti tienen desventaja hasta el inicio de tu siguiente turno. |
-| **Ayudar** | Un aliado que pueda verte u oír gana ventaja en su siguiente tirada. |
+| **Esquivar** | Los ataques contra ti tienen un dado de desventaja hasta el inicio de tu siguiente turno. |
+| **Ayudar** | Un aliado que pueda verte u oír gana un dado de ventaja en su siguiente tirada. |
 | **Agarrar** | Tirada enfrentada de FUE contra FUE o DES: si ganas, el objetivo queda **apresado**. |
 | **Empujar** | Tirada enfrentada de FUE: si ganas, mueves al objetivo 1 paso (o lo derribas si te saca 5 o más). |
 | **Preparar** | Eliges una acción y un disparador («cuando cruce la puerta, disparo»); la haces cuando ocurra. |
@@ -57,19 +57,19 @@ El daño se resta del **Aguante**. Solo el **sobrante** (cuando el golpe supera 
 
 ## Atacar a distancia
 
-Si tienes un enemigo en cuerpo a cuerpo contigo, tus ataques a distancia tienen **desventaja**.
+Si tienes un enemigo en cuerpo a cuerpo contigo, tus ataques a distancia tienen **un dado de desventaja**.
 
 ## Condiciones
 
 | Condición | Efecto |
 |---|---|
-| **Aturdido** | Pierdes tu próxima acción; atacar contra ti tiene ventaja. |
-| **Cegado** | Desventaja en tus ataques de vista o a distancia; los ataques contra ti tienen ventaja. |
-| **Derribado** | Desventaja en tus ataques; los ataques cuerpo a cuerpo contra ti tienen ventaja. Te levantas gastando tu movimiento. |
-| **Apresado** | No puedes moverte; desventaja en ataques y en tiradas de DES. |
-| **Asustado** | Desventaja en tus tiradas mientras veas la fuente del miedo; no puedes acercarte a ella. |
-| **Envenenado** | Desventaja en ataque y pruebas físico-competitivas según el veneno. |
-| **Inconsciente** | No actúas, no oyes; los ataques contra ti tienen ventaja y en cuerpo a cuerpo son críticos si aciertan. |
+| **Aturdido** | Pierdes tu próxima acción; atacar contra ti tiene un dado de ventaja. |
+| **Cegado** | Un dado de desventaja en tus ataques de vista o a distancia; los ataques contra ti tienen un dado de ventaja. |
+| **Derribado** | Un dado de desventaja en tus ataques; los ataques cuerpo a cuerpo contra ti tienen un dado de ventaja. Te levantas gastando tu movimiento. |
+| **Apresado** | No puedes moverte; un dado de desventaja en ataques y en tiradas de DES. |
+| **Asustado** | Un dado de desventaja en tus tiradas mientras veas la fuente del miedo; no puedes acercarte a ella. |
+| **Envenenado** | Un dado de desventaja en ataque y pruebas físico-competitivas según el veneno. |
+| **Inconsciente** | No actúas, no oyes; los ataques contra ti tienen un dado de ventaja y en cuerpo a cuerpo son críticos si aciertan. |
 
 Las condiciones duran lo que diga su fuente (un conjuro, un veneno, un asalto) o hasta que alguien gaste una acción en quitarlas (lavar ojos, levantar a un aliado, etc.).
 

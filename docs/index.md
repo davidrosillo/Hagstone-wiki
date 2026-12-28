@@ -74,7 +74,7 @@ Un juego de rol de fantasía oscura de frontera para campañas de exploración y
 ## Por dónde empezar
 
 - **[Cómo se juega](nucleo/como-se-juega.md)** — el motor en una página.
-- **[Pruebas y dificultad](nucleo/pruebas.md)** — d20 + modificador vs DC, ventaja, +½ nivel.
+- **[Pruebas y dificultad](nucleo/pruebas.md)** — d20 + modificador vs DC, dados de ventaja, +½ nivel.
 - **[Crear un personaje](nucleo/personaje.md)** — atributos, habilidades, clase.
 - **[Suerte](nucleo/suerte.md)** — tu red de seguridad.
 
