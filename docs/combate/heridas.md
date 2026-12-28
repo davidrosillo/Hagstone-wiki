@@ -18,7 +18,7 @@ Es la reserva grande, la que crece con cada nivel. Representa reflejos, aguante 
 
 Es la reserva pequeña y casi fija: tu carne. Poca, y no crece con el nivel.
 
-El **dado de aguante** es el dado de tu clase para el Aguante y los descansos: **no es un dado de PG** y no se tira para los PG iniciales; estos salen de la tabla.
+El **dado de aguante** es el dado de tu clase: con él se calcula el Aguante y se repone en los [descansos cortos](../nucleo/descansos.md). Los **PG iniciales** salen fijos de la tabla de abajo.
 
 | Dado de aguante de la clase | Clases | AG a nivel 1 | PG iniciales |
 |---|---|---|---|
