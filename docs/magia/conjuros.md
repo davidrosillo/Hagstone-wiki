@@ -40,7 +40,7 @@ Cada lanzador puede lanzar **cualquier conjuro de su lista** del nivel para el q
 | Conjuro | Niv | Alcance | Duración | Efecto |
 |---|---|---|---|---|
 | **Ayuda** | 1 | toque | 1 tirada | Un aliado gana un dado de ventaja en su siguiente tirada. |
-| **Curar heridas** | 1 | toque | inst. | Recupera 2d4 + ½ nivel: primero PG (hasta el máximo) y el sobrante a Aguante; si está a 0 PG, lo estabiliza. |
+| **Curar heridas** | 1 | toque | inst. | Recupera 2d4 + ½ nivel de Aguante; si está a 0 PG, lo estabiliza y lo deja a 1 PG. |
 | **Luz** | 1 | toque | 1 hora | Una luz de antorcha; puedes apagarla. |
 | **Detectar el mal** | 1 | 30 pasos | 1 min | Sientes no-muertos, hadas y lugares consagrados. |
 | **Palabra de autoridad** | 1 | 10 pasos | 1 asalto | No-muerto o hada: VOL DC o retrocede y pierde su acción. |
@@ -48,7 +48,7 @@ Cada lanzador puede lanzar **cualquier conjuro de su lista** del nivel para el q
 | **Silencio** | 2 | 3 pasos de radio | 10 min | Nadie puede hablar ni lanzar conjuros dentro. |
 | **Restaurar** | 2 | toque | inst. | Cura un veneno o enfermedad común. |
 | **Arma sagrada** | 2 | toque | 1 hora | Un arma: +1 al ataque y al daño; hiere a seres sin cuerpo. |
-| **Curación mayor** | 3 | toque | inst. | Recupera 6d4 + ½ nivel: primero PG (hasta el máximo) y el sobrante a Aguante. |
+| **Curación mayor** | 3 | toque | inst. | Recupera 6d4 + ½ nivel de Aguante y 1 PG. |
 | **Exorcizar** | 3 | 10 pasos | 1 día | No-muerto o hada: VOL DC o es expulsado de la región. |
 | **Plegaria** | 3 | tú y aliados a 10 pasos | 1 tirada | Todos ganan un dado de ventaja en su siguiente tirada. |
 
@@ -60,13 +60,13 @@ Cada lanzador puede lanzar **cualquier conjuro de su lista** del nivel para el q
 | **Hablar con bestias** | 1 | 10 pasos | 1 min | Conversas con un animal. |
 | **Corteza** | 1 | toque | 10 min | +2 CA a quien toques. |
 | **Rastro** | 1 | tú | 1 hora | Ves las huellas recientes de cualquiera como si fueran visibles. |
-| **Vendas de savia** | 1 | toque | inst. | Recupera 2d4 + ½ nivel: primero PG (hasta el máximo) y el sobrante a Aguante; estabiliza. |
+| **Vendas de savia** | 1 | toque | inst. | Recupera 2d4 + ½ nivel de Aguante; estabiliza. |
 | **Espinas** | 2 | 10 pasos | inst. | 2d6 en 3 pasos de radio; DES DC o apresado 1 asalto. |
 | **Purificar** | 2 | toque | inst. | Limpia de veneno agua y comida; cura veneno o enfermedad común. |
 | **Llamar a la presa** | 2 | 30 pasos | 1 escena | Un animal de la zona obedece órdenes simples. |
 | **Crecimiento** | 2 | tú | 10 min | Las plantas te ocultan: un dado de ventaja en Sigilo y no se te ve desde fuera. |
 | **Tormenta de piedras** | 3 | 20 pasos | inst. | 4d6 en 3 pasos de radio; DES DC para mitad. |
-| **Curación de la tierra** | 3 | toque | inst. | Recupera 6d4 + ½ nivel: primero PG (hasta el máximo) y el sobrante a Aguante. |
+| **Curación de la tierra** | 3 | toque | inst. | Recupera 6d4 + ½ nivel de Aguante y 1 PG. |
 | **Piel de robledal** | 3 | toque | 1 min | +4 CA a quien toques. |
 
 ## Bardo (magia menor, CAR) — hasta 2.º nivel
@@ -88,7 +88,7 @@ Cada lanzador puede lanzar **cualquier conjuro de su lista** del nivel para el q
 | **Marca del cazador** | 1 | 10 pasos | 10 min | +1d6 al daño contra ese objetivo y un dado de ventaja en Supervivencia para rastrearlo. |
 | **Paso leve** | 1 | tú | 1 hora | No dejas rastro ni haces ruido al moverte. |
 | **Ojo de águila** | 1 | tú | 1 min | Ves con detalle a 100 pasos y en penumbra. |
-| **Vendas** | 1 | toque | inst. | Recupera 1d6 + ½ nivel: primero PG (hasta el máximo) y el sobrante a Aguante; estabiliza. |
+| **Vendas** | 1 | toque | inst. | Recupera 1d6 + ½ nivel de Aguante; estabiliza. |
 | **Flecha certera** | 2 | tú | 1 disparo | +2 al ataque; sin dados de desventaja aunque tengas un enemigo en cuerpo a cuerpo. |
 | **Piel de oso** | 2 | tú | 10 min | +2 CA. |
 | **Olfato** | 2 | 30 pasos | 1 min | Sientes criaturas vivas a 30 pasos. |
