@@ -34,7 +34,7 @@ Elige **3 [habilidades](habilidades.md)** a tu gusto y suma las **imprescindible
 ## 4. Aguante, PG, CA y bonos escritos
 
 - **Aguante**: dado de aguante máximo de tu clase + el mayor de tus modificadores de **CON o VOL**.
-- **Puntos de golpe (PG)**: 4 + CON (d4), 5 + CON (d6), 6 + CON (d8), 7 + CON (d10), 8 + CON (d12), según tu clase — tabla completa en **[Daño y heridas](../combate/heridas.md)**.
+- **Puntos de golpe (PG)**: 6 + CON (d4), 7 + CON (d6), 8 + CON (d8), 9 + CON (d10), 10 + CON (d12), según tu clase — tabla completa en **[Daño y heridas](../combate/heridas.md)**.
 - **Dados de aguante**: tantos como tu nivel (1 a nivel 1).
 - **CA**: 10 + bonos de armadura y escudo que lleves.
 - **Bono de ataque**: el de tu clase.

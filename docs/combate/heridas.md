@@ -18,15 +18,17 @@ Es la reserva grande, la que crece con cada nivel. Representa reflejos, aguante 
 
 Es la reserva pequeña y casi fija: tu carne. Poca, y no crece con el nivel.
 
+El **dado de aguante** es el dado de tu clase para el Aguante y los descansos: **no es un dado de PG** y no se tira para los PG iniciales; estos salen de la tabla.
+
 | Dado de aguante de la clase | Clases | AG a nivel 1 | PG iniciales |
 |---|---|---|---|
-| d4 | Mago | 4 + CON/VOL | **4 + CON** |
-| d6 | Bardo, Pícaro | 6 + CON/VOL | **5 + CON** |
-| d8 | Clérigo, Druida, Explorador | 8 + CON/VOL | **6 + CON** |
-| d10 | Caballero, Guerrero | 10 + CON/VOL | **7 + CON** |
-| d12 | Bárbaro | 12 + CON/VOL | **8 + CON** |
+| d4 | Mago | 4 + CON/VOL | **6 + CON** |
+| d6 | Bardo, Pícaro | 6 + CON/VOL | **7 + CON** |
+| d8 | Clérigo, Druida, Explorador | 8 + CON/VOL | **8 + CON** |
+| d10 | Caballero, Guerrero | 10 + CON/VOL | **9 + CON** |
+| d12 | Bárbaro | 12 + CON/VOL | **10 + CON** |
 
-- Al subir de nivel **no** ganas PG corrientes: quedan los iniciales de tu clase + tu CON. Excepción: **Guerrero, Bárbaro y Caballero** ganan **+1 PG y su modificador de CON** en los niveles **5 y 9**. Por lo demás, tus PG solo cambian si cambia tu CON (por un [rasgo único](../avance/rasgos-unicos.md) o la secuela de una herida). A nivel 12 un personaje tiene entre 3 y 16 PG según clase y CON.
+- Al subir de nivel **no** ganas PG corrientes: quedan los iniciales de tu clase + tu CON. Excepción: **Guerrero, Bárbaro y Caballero** ganan **+1 PG y su modificador de CON** en los niveles **5 y 9**. Por lo demás, tus PG solo cambian si cambia tu CON (por un [rasgo único](../avance/rasgos-unicos.md) o la secuela de una herida). A nivel 12 un personaje tiene entre 5 y 18 PG según clase y CON.
 - Solo se recuperan con un **[descanso largo](../nucleo/descansos.md)**, magia o remedios. Un descanso corto no toca los PG.
 - Las cicatrices y secuelas de la tabla de heridas no se curan descansando.
 
