@@ -52,7 +52,7 @@ Al [crear el personaje](personaje.md), elige **3 habilidades** a tu gusto. Adem�
 |---|---|
 | **Bárbaro** | Atletismo, Supervivencia |
 | **Bardo** | Interpretación, Persuasión, Engaño |
-| **Caballero / Noble** | Liderazgo, Historia |
+| **Caballero** | Liderazgo, Historia |
 | **Clérigo** | Religión, Persuasión |
 | **Druida** | Naturaleza, Supervivencia |
 | **Explorador** | Supervivencia, Naturaleza, Alerta |

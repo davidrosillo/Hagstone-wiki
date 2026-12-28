@@ -8,7 +8,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 |---|---|---|---|---|
 | **Bárbaro** | d12 | Furia, aguante, golpes brutales | No | Atletismo, Supervivencia |
 | **Bardo** | d6 | Social, apoyo, un poco de todo | Menor | Interpretación, Persuasión, Engaño |
-| **Caballero / Noble** | d10 | Liderazgo, monta, posición social | No | Liderazgo, Historia |
+| **Caballero** | d10 | Liderazgo, monta, posición social | No | Liderazgo, Historia |
 | **Clérigo** | d8 | Fe, curación, luz contra lo que acecha | Divina | Religión, Persuasión |
 | **Druida** | d8 | Magia natural, bestias | Natural | Naturaleza, Supervivencia |
 | **Explorador** | d8 | Frontera, rastreo, arco | Menor | Supervivencia, Naturaleza, Alerta |
@@ -70,7 +70,7 @@ Todos reciben el **equipo de aventurero** de serie; el paquete inicial de su cla
 
 **Equipo inicial**: espada corta, armadura de cuero, laúd, daga; bolsa 21 gp ([detalle](../equipo/equipo.md#equipo-inicial)).
 
-## Caballero / Noble
+## Caballero
 
 **Dado de aguante** d10 · **Ataque** marcial · **Competencias**: todas las armas y armaduras, monta · **Habilidades** 3 a elección + Liderazgo, Historia
 
