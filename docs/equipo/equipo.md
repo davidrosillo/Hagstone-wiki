@@ -22,7 +22,7 @@ Todos los personajes empiezan con el mismo valor en equipo y dinero: **70 gp**. 
 | **Bardo** | Espada corta · armadura de cuero · laúd · daga | 21 gp |
 | **Caballero** | Espada larga · escudo · armadura de cuero · lanza | 12 gp |
 
-Cuando una fila tiene una alternativa más barata, la diferencia se queda en la bolsa; por eso algunas llevan dos cifras. Quien lleva menos equipo (Mago, Druida) lleva más oro: el total es el mismo para todos. El **muérdago sagrado** del Druida es su símbolo sagrado (mismo objeto y mismo precio). El **caballo** del Caballero no se paga con este dinero: es parte de su rasgo **Montado**. La **cota de malla** y las **placas** no entran en el equipo inicial: se compran cuando la expedición haya dado para ello.
+Si una fila ofrece una alternativa más barata, la diferencia se queda en la bolsa. El **caballo** del Caballero sale de su rasgo **Montado**; no se paga con este dinero. La **cota de malla** y las **placas** no aparecen en ningún paquete inicial.
 
 ## Armas
 

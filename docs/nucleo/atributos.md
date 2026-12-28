@@ -28,10 +28,8 @@ Al [crear un personaje](personaje.md), elige **uno de estos dos arrays fijos** y
 
 | Array | Reparto | Suma | Para quién |
 |---|---|---|---|
-| **Equilibrado** | **+2, +1, +1, +0, +0, +0, −1** | +3 | Un personaje completo, sin grandes agujeros. |
-| **Especialista** | **+2, +2, +1, +0, −1, −1, −1** | +2 | Un concepto muy marcado: dos puntas altas y tres flaquezas. |
-
-El **especialista** cambia un +1 y dos +0 del equilibrado por un +2 y dos −1: suma un punto menos, a cambio de una segunda punta alta.
+| **Equilibrado** | **+2, +1, +1, +0, +0, +0, −1** | +3 | Personaje completo. |
+| **Especialista** | **+2, +2, +1, +0, −1, −1, −1** | +2 | Concepto muy marcado. |
 
 El **+2** (y el segundo +2 del especialista) va en el atributo principal de tu concepto: el guerrero en FUE, el pícaro en DES, el lanzador en INT o VOL. El **−1**, en lo que menos te pegue.
 

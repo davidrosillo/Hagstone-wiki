@@ -1,6 +1,6 @@
 # Crear un personaje
 
-Un personaje de Hagstone se arma en seis pasos y sin tirar dados: todo son decisiones. Lleva unos diez minutos.
+Un personaje de Hagstone se arma en seis pasos, sin tirar dados. Lleva unos diez minutos.
 
 ## 1. Clase
 
@@ -20,10 +20,8 @@ Reparte uno de los dos arrays fijos entre los siete [atributos](atributos.md). N
 | **Equilibrado** | **+2, +1, +1, +0, +0, +0, −1** | +3 |
 | **Especialista** | **+2, +2, +1, +0, −1, −1, −1** | +2 |
 
-- El **equilibrado** es el de siempre: un par de cosas que se te dan bien y un punto flojo.
-- El **especialista** cambia un +1 y dos +0 por un +2 y dos −1: suma un punto menos, pero tiene una punta más alta y tres flaquezas.
 - El **+2** (y el segundo +2 del especialista) va en lo que manda el concepto: el guerrero en FUE, el pícaro en DES, el lanzador en INT o VOL.
-- El **−1** va en lo que menos te pegue. Forma parte del reparto como cualquier otro número.
+- El **−1** va en lo que menos te pegue.
 
 Lo que escribes es el modificador tal cual; al lado irá el bono total de prueba (modificador + ½ nivel).
 
@@ -57,7 +55,7 @@ Al final, cuando ya sabes qué es el personaje, ponle cara:
 
 - **Nombre** y una **descripción** breve: aspecto, edad y de dónde viene. Una frase de concepto que lo resuma.
 - **Vínculo**: una persona, un lugar o un compañero al que debe algo o por quien responde.
-- **Defecto o desgracia**: un miedo, un vicio, una deuda o una mancha. Es el gancho que el director puede usar en mesa.
+- **Defecto o desgracia**: un miedo, un vicio, una deuda o una mancha.
 
 ## En 10 minutos
 
