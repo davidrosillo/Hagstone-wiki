@@ -1,38 +1,72 @@
 # Habilidades
 
-Las habilidades **no suman un número** ni cambian qué atributo se usa. Una habilidad que aplica a lo que haces te da **[un dado de ventaja](pruebas.md#dados-de-ventaja-y-desventaja)**: tiras 1d6 de más y lo sumas al total.
+Una habilidad es algo que tu personaje sabe hacer de oficio. Sirve para dos cosas: te da **un dado de ventaja** cuando aplica y abre las **tiradas con habilidad entrenada**.
 
-Es deliberado: con el +½ nivel que ya sube los totales de todos, un bono fijo adicional por habilidad dispararía los números. El dado de ventaja te hace más **fiable** sin inflar la cuenta, y se explica en una frase: «tira un d6 y súmalo».
+## Qué te da una habilidad
 
-## Cómo funcionan
+- **Un dado de ventaja.** Cuando intentas algo que una de tus habilidades cubre, declaras la habilidad y tiras con **un dado de ventaja** (1d6 de más, ver [Pruebas y dificultad](pruebas.md#dados-de-ventaja-y-desventaja)). Se acumula con las demás fuentes: ayuda, equipo, posición.
+- **Las tiradas con habilidad entrenada** que correspondan a esa habilidad.
 
-- Cada personaje empieza con **3 habilidades** (4 si la clase lo indica).
-- Cuando intentas algo que una de tus habilidades cubre, declaras la habilidad y tiras con **un dado de ventaja**.
-- Si no tienes la habilidad, tiras normal: no estás *impedido*, solo no eres especialista. (Salvo que la tarea exija entrenamiento formal —leer un idioma muerto, cirugía— que el director puede vetar sin la habilidad.)
-- **Los dados de ventaja se acumulan**: habilidad + ayuda + herramienta pueden darte dos o tres dados. Tiras todos los d6 y sumas **solo el más alto**. Los dados de desventaja (malas condiciones) restan de la misma forma, y unos y otros se cancelan uno a uno.
+## Tiradas con habilidad entrenada
+
+Algunas tareas exigen una técnica o un saber que no salen de la intuición: leer un idioma muerto, operar una herida, preparar un veneno, abrir una cerradura fina, descifrar una runa. Son **tiradas con habilidad entrenada**: solo puede intentarlas quien tiene la habilidad que hace falta.
+
+- El director declara en la mesa que la tirada es con habilidad entrenada y qué habilidad exige. No hay lista cerrada de usos.
+- Tener la habilidad puede venir de entrenamiento, de haberlo aprendido por tu cuenta o de un don; da igual cómo.
+- Quien la tiene tira con su dado de ventaja, como en cualquier prueba con habilidad.
+- Quien no la tiene no tira: la tarea le queda fuera de alcance.
+
+No hay grados ni especialidades: o tienes la habilidad o no. Sin la habilidad que toca, todo lo demás se tira normal: no estás impedido, solo no eres especialista.
 
 ## Lista de habilidades
 
-Son 15. El atributo entre paréntesis es el más habitual, pero manda la ficción.
+Son **17**. El atributo lo fija la ficción en cada tirada: la lista dice qué cubre cada habilidad, no con qué se tira.
 
-| Habilidad | Atributo típico | Cubre |
-|---|---|---|
-| **Acrobacias** | DES | Trepar, saltar, equilibrio, caídas, soltarse de ataduras |
-| **Alerta** | PER | Notar emboscadas, detalles, lo que está fuera de lugar |
-| **Arcano** | INT | Reconocer magia, runas, criaturas mágicas, rituales |
-| **Atletismo** | FUE | Forzar, cargar, nadar, aguante físico |
-| **Boticario** | INT | Venenos, antídotos, remedios, identificar plantas |
-| **Engaño** | CAR | Mentir, disfrazarse, fingir, hacer trampas |
-| **Indagar** | INT / CAR | Sonsacar, investigar, atar cabos, buscar en archivos |
-| **Juego de manos** | DES | Robar, ocultar objetos, trucos, forzar cerraduras finas |
-| **Liderazgo** | CAR | Mandar, inspirar, mantener la calma de otros |
-| **Perspicacia** | PER | Leer intenciones, detectar mentiras, intuir el ánimo |
-| **Persuasión** | CAR | Convencer de buena fe, negociar, seducir |
-| **Saber** | INT | Historia, geografía, heráldica, cultura, idiomas |
-| **Sigilo** | DES | Moverse sin ser visto ni oído, esconderse, seguir a alguien |
-| **Supervivencia** | PER | Rastrear, orientarse, cazar, acampar, leer el tiempo |
-| **Trato con bestias** | PER / CAR | Calmar, montar, adiestrar, leer a un animal |
+| Habilidad | Cubre |
+|---|---|
+| **Acrobacias** | Trepar, saltar, equilibrio, caídas, soltarse de ataduras |
+| **Alerta** | Notar emboscadas, detalles, lo que está fuera de lugar |
+| **Arcano** | Magia arcana: reconocer sellos, runas, criaturas mágicas y rituales |
+| **Atletismo** | Forzar, cargar, nadar, aguante físico |
+| **Engaño** | Mentir, disfrazarse, fingir, hacer trampas |
+| **Herboristería** | Diagnosticar y curar, unguentos, plantas medicinales, venenos y antídotos |
+| **Historia** | Pasado, geografía, heráldica, culturas, lenguas escritas |
+| **Indagar** | Sonsacar, buscar en archivos, atar cabos |
+| **Interpretación** | Actuar, cantar, tocar un instrumento, embaucar con una historia |
+| **Juego de manos** | Robar, ocultar objetos, trucos, forzar cerraduras finas |
+| **Liderazgo** | Mandar, inspirar, mantener la calma de otros |
+| **Naturaleza** | Magia natural: plantas, bestias, terreno, clima |
+| **Perspicacia** | Leer intenciones, detectar mentiras, intuir el ánimo |
+| **Persuasión** | Convencer de buena fe, negociar, seducir |
+| **Religión** | Magia divina: dioses, ritos, símbolos, herejías, no-muertos |
+| **Sigilo** | Moverse sin ser visto ni oído, esconderse, seguir a alguien |
+| **Supervivencia** | Rastrear, orientarse, cazar, acampar, leer el tiempo |
+
+Las tres habilidades de saber mágico —**Arcano**, **Naturaleza** y **Religión**— reconocen e identifican la magia de su ámbito; lanzarla depende de la clase.
 
 ## Elegir habilidades
 
-En la [creación](personaje.md), elige 3 (o 4) que encajen con el concepto del personaje y su clase. No hay niveles de habilidad: o la tienes o no. Puedes ganar más al [subir de nivel](../avance/avance.md) o mediante un [rasgo único](../avance/rasgos-unicos.md).
+Al [crear el personaje](personaje.md), elige **3 habilidades** a tu gusto. Además, tu clase te da sus **imprescindibles**, que se suman a las 3 y no cuentan dentro de ellas:
+
+| Clase | Imprescindibles |
+|---|---|
+| **Guerrero** | Atletismo |
+| **Bárbaro** | Atletismo, Supervivencia |
+| **Pícaro** | Sigilo, Juego de manos, Engaño |
+| **Explorador** | Supervivencia, Naturaleza, Alerta |
+| **Clérigo** | Religión, Persuasión |
+| **Mago** | Arcano, Historia |
+| **Druida** | Naturaleza, Supervivencia |
+| **Bardo** | Interpretación, Persuasión, Engaño |
+| **Caballero / Noble** | Liderazgo, Historia |
+
+## Idiomas
+
+- Un personaje habla **común** y tantas lenguas más como su **modificador de INT**, mínimo 0.
+- Se habla o no se habla: entender o hablar una lengua que tienes no lleva tirada. Leer y escribir un idioma es materia de **Historia**.
+- Las lenguas raras no entran en este reparto: se aprenden en tiempo muerto o se encuentran en una expedición.
+
+## Herramientas
+
+- Las herramientas (de ladrón, de herboristería, de orfebre…) dan **un dado de ventaja** cuando se usan junto a la habilidad que les toca. Sin la habilidad, la herramienta no suma nada.
+- Es una fuente de ventaja más: se acumula con la habilidad, la ayuda y la posición.

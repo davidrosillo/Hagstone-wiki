@@ -4,17 +4,17 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 
 ## Las nueve clases
 
-| Clase | Dado de aguante | Papel | Magia | Habilidades iniciales |
+| Clase | Dado de aguante | Papel | Magia | Habilidades fijas |
 |---|---|---|---|---|
-| **Guerrero** | d10 | Combatiente de primera línea; rey de las [proezas](../combate/proezas.md) | No | 3 |
-| **Bárbaro** | d12 | Furia, aguante, golpes brutales | No | 3 |
-| **Pícaro** | d6 | Sigilo, trampas, golpes certeros | No | 4 |
-| **Explorador** | d8 | Frontera, rastreo, arco | Menor | 4 |
-| **Clérigo** | d8 | Fe, curación, luz contra lo que acecha | Divina | 3 |
-| **Mago** | d4 | Conjuros arcanos; frágil y decisivo | Arcana | 3 |
-| **Druida** | d8 | Magia natural, bestias | Natural | 3 |
-| **Bardo** | d6 | Social, apoyo, un poco de todo | Menor | 4 |
-| **Caballero / Noble** | d10 | Liderazgo, monta, posición social | No | 4 |
+| **Guerrero** | d10 | Combatiente de primera línea; rey de las [proezas](../combate/proezas.md) | No | Atletismo |
+| **Bárbaro** | d12 | Furia, aguante, golpes brutales | No | Atletismo, Supervivencia |
+| **Pícaro** | d6 | Sigilo, trampas, golpes certeros | No | Sigilo, Juego de manos, Engaño |
+| **Explorador** | d8 | Frontera, rastreo, arco | Menor | Supervivencia, Naturaleza, Alerta |
+| **Clérigo** | d8 | Fe, curación, luz contra lo que acecha | Divina | Religión, Persuasión |
+| **Mago** | d4 | Conjuros arcanos; frágil y decisivo | Arcana | Arcano, Historia |
+| **Druida** | d8 | Magia natural, bestias | Natural | Naturaleza, Supervivencia |
+| **Bardo** | d6 | Social, apoyo, un poco de todo | Menor | Interpretación, Persuasión, Engaño |
+| **Caballero / Noble** | d10 | Liderazgo, monta, posición social | No | Liderazgo, Historia |
 
 ## Bono de ataque por nivel
 
@@ -51,7 +51,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 
 ## Guerrero
 
-**Dado de aguante** d10 · **Ataque** marcial · **Competencias**: todas las armas y armaduras · **Habilidades** 3
+**Dado de aguante** d10 · **Ataque** marcial · **Competencias**: todas las armas y armaduras · **Habilidades** 3 a elección + Atletismo
 
 - **Nivel 1 — Maestría marcial**: cuando resuelves una [proeza](../combate/proezas.md) mayor, si ganas la tirada enfrentada el efecto se aplica **y además** infliges el daño de tu arma.
 - **Nivel 5 — Segundo aliento**: una vez entre descansos, como acción, recuperas **1d10 + tu nivel** de Aguante.
@@ -61,7 +61,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 
 ## Bárbaro
 
-**Dado de aguante** d12 · **Ataque** marcial · **Competencias**: armas simples y marciales, armaduras ligeras y escudos · **Habilidades** 3
+**Dado de aguante** d12 · **Ataque** marcial · **Competencias**: armas simples y marciales, armaduras ligeras y escudos · **Habilidades** 3 a elección + Atletismo, Supervivencia
 
 - **Nivel 1 — Furia**: una vez por combate, como acción gratuita, entras en furia hasta que caes o el combate acaba: **un dado de ventaja en ataques cuerpo a cuerpo** y **+2 al daño**; los ataques contra ti tienen **un dado de ventaja**.
 - **Nivel 9 — Indomable**: un dado de ventaja en las tiradas de salvación de CON y VOL.
@@ -70,7 +70,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 
 ## Pícaro
 
-**Dado de aguante** d6 · **Ataque** semimarcial · **Competencias**: armas finas, armas a distancia ligeras, armadura ligera · **Habilidades** 4
+**Dado de aguante** d6 · **Ataque** semimarcial · **Competencias**: armas finas, armas a distancia ligeras, armadura ligera · **Habilidades** 3 a elección + Sigilo, Juego de manos, Engaño
 
 - **Nivel 1 — Golpe certero**: una vez por turno, si atacas con un dado de ventaja o a un enemigo que no puede verte, sumas **+1d6** al daño (a nivel 5, +2d6; a nivel 9, +3d6).
 - **Nivel 1 — Reflejos**: un dado de ventaja en iniciativa y en tu primera tirada de salvación de DES de cada combate.
@@ -81,7 +81,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 
 ## Explorador
 
-**Dado de aguante** d8 · **Ataque** semimarcial · **Competencias**: todas las armas, armaduras ligeras y escudos · **Habilidades** 4 · **Magia** menor (ver [conjuros](../magia/conjuros.md))
+**Dado de aguante** d8 · **Ataque** semimarcial · **Competencias**: todas las armas, armaduras ligeras y escudos · **Habilidades** 3 a elección + Supervivencia, Naturaleza, Alerta · **Magia** menor (ver [conjuros](../magia/conjuros.md))
 
 - **Nivel 1 — Rastreador**: eliges un tipo de enemigo (bestias, no-muertos, hadas, humanos…) y un terreno (bosque, colinas, ciénaga…). Un dado de ventaja en pruebas de Supervivencia para rastrear y orientarte en ese terreno, y en las pruebas para seguir a ese tipo de enemigo.
 - **Nivel 5 — Puntería**: +2 al daño de tus ataques a distancia.
@@ -90,7 +90,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 
 ## Clérigo
 
-**Dado de aguante** d8 · **Ataque** semimarcial · **Competencias**: armas simples, armaduras ligeras y cota de malla, escudos · **Habilidades** 3 · **Magia** divina (VOL, ver [conjuros](../magia/conjuros.md))
+**Dado de aguante** d8 · **Ataque** semimarcial · **Competencias**: armas simples, armaduras ligeras y cota de malla, escudos · **Habilidades** 3 a elección + Religión, Persuasión · **Magia** divina (VOL, ver [conjuros](../magia/conjuros.md))
 
 - **Nivel 1 — Imponer manos**: una vez entre descansos, como acción, tocas a un aliado y le recuperas **1d8 + ½ nivel** (redondeando arriba) de Aguante. Si está a 0 PG, lo estabilizas y lo dejas a 1 PG.
 - **Nivel 5 — Luz que escuece**: +1d8 de daño contra no-muertos y horrores, con armas y conjuros.
@@ -100,7 +100,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 
 ## Mago
 
-**Dado de aguante** d4 · **Ataque** mago · **Competencias**: dagas, bastón, honda; sin armaduras · **Habilidades** 3 · **Magia** arcana (INT, ver [conjuros](../magia/conjuros.md))
+**Dado de aguante** d4 · **Ataque** mago · **Competencias**: dagas, bastón, honda; sin armaduras · **Habilidades** 3 a elección + Arcano, Historia · **Magia** arcana (INT, ver [conjuros](../magia/conjuros.md))
 
 - **Nivel 1 — Escrito en sangre**: elige un conjuro de tu lista. La primera vez que lo lanzas en cada expedición, no tiras MOP.
 - **Nivel 5 — Ojo de sabio**: puedes lanzar cualquier conjuro de tu lista como **ritual** (10 minutos leyendo en voz baja): no gasta lanzamiento del día y no tira [MOP](../magia/mop.md). Si te interrumpen, el ritual se pierde.
@@ -110,7 +110,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 
 ## Druida
 
-**Dado de aguante** d8 · **Ataque** semimarcial · **Competencias**: armas simples, armadura ligera, escudo de madera · **Habilidades** 3 · **Magia** natural (VOL, ver [conjuros](../magia/conjuros.md))
+**Dado de aguante** d8 · **Ataque** semimarcial · **Competencias**: armas simples, armadura ligera, escudo de madera · **Habilidades** 3 a elección + Naturaleza, Supervivencia · **Magia** natural (VOL, ver [conjuros](../magia/conjuros.md))
 
 - **Nivel 1 — Forma de bestia**: como acción, te transformas en un animal de tamaño mediano o menor, una vez entre descansos. Mientras estás transformado: CA 12, ataque d20 + tu bono de ataque, daño d6, no puedes lanzar conjuros ni hablar. Vuelves a tu forma cuando quieras; si caes a 0 pg en forma de bestia, vuelves con 1 pg.
 - **Nivel 5 — Hijo de la tierra**: un dado de ventaja en tiradas de salvación de CON contra veneno y enfermedad; los animales y plantas no te atacan salvo que los provoques.
@@ -120,7 +120,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 
 ## Bardo
 
-**Dado de aguante** d6 · **Ataque** semimarcial · **Competencias**: armas simples y finas, armadura ligera · **Habilidades** 4 · **Magia** menor (CAR, ver [conjuros](../magia/conjuros.md))
+**Dado de aguante** d6 · **Ataque** semimarcial · **Competencias**: armas simples y finas, armadura ligera · **Habilidades** 3 a elección + Interpretación, Persuasión, Engaño · **Magia** menor (CAR, ver [conjuros](../magia/conjuros.md))
 
 - **Nivel 1 — Inspirar**: como acción, una vez entre descansos, das un dado de ventaja a un aliado a quien puedas ver oír en su siguiente tirada.
 - **Nivel 5 — Burla mordaz**: como proeza menor, además de atacar, eliges a un enemigo que te oiga: tirada enfrentada de CAR; si ganas, tiene un dado de desventaja en su próximo ataque.
@@ -130,7 +130,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 
 ## Caballero / Noble
 
-**Dado de aguante** d10 · **Ataque** marcial · **Competencias**: todas las armas y armaduras, monta · **Habilidades** 4
+**Dado de aguante** d10 · **Ataque** marcial · **Competencias**: todas las armas y armaduras, monta · **Habilidades** 3 a elección + Liderazgo, Historia
 
 - **Nivel 1 — Nombre y blasón**: tienes posición, tierras o crédito en el refugio. Un dado de ventaja en CAR para tratar con señores, guardias y autoridades.
 - **Nivel 1 — Montado**: mientras combates montado, un dado de ventaja en ataques contra enemigos a pie. Tu caballo tiene CA 12, 6 PG, ataque +2, daño d6; si cae, lo pierdes hasta el próximo descanso largo.

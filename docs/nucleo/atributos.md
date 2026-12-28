@@ -9,7 +9,7 @@ Un atributo **es** su modificador: un número pequeño, ya con su signo, que se 
 | Fuerza | FUE | Cargar, forzar, golpear cuerpo a cuerpo |
 | Destreza | DES | Puntería, equilibrio, sigilo, reflejos |
 | Constitución | CON | Aguante, resistir veneno, frío y enfermedad |
-| Inteligencia | INT | Saber, idiomas, magia arcana, lógica |
+| Inteligencia | INT | Historia, idiomas, magia arcana, lógica |
 | Percepción | PER | Notar, rastrear, buscar, intuir el peligro |
 | Voluntad | VOL | Temple, resistir miedo y encantamientos |
 | Carisma | CAR | Convencer, mentir, mandar, caer bien |
@@ -41,4 +41,4 @@ El director elige el atributo según la ficción:
 - Recordar un dato, descifrar runas → INT · Ver la trampa, seguir el rastro → PER.
 - No huir de espanto, resistir un hechizo de encanto → VOL · Regatear, mentir, liderar → CAR.
 
-Las [habilidades](habilidades.md) no cambian qué atributo se usa: solo te dan **un dado de ventaja** cuando aplican.
+Las [habilidades](habilidades.md) no cambian qué atributo se usa: te dan **un dado de ventaja** cuando aplican y abren las **tiradas con habilidad entrenada**.

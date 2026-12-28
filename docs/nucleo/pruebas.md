@@ -40,6 +40,8 @@ Las circunstancias inclinan la balanza:
 - Te dan **un dado de ventaja**: una **[habilidad](habilidades.md)** que aplique, la **ayuda** de un aliado, el **equipo** adecuado, una buena **posición**.
 - Te dan **un dado de desventaja**: las malas condiciones, las heridas, un entorno hostil, el equipo inadecuado.
 
+Algunas tareas exigen una habilidad concreta: son las [tiradas con habilidad entrenada](habilidades.md#tiradas-con-habilidad-entrenada), que solo puede intentar quien la tiene.
+
 Cómo se tiran:
 
 - Cada dado de ventaja es **1d6**; si tienes varios, tiras todos y **sumas solo el más alto**. Cada dado de desventaja es **1d6**; tiras todos y **restas solo el más alto**.

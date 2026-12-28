@@ -26,7 +26,7 @@ Elige una [clase](../clases/clases.md). De ella tomas:
 
 ## 4. Habilidades
 
-Elige **3 [habilidades](habilidades.md)** (4 si tu clase lo indica) que encajen con el concepto y la clase. Te darán un dado de ventaja cuando apliquen.
+Elige **3 [habilidades](habilidades.md)** a tu gusto y suma las **imprescindibles** de tu clase (tabla en Habilidades). Te darán un dado de ventaja cuando apliquen y, con las entrenadas, podrás intentar tareas que exigen técnica o saber.
 
 ## 5. Aguante, PG, CA y bonos escritos
 
@@ -48,7 +48,8 @@ Lo que debe quedar escrito y *no* recalcularse:
 
 - Cada atributo con su **bono total de prueba** ya sumado (modificador + ½ nivel).
 - **Bono de ataque**, **CA**, **Aguante**, **puntos de golpe** y **dados de aguante**.
-- Las **3–4 habilidades** marcadas (recordatorio: dan un dado de ventaja).
+- Las **habilidades** marcadas: las 3 elegidas y las imprescindibles de tu clase. Dan un dado de ventaja.
+- **Idiomas**: común y tantos más como tu modificador de INT (mínimo 0).
 - **Suerte: 3.**
 - Conjuros y contador de **[MOP](../magia/mop.md)** si lanzas.
 - Espacio para **cicatrices** y marcas, por si la [hagstone](../hagstone/corrupcion.md) hace de las suyas.
