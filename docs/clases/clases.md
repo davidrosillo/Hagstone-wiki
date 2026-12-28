@@ -68,7 +68,7 @@ Todos reciben el **equipo de aventurero** de serie; el paquete inicial de su cla
 - **Nivel 1 — Furia**: una vez por combate, como acción gratuita, entras en furia hasta que caes o el combate acaba: **un dado de ventaja en ataques cuerpo a cuerpo** y **+2 al daño**; los ataques contra ti tienen **un dado de ventaja**.
 - **Nivel 9 — Indomable**: un dado de ventaja en las tiradas de salvación de CON y VOL.
 
-**Equipo inicial**: hacha de guerra **o** lanza, escudo, armadura de cuero, daga; bolsa 16 gp (22 con la lanza) ([detalle](../equipo/equipo.md#equipo-inicial)).
+**Equipo inicial**: hacha de guerra **o** hacha a dos manos, armadura de cuero, daga, lanza; bolsa 20 gp (7 con el hacha a dos manos) ([detalle](../equipo/equipo.md#equipo-inicial)).
 
 ## Pícaro
 
@@ -88,7 +88,7 @@ Todos reciben el **equipo de aventurero** de serie; el paquete inicial de su cla
 - **Nivel 1 — Rastreador**: eliges un tipo de enemigo (bestias, no-muertos, hadas, humanos…) y un terreno (bosque, colinas, ciénaga…). Un dado de ventaja en pruebas de Supervivencia para rastrear y orientarte en ese terreno, y en las pruebas para seguir a ese tipo de enemigo.
 - **Nivel 5 — Puntería**: +2 al daño de tus ataques a distancia.
 
-**Equipo inicial**: arco corto y 20 flechas **o** arco largo y 20 flechas, daga, armadura de cuero, lanza; bolsa 15 gp (5 con el arco largo) ([detalle](../equipo/equipo.md#equipo-inicial)).
+**Equipo inicial**: arco largo y 20 flechas, daga, armadura de cuero, lanza; bolsa 5 gp ([detalle](../equipo/equipo.md#equipo-inicial)).
 
 ## Clérigo
 
@@ -108,7 +108,7 @@ Todos reciben el **equipo de aventurero** de serie; el paquete inicial de su cla
 - **Nivel 5 — Ojo de sabio**: puedes lanzar cualquier conjuro de tu lista como **ritual** (10 minutos leyendo en voz baja): no gasta lanzamiento del día y no tira [MOP](../magia/mop.md). Si te interrumpen, el ritual se pierde.
 - **Nivel 9 — Palabra que duele**: cuando detona el MOP, puedes gastar 1 punto de [Suerte](../nucleo/suerte.md) para tirar dos veces en la tabla de caos y quedarte con el resultado que prefieras.
 
-**Equipo inicial**: bastón, daga, honda, libro de conjuros, remedio de boticario **o** mula; bolsa 11 gp ([detalle](../equipo/equipo.md#equipo-inicial)).
+**Equipo inicial**: bastón, daga, honda, libro de conjuros; bolsa 36 gp ([detalle](../equipo/equipo.md#equipo-inicial)).
 
 ## Druida
 
@@ -118,7 +118,7 @@ Todos reciben el **equipo de aventurero** de serie; el paquete inicial de su cla
 - **Nivel 5 — Hijo de la tierra**: un dado de ventaja en tiradas de salvación de CON contra veneno y enfermedad; los animales y plantas no te atacan salvo que los provoques.
 - **Nivel 9 — Tormenta vieja**: tus conjuros de daño de área suman +1d6.
 
-**Equipo inicial**: bastón, armadura de cuero, muérdago sagrado, remedio de boticario **o** mula; bolsa 13 gp ([detalle](../equipo/equipo.md#equipo-inicial)).
+**Equipo inicial**: bastón, armadura de cuero, muérdago sagrado; bolsa 38 gp ([detalle](../equipo/equipo.md#equipo-inicial)).
 
 ## Bardo
 

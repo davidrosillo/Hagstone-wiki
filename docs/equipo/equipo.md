@@ -13,16 +13,16 @@ Todos los personajes empiezan con el mismo valor en equipo y dinero: **70 gp**. 
 | Clase | Paquete inicial | Bolsa |
 |---|---|---|
 | **Guerrero** | Espada larga **o** hacha de guerra · escudo · armadura de cuero · lanza · daga | 10 gp |
-| **Bárbaro** | Hacha de guerra **o** lanza · escudo · armadura de cuero · daga | 16 gp (22 con la lanza) |
+| **Bárbaro** | Hacha de guerra **o** hacha a dos manos · armadura de cuero · daga · lanza | 20 gp (7 con el hacha a dos manos) |
 | **Pícaro** | Espada corta **o** arco corto y 20 flechas · dos dagas · armadura de cuero · herramientas de ladrón | 14 gp (4 con el arco) |
-| **Explorador** | Arco corto y 20 flechas **o** arco largo y 20 flechas · daga · armadura de cuero · lanza | 15 gp (5 con el arco largo) |
+| **Explorador** | Arco largo y 20 flechas · daga · armadura de cuero · lanza | 5 gp |
 | **Clérigo** | Maza · escudo · armadura de cuero · daga · símbolo sagrado | 22 gp |
-| **Mago** | Bastón · daga · honda · libro de conjuros · remedio de boticario **o** mula | 11 gp |
-| **Druida** | Bastón · armadura de cuero · muérdago sagrado · remedio de boticario **o** mula | 13 gp |
+| **Mago** | Bastón · daga · honda · libro de conjuros | 36 gp |
+| **Druida** | Bastón · armadura de cuero · muérdago sagrado | 38 gp |
 | **Bardo** | Espada corta · armadura de cuero · laúd · daga | 21 gp |
 | **Caballero** | Espada larga · escudo · armadura de cuero · lanza | 12 gp |
 
-Cuando una fila tiene una alternativa más barata, la diferencia se queda en la bolsa; por eso algunas llevan dos cifras. El **caballo** del Caballero no se paga con este dinero: es parte de su rasgo **Montado**. La **cota de malla** y las **placas** no entran en el equipo inicial: se compran cuando la expedición haya dado para ello.
+Cuando una fila tiene una alternativa más barata, la diferencia se queda en la bolsa; por eso algunas llevan dos cifras. Quien lleva menos equipo (Mago, Druida) lleva más oro: el total es el mismo para todos. El **muérdago sagrado** del Druida es su símbolo sagrado (mismo objeto y mismo precio). El **caballo** del Caballero no se paga con este dinero: es parte de su rasgo **Montado**. La **cota de malla** y las **placas** no entran en el equipo inicial: se compran cuando la expedición haya dado para ello.
 
 ## Armas
 
