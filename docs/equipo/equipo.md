@@ -1,6 +1,28 @@
 # Equipo y dinero
 
-La moneda es la **pieza de oro (gp)**. Al crear el personaje tomas el **paquete inicial de tu clase** (ver **[Clases](../clases/clases.md)**) y tu dinero; si compras por separado, usas estas tablas.
+La moneda es la **pieza de oro (gp)**. Las tablas de abajo sirven para comprar, vender y saber cuánto vale lo que llevas.
+
+## Equipo inicial
+
+Todos los personajes empiezan con el mismo valor en equipo y dinero: **70 gp**. Se reparte así:
+
+- **Equipo de aventurero** (15 gp), igual para todos: mochila, yesca y pedernal, 6 antorchas, 2 raciones, odre, cuerda de 10 m y saco de dormir.
+- **Paquete de tu clase**, con las opciones que trae (elige una en cada «o»).
+- **Bolsa**: lo que falte hasta 70 gp. No se tira dinero ni se puede cambiar el paquete por dinero en efectivo.
+
+| Clase | Paquete inicial | Bolsa |
+|---|---|---|
+| **Guerrero** | Espada larga **o** hacha de guerra · escudo · armadura de cuero · lanza · daga | 10 gp |
+| **Bárbaro** | Hacha de guerra **o** lanza · escudo · armadura de cuero · daga | 16 gp (22 con la lanza) |
+| **Pícaro** | Espada corta **o** arco corto y 20 flechas · dos dagas · armadura de cuero · herramientas de ladrón | 14 gp (4 con el arco) |
+| **Explorador** | Arco corto y 20 flechas **o** arco largo y 20 flechas · daga · armadura de cuero · lanza | 15 gp (5 con el arco largo) |
+| **Clérigo** | Maza · escudo · armadura de cuero · daga · símbolo sagrado | 22 gp |
+| **Mago** | Bastón · daga · honda · libro de conjuros · remedio de boticario **o** mula | 11 gp |
+| **Druida** | Bastón · armadura de cuero · muérdago sagrado · remedio de boticario **o** mula | 13 gp |
+| **Bardo** | Espada corta · armadura de cuero · laúd · daga | 21 gp |
+| **Caballero** | Espada larga · escudo · armadura de cuero · lanza | 12 gp |
+
+Cuando una fila tiene una alternativa más barata, la diferencia se queda en la bolsa; por eso algunas llevan dos cifras. El **caballo** del Caballero no se paga con este dinero: es parte de su rasgo **Montado**. La **cota de malla** y las **placas** no entran en el equipo inicial: se compran cuando la expedición haya dado para ello.
 
 ## Armas
 
@@ -59,6 +81,7 @@ La **CA** no suma el modificador de DES: es la tabla y los bonos de armadura, y 
 | Vendajes (3) | 1 gp |
 | Herramientas de ladrón | 15 gp |
 | Símbolo sagrado o muérdago | 1 gp |
+| Laúd u otro instrumento | 10 gp |
 | Libro de conjuros | 15 gp |
 | **Remedio de boticario** (recupera 2d6 de Aguante; también estabiliza) | 25 gp |
 | **Antídoto** (cura un veneno común) | 20 gp |

@@ -16,6 +16,8 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 | **Bardo** | d6 | Social, apoyo, un poco de todo | Menor | Interpretación, Persuasión, Engaño |
 | **Caballero / Noble** | d10 | Liderazgo, monta, posición social | No | Liderazgo, Historia |
 
+Todos reciben el **equipo de aventurero** de serie; el paquete inicial de su clase, con sus opciones, y la bolsa suman **70 gp** en total para todo el mundo (tabla en **[Equipo inicial](../equipo/equipo.md#equipo-inicial)**).
+
 ## Bono de ataque por nivel
 
 | Nivel | Marciales (Guerrero, Bárbaro, Caballero) | Semimarciales (Pícaro, Explorador, Clérigo, Druida, Bardo) | Mago |
@@ -57,7 +59,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 - **Nivel 5 — Segundo aliento**: una vez entre descansos, como acción, recuperas **1d10 + tu nivel** de Aguante.
 - **Nivel 9 — Inquebrantable**: cuando un crítico te dejaría a 0 PG, gastas 1 punto de [Suerte](../nucleo/suerte.md) y te quedas a 1 PG.
 
-**Equipo inicial**: espada larga, escudo, armadura de cuero, equipo de aventurero, 10 gp.
+**Equipo inicial**: espada larga **o** hacha de guerra, escudo, armadura de cuero, lanza, daga; bolsa 10 gp ([detalle](../equipo/equipo.md#equipo-inicial)).
 
 ## Bárbaro
 
@@ -66,7 +68,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 - **Nivel 1 — Furia**: una vez por combate, como acción gratuita, entras en furia hasta que caes o el combate acaba: **un dado de ventaja en ataques cuerpo a cuerpo** y **+2 al daño**; los ataques contra ti tienen **un dado de ventaja**.
 - **Nivel 9 — Indomable**: un dado de ventaja en las tiradas de salvación de CON y VOL.
 
-**Equipo inicial**: hacha de guerra, armadura de cuero, equipo de aventurero, 5 gp.
+**Equipo inicial**: hacha de guerra **o** lanza, escudo, armadura de cuero, daga; bolsa 16 gp (22 con la lanza) ([detalle](../equipo/equipo.md#equipo-inicial)).
 
 ## Pícaro
 
@@ -77,7 +79,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 - **Nivel 5 — Esquiva prodigiosa**: cuando te acierta un ataque, puedes gastar 1 punto de Suerte para convertirlo en fallo.
 - **Nivel 9 — Ver venir**: no puedes ser sorprendido mientras estés consciente.
 
-**Equipo inicial**: dos dagas, espada corta, armadura de cuero, herramientas de ladrón, equipo de aventurero, 15 gp.
+**Equipo inicial**: espada corta **o** arco corto y 20 flechas, dos dagas, armadura de cuero, herramientas de ladrón; bolsa 14 gp (4 con el arco) ([detalle](../equipo/equipo.md#equipo-inicial)).
 
 ## Explorador
 
@@ -86,7 +88,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 - **Nivel 1 — Rastreador**: eliges un tipo de enemigo (bestias, no-muertos, hadas, humanos…) y un terreno (bosque, colinas, ciénaga…). Un dado de ventaja en pruebas de Supervivencia para rastrear y orientarte en ese terreno, y en las pruebas para seguir a ese tipo de enemigo.
 - **Nivel 5 — Puntería**: +2 al daño de tus ataques a distancia.
 
-**Equipo inicial**: arco corto y 20 flechas, daga, armadura de cuero, equipo de aventurero, 10 gp.
+**Equipo inicial**: arco corto y 20 flechas **o** arco largo y 20 flechas, daga, armadura de cuero, lanza; bolsa 15 gp (5 con el arco largo) ([detalle](../equipo/equipo.md#equipo-inicial)).
 
 ## Clérigo
 
@@ -96,7 +98,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 - **Nivel 5 — Luz que escuece**: +1d8 de daño contra no-muertos y horrores, con armas y conjuros.
 - **Nivel 9 — Intercesión**: una vez por sesión, cuando un aliado que ves cae a 0 PG, se queda a 1 PG en su lugar.
 
-**Equipo inicial**: maza, escudo, cota de malla, símbolo sagrado, equipo de aventurero, 10 gp.
+**Equipo inicial**: maza, escudo, armadura de cuero, daga, símbolo sagrado; bolsa 22 gp ([detalle](../equipo/equipo.md#equipo-inicial)).
 
 ## Mago
 
@@ -106,7 +108,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 - **Nivel 5 — Ojo de sabio**: puedes lanzar cualquier conjuro de tu lista como **ritual** (10 minutos leyendo en voz baja): no gasta lanzamiento del día y no tira [MOP](../magia/mop.md). Si te interrumpen, el ritual se pierde.
 - **Nivel 9 — Palabra que duele**: cuando detona el MOP, puedes gastar 1 punto de [Suerte](../nucleo/suerte.md) para tirar dos veces en la tabla de caos y quedarte con el resultado que prefieras.
 
-**Equipo inicial**: bastón, daga, libro de conjuros, equipo de aventurero, 15 gp.
+**Equipo inicial**: bastón, daga, honda, libro de conjuros, remedio de boticario **o** mula; bolsa 11 gp ([detalle](../equipo/equipo.md#equipo-inicial)).
 
 ## Druida
 
@@ -116,7 +118,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 - **Nivel 5 — Hijo de la tierra**: un dado de ventaja en tiradas de salvación de CON contra veneno y enfermedad; los animales y plantas no te atacan salvo que los provoques.
 - **Nivel 9 — Tormenta vieja**: tus conjuros de daño de área suman +1d6.
 
-**Equipo inicial**: bastón, armadura de cuero, muérdago sagrado, equipo de aventurero, 10 gp.
+**Equipo inicial**: bastón, armadura de cuero, muérdago sagrado, remedio de boticario **o** mula; bolsa 13 gp ([detalle](../equipo/equipo.md#equipo-inicial)).
 
 ## Bardo
 
@@ -126,7 +128,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 - **Nivel 5 — Burla mordaz**: como proeza menor, además de atacar, eliges a un enemigo que te oiga: tirada enfrentada de CAR; si ganas, tiene un dado de desventaja en su próximo ataque.
 - **Nivel 9 — Coro**: una vez por sesión, das un dado de ventaja a todo el grupo en su siguiente tirada.
 
-**Equipo inicial**: espada corta, armadura de cuero, laúd, equipo de aventurero, 15 gp.
+**Equipo inicial**: espada corta, armadura de cuero, laúd, daga; bolsa 21 gp ([detalle](../equipo/equipo.md#equipo-inicial)).
 
 ## Caballero / Noble
 
@@ -137,7 +139,7 @@ Hagstone tiene **nueve clases**. Cada clase da su **dado de aguante**, su **bono
 - **Nivel 5 — Escudo del grupo**: cuando un aliado adyacente es atacado, puedes interponerte: el ataque se resuelve contra tu CA.
 - **Nivel 9 — Nombre que pesa**: una vez por sesión, un PNJ razonable te concede un favor pequeño por tu reputación.
 
-**Equipo inicial**: espada larga, escudo, cota de malla, caballo, equipo de aventurero, 20 gp.
+**Equipo inicial**: espada larga, escudo, armadura de cuero, lanza; bolsa 12 gp. El caballo es parte del rasgo **Montado** ([detalle](../equipo/equipo.md#equipo-inicial)).
 
 ---
 

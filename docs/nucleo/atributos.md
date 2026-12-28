@@ -16,7 +16,7 @@ Un atributo **es** su modificador: un número pequeño, ya con su signo, que se 
 
 ## Qué números se usan
 
-- Al crear el personaje, los atributos se mueven entre **−1 y +2** (lo habitual: uno o dos positivos, el resto a cero y alguno en contra).
+- Al crear el personaje, los atributos se mueven entre **−1 y +2** (lo habitual: uno o dos positivos, el resto a cero o en contra).
 - El techo absoluto es **+4**; el suelo, **−2**. Subir de nivel no aumenta los atributos; solo pueden bajar por heridas o cicatrices.
 - En la ficha va **el modificador** y, al lado, el **bono total de prueba** (modificador + ½ nivel) ya sumado.
 
@@ -24,14 +24,16 @@ Los números se eligen y se suman una vez, al crear o al subir de nivel; en mesa
 
 ## Generar los atributos
 
-Al [crear un personaje](personaje.md), reparte estos modificadores entre los siete atributos como prefieras:
+Al [crear un personaje](personaje.md), elige **uno de estos dos arrays fijos** y reparte sus números como quieras entre los siete atributos. No se tira ningún dado.
 
-| Método | Reparto |
-|---|---|
-| **Array fijo** (recomendado) | **+2, +1, +1, +0, +0, +0, −1** |
-| **Azar** | Tira **1d6** por atributo: 1 → **−1** · 2–3 → **+0** · 4–5 → **+1** · 6 → **+2** |
+| Array | Reparto | Suma | Para quién |
+|---|---|---|---|
+| **Equilibrado** | **+2, +1, +1, +0, +0, +0, −1** | +3 | Un personaje completo, sin grandes agujeros. |
+| **Especialista** | **+2, +2, +1, +0, −1, −1, −1** | +2 | Un concepto muy marcado: dos puntas altas y tres flaquezas. |
 
-El **+2 del array** (o el +1 que más te guste del azar) va en el atributo principal de tu concepto: el guerrero en FUE, el pícaro en DES, el lanzador en INT o VOL. El **−1**, en lo que menos te pegue. Si tu concepto no admite ningún punto débil, el director puede perdonarte ese −1 a cambio de renunciar a un +0.
+El **especialista** cambia un +1 y dos +0 del equilibrado por un +2 y dos −1: suma un punto menos, a cambio de una segunda punta alta.
+
+El **+2** (y el segundo +2 del especialista) va en el atributo principal de tu concepto: el guerrero en FUE, el pícaro en DES, el lanzador en INT o VOL. El **−1**, en lo que menos te pegue.
 
 ## Qué atributo usa cada cosa
 
