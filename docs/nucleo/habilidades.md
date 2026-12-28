@@ -50,15 +50,15 @@ Al [crear el personaje](personaje.md), elige **3 habilidades** a tu gusto. Adem�
 
 | Clase | Imprescindibles |
 |---|---|
-| **Guerrero** | Atletismo |
 | **Bárbaro** | Atletismo, Supervivencia |
-| **Pícaro** | Sigilo, Juego de manos, Engaño |
-| **Explorador** | Supervivencia, Naturaleza, Alerta |
-| **Clérigo** | Religión, Persuasión |
-| **Mago** | Arcano, Historia |
-| **Druida** | Naturaleza, Supervivencia |
 | **Bardo** | Interpretación, Persuasión, Engaño |
 | **Caballero / Noble** | Liderazgo, Historia |
+| **Clérigo** | Religión, Persuasión |
+| **Druida** | Naturaleza, Supervivencia |
+| **Explorador** | Supervivencia, Naturaleza, Alerta |
+| **Guerrero** | Atletismo |
+| **Mago** | Arcano, Historia |
+| **Pícaro** | Sigilo, Juego de manos, Engaño |
 
 ## Idiomas
 

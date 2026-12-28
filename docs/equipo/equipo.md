@@ -12,15 +12,15 @@ Todos los personajes empiezan con el mismo valor en equipo y dinero: **70 gp**. 
 
 | Clase | Paquete inicial | Bolsa |
 |---|---|---|
-| **Guerrero** | Espada larga **o** hacha de guerra · escudo · armadura de cuero · lanza · daga | 10 gp |
 | **Bárbaro** | Hacha de guerra **o** hacha a dos manos · armadura de cuero · daga · lanza | 20 gp (7 con el hacha a dos manos) |
-| **Pícaro** | Espada corta **o** arco corto y 20 flechas · dos dagas · armadura de cuero · herramientas de ladrón | 14 gp (4 con el arco) |
-| **Explorador** | Arco largo y 20 flechas · daga · armadura de cuero · lanza | 5 gp |
-| **Clérigo** | Maza · escudo · armadura de cuero · daga · símbolo sagrado | 22 gp |
-| **Mago** | Bastón · daga · honda · libro de conjuros | 36 gp |
-| **Druida** | Bastón · armadura de cuero · muérdago sagrado | 38 gp |
 | **Bardo** | Espada corta · armadura de cuero · laúd · daga | 21 gp |
 | **Caballero** | Espada larga · escudo · armadura de cuero · lanza | 12 gp |
+| **Clérigo** | Maza · escudo · armadura de cuero · daga · símbolo sagrado | 22 gp |
+| **Druida** | Bastón · armadura de cuero · muérdago sagrado | 38 gp |
+| **Explorador** | Arco largo y 20 flechas · daga · armadura de cuero · lanza | 5 gp |
+| **Guerrero** | Espada larga **o** hacha de guerra · escudo · armadura de cuero · lanza · daga | 10 gp |
+| **Mago** | Bastón · daga · honda · libro de conjuros | 36 gp |
+| **Pícaro** | Espada corta **o** arco corto y 20 flechas · dos dagas · armadura de cuero · herramientas de ladrón | 14 gp (4 con el arco) |
 
 Si una fila ofrece una alternativa más barata, la diferencia se queda en la bolsa. El **caballo** del Caballero sale de su rasgo **Montado**; no se paga con este dinero. La **cota de malla** y las **placas** no aparecen en ningún paquete inicial.
 

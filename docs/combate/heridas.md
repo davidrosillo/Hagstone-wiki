@@ -21,9 +21,9 @@ Es la reserva pequeña y casi fija: tu carne. Poca, y crece muy despacio.
 | Dado de aguante de la clase | Clases | AG a nivel 1 | PG iniciales |
 |---|---|---|---|
 | d4 | Mago | 4 + CON/VOL | **4 + CON** |
-| d6 | Pícaro, Bardo | 6 + CON/VOL | **5 + CON** |
-| d8 | Explorador, Clérigo, Druida | 8 + CON/VOL | **6 + CON** |
-| d10 | Guerrero, Caballero | 10 + CON/VOL | **7 + CON** |
+| d6 | Bardo, Pícaro | 6 + CON/VOL | **5 + CON** |
+| d8 | Clérigo, Druida, Explorador | 8 + CON/VOL | **6 + CON** |
+| d10 | Caballero, Guerrero | 10 + CON/VOL | **7 + CON** |
 | d12 | Bárbaro | 12 + CON/VOL | **8 + CON** |
 
 - Al subir de nivel **no** ganas PG corrientes: solo **+1 PG a niveles 5 y 9**. A nivel 12 un personaje tiene entre 5 y 10 PG.
