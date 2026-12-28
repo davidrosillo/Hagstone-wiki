@@ -33,7 +33,7 @@ Cómo se reparten Aguante y PG y qué pasa al llegar a 0: **[Daño y heridas](he
 
 ## Maniobras y trucos
 
-Para lo que no es «pego con el arma» (desarmar, empujar, cegar con arena, trabar a dos a la vez), el director pide una **prueba** del atributo que encaje contra una DC, o una **[tirada enfrentada](../nucleo/pruebas.md#tiradas-enfrentadas)** si hay un rival activo. Los **[exploits](exploits.md)** son la versión con nombre y efecto garantizado de estas maniobras.
+Para lo que no es «pego con el arma» (desarmar, empujar, cegar con arena, trabar a dos a la vez), el director pide una **prueba** del atributo que encaje contra una DC, o una **[tirada enfrentada](../nucleo/pruebas.md#tiradas-enfrentadas)** si hay un rival activo. Los **[proezas](proezas.md)** son la versión con nombre y efecto garantizado de estas maniobras.
 
 ## Defensa, huida y persecución
 

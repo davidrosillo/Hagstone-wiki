@@ -8,17 +8,17 @@ Hagstone usa las **clases de Low Fantasy Gaming Deluxe**: arquetipos reconocible
 
 | Clase | Dado de aguante | Papel | Magia |
 |---|---|---|---|
-| **Guerrero (Fighter)** | d10 | Combatiente de primera línea; el rey de los [exploits](../combate/exploits.md) | No |
-| **Bárbaro (Barbarian)** | d12 | Furia, aguante, golpes brutales | No |
-| **Pícaro (Rogue)** | d6 | Sigilo, trampas, golpes certeros, habilidades | No |
-| **Explorador (Ranger)** | d8 | Frontera, rastreo, arco, supervivencia | Menor |
-| **Clérigo (Cleric)** | d8 | Fe, curación, luz contra lo que acecha | Divina |
-| **Mago (Magic User)** | d4 | Conjuros arcanos, frágil, poderoso | Arcana |
-| **Druida (Druid)** | d8 | Magia natural, formas, bestias | Natural |
-| **Bardo (Bard)** | d6 | Social, apoyo, un poco de todo | Menor |
+| **Guerrero** | d10 | Combatiente de primera línea; el rey de los [proezas](../combate/proezas.md) | No |
+| **Bárbaro** | d12 | Furia, aguante, golpes brutales | No |
+| **Pícaro** | d6 | Sigilo, trampas, golpes certeros, habilidades | No |
+| **Explorador** | d8 | Frontera, rastreo, arco, supervivencia | Menor |
+| **Clérigo** | d8 | Fe, curación, luz contra lo que acecha | Divina |
+| **Mago** | d4 | Conjuros arcanos, frágil, poderoso | Arcana |
+| **Druida** | d8 | Magia natural, formas, bestias | Natural |
+| **Bardo** | d6 | Social, apoyo, un poco de todo | Menor |
 | **Caballero / Noble** | d10 | Liderazgo, mando, posición social | No |
 
-Las clases lanzadoras (Clérigo, Mago, Druida, y las menores Explorador/Bardo) **tiran [DDM](../magia/ddm.md)** como cualquier otra: la magia de Hagstone es una sola, sucia venga de donde venga.
+Las clases lanzadoras (Clérigo, Mago, Druida, y las menores Explorador/Bardo) **tiran [MOP](../magia/mop.md)** como cualquier otra: la magia de Hagstone es una sola, sucia venga de donde venga.
 
 ## Qué define a un personaje de Hagstone
 

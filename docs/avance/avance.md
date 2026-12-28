@@ -2,10 +2,10 @@
 
 En Hagstone **no hay puntos de experiencia** y **no se sube de nivel matando**. Se sube por **jugar**: cada expedición completada hace al grupo más capaz.
 
-## Cómo se sube: *Downtime Level Up*
+## Cómo se sube: tiempo muerto
 
 - Al **terminar una expedición** (volver a un lugar seguro con la aventura cerrada o un hito logrado), cada personaje que participó **sube un nivel**, durante el tiempo muerto entre sesiones.
-- El avance se resuelve en el **downtime**: entrenas, estudias, rezas, reflexionas sobre lo vivido. Narrativamente, la frontera te ha curtido.
+- El avance se resuelve en el **tiempo muerto**: entrenas, estudias, rezas, reflexionas sobre lo vivido. Narrativamente, la frontera te ha curtido.
 - Progresión de **nivel 1 a 12**.
 
 Esto encaja con una mesa de **sesión mensual**: nadie lleva la cuenta de XP entre partidas, y el progreso es visible y limpio —una expedición, un nivel—.
@@ -29,7 +29,7 @@ A diferencia del D&D clásico y de buena parte del OSR, en Hagstone **el tesoro 
 
 - Comprar [equipo](../equipo/equipo.md), hagstones, servicios y refugio.
 - Pagar a un **aliado o mercenario** (unos 5 gp/día) cuando el grupo es pequeño.
-- Sostener el **downtime** (entrenamiento, remedios, reparaciones).
+- Sostener el **tiempo muerto** (entrenamiento, remedios, reparaciones).
 
 Esto quita el incentivo de «acumular oro por acumular» y lo pone en **usar** lo que ganas para sobrevivir a la siguiente expedición.
 

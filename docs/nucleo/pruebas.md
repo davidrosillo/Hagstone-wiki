@@ -61,4 +61,4 @@ Por defecto, en pruebas que no son de combate **no hay** pifia ni crítico autom
 
 ## Tiradas enfrentadas
 
-Cuando dos personajes compiten directamente (un pulso, una persecución a pie, una mentira contra una intuición), **ambos tiran d20 + bono** y gana el total más alto; empate, gana quien defiende o repite. Los **[exploits](../combate/exploits.md)** en combate funcionan así.
+Cuando dos personajes compiten directamente (un pulso, una persecución a pie, una mentira contra una intuición), **ambos tiran d20 + bono** y gana el total más alto; empate, gana quien defiende o repite. Los **[proezas](../combate/proezas.md)** en combate funcionan así.

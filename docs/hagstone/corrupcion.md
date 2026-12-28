@@ -6,14 +6,14 @@ Mirar demasiado al otro lado, o abusar del polvo, deja **marca**. La corrupción
 
 Cuando algo «te ve mirar» (fallas la VOL DC 15 al [mirar por el agujero](reglas.md#2-mirar-a-traves-del-agujero), o la ficción lo dicta), recibes una **marca de corrupción**, que son dos cosas a la vez:
 
-1. **Luck quemado**: pierdes **1 punto de [Luck](../nucleo/luck.md) de forma permanente**. Tu máximo baja (de 3 a 2, y así). No vuelve al reiniciar la sesión ni con un descanso normal.
+1. **Suerte quemada**: pierdes **1 punto de [Suerte](../nucleo/suerte.md) de forma permanente**. Tu máximo baja (de 3 a 2, y así). No vuelve al reiniciar la sesión ni con un descanso normal.
 2. **Una cicatriz**: tiras (o eliges) en la **tabla d20** de abajo y la anotas en la ficha como una frase. El director la usa como gancho, desventaja puntual o impedimento narrativo cuando encaje.
 
-> **Recuperación** *(abierto)*: David quiere que el Luck quemado y las cicatrices **se puedan** recuperar, pero que no sea trivial —una peregrinación, un pacto, un precio—. La vía concreta la fija la campaña. Hasta entonces, la marca se queda.
+> **Recuperación** *(abierto)*: David quiere que el Suerte quemada y las cicatrices **se puedan** recuperar, pero que no sea trivial —una peregrinación, un pacto, un precio—. La vía concreta la fija la campaña. Hasta entonces, la marca se queda.
 
 ## Tono
 
-Dark fantasy folk, no terror extremo: cuervos, sombras que tardan, sal que escuece, nombres perdidos. Nada de vísceras. La mitad de las cicatrices son puro sabor y el director las saca cuando vienen a cuento.
+Fantasía oscura rural, sin terror extremo: cuervos, sombras que tardan, sal que escuece, nombres perdidos. Nada de vísceras. La mitad de las cicatrices son puro sabor y el director las saca cuando vienen a cuento.
 
 ## Tabla de cicatrices (d20)
 
@@ -25,7 +25,7 @@ Tira o elige. Si repites una que ya tienes, tira otra.
 | 2 | **La sombra tardía** | Tu sombra tarda un instante en seguirte; la gente lo nota. |
 | 3 | **Te nombran** | Desventaja en Sigilo contra hadas y no-muertos: te reconocen. |
 | 4 | **Peso en la mirada** | No duermes a oscuras: dormir sin luz no cuenta como descanso. |
-| 5 | **Ansia** | Al ver una hagstone: gasta 1 Luck o tira VOL DC 15 para no cogerla. |
+| 5 | **Ansia** | Al ver una hagstone: gasta 1 de Suerte o tira VOL DC 15 para no cogerla. |
 | 6 | **Sal** | Te escuece la sal: tardas una noche más en recuperar dados de aguante. |
 | 7 | **El temblor** | Las manos te tiemblan: desventaja en el primer disparo de cada combate. |
 | 8 | **Piel de pergamino** | Delgada y traslúcida: desventaja en CON contra frío y enfermedad. |

@@ -37,9 +37,9 @@ Elige **3 [habilidades](habilidades.md)** (4 si tu clase lo indica) que encajen 
 - **Bono de ataque**: el de tu clase.
 - **Bono de pruebas**: para cada atributo, anota **modificador + ½ nivel** ya sumado (a nivel 1, +1). Esto es lo que cantas al tirar; no lo recalcules en mesa.
 
-## 6. Luck y equipo
+## 6. Suerte y equipo
 
-- **[Luck](luck.md)**: empiezas con **3**.
+- **[Suerte](suerte.md)**: empiezas con **3**.
 - **Equipo**: compra con tu dinero inicial (ver [Equipo y dinero](../equipo/equipo.md)) o toma el paquete inicial de tu clase.
 
 ## La ficha, lista para la mesa
@@ -49,8 +49,8 @@ Lo que debe quedar escrito y *no* recalcularse:
 - Cada atributo con su **bono total de prueba** ya sumado (modificador + ½ nivel).
 - **Bono de ataque**, **CA**, **Aguante**, **puntos de golpe** y **dados de aguante**.
 - Las **3–4 habilidades** marcadas (recordatorio: dan ventaja).
-- **Luck: 3.**
-- Conjuros y contador de **[DDM](../magia/ddm.md)** si lanzas.
+- **Suerte: 3.**
+- Conjuros y contador de **[MOP](../magia/mop.md)** si lanzas.
 - Espacio para **cicatrices** y marcas, por si la [hagstone](../hagstone/corrupcion.md) hace de las suyas.
 
 > El principio de la ficha: el jugador lee un número y tira. Nunca resta, nunca «calcula qué necesita sacar». Toda la aritmética se hace una vez, al crear y al subir de nivel.

@@ -1,6 +1,6 @@
 # Atributos
 
-Cada personaje tiene **siete atributos** y, aparte, un recurso llamado **[Luck](luck.md)**.
+Cada personaje tiene **siete atributos** y, aparte, un recurso llamado **[Suerte](suerte.md)**.
 
 Un atributo **es** su modificador: un número pequeño, ya con su signo, que se escribe tal cual en la ficha. No hay valores 3–18 ni tabla de conversión; lo que ves es lo que sumas al d20.
 

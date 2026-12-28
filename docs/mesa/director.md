@@ -10,7 +10,7 @@ Describe la frontera, sé honesto con las consecuencias, y **pon la DC en voz al
 
 1. **La ficción manda.** Si una regla choca con lo que es obviamente verdad en la escena, gana la ficción. Haz un *ruling* rápido y sigue; ya lo revisarás después.
 2. **Di la dificultad antes de la tirada.** El jugador debe saber contra qué tira. Nada de DC secretas salvo que ocultarla sea el punto (una cerradura cuya dificultad no se ve).
-3. **No tires por los jugadores.** Ellos tiran sus pruebas, ataques y saves. Tú pones la DC, narras el resultado y manejas a los monstruos.
+3. **No tires por los jugadores.** Ellos tiran sus pruebas, ataques y resistencias. Tú pones la DC, narras el resultado y manejas a los monstruos.
 
 ## Fijar la DC
 
@@ -18,7 +18,7 @@ Usa la escala de [5e](../nucleo/pruebas.md): **10 fácil, 15 normal, 20 difícil
 
 **No multipliques tiradas.** Una acción, una tirada. Si el grupo entero quiere trepar, tira el peor (o el mejor ayuda al resto con ventaja), no cinco veces.
 
-## El ritmo del West Marches
+## El ritmo de las marcas del oeste
 
 La campaña es de exploración con **sesión mensual** y grupo pequeño:
 
@@ -29,13 +29,13 @@ La campaña es de exploración con **sesión mensual** y grupo pequeño:
 
 ## La magia como amenaza, no como grifo
 
-La [magia](../magia/magia.md) y el [DDM](../magia/ddm.md) están para que lanzar sea una **decisión**. Como director:
+La [magia](../magia/magia.md) y el [MOP](../magia/mop.md) están para que lanzar sea una **decisión**. Como director:
 
-- Deja que el contador crezca; no «perdones» tiradas de DDM. El miedo a detonar es el juego.
+- Deja que el contador crezca; no «perdones» tiradas de MOP. El miedo a detonar es el juego.
 - Haz **sensorial la saturación** de una veta de [hagstone](../hagstone/mineral.md): la llama azul, la leche cortada. Que los jugadores aprendan a leer el entorno.
 - Las [cicatrices](../hagstone/corrupcion.md) son **ganchos**, no castigos muertos: saca «Cuervos» cuando quieras anunciar su llegada, «La marca» cuando una bruja la reconozca. Una cicatriz usada en la ficción vale más que diez olvidadas en la ficha.
 
-## Mantener el tono: dark fantasy folk
+## Mantener el tono: fantasía oscura rural
 
 - Peligro real, pero **no gore ni nihilismo**: cuervos, promesas rotas, sombras, sal, nombres perdidos.
 - La magia es rara y temida; un conjuro debe sentirse como algo que no todo el mundo puede ni quiere hacer.
@@ -43,8 +43,8 @@ La [magia](../magia/magia.md) y el [DDM](../magia/ddm.md) están para que lanzar
 
 ## Qué tiras tú (el director)
 
-- **Monstruos**: sus ataques, saves y pruebas, con el bono de su bloque convertido ([conversión](../conversion/conversion.md)).
-- **Pifias y caos**: la tabla de pifia en combate y la **tabla de caos** del [DDM](../magia/ddm.md) cuando detona.
+- **Monstruos**: sus ataques, resistencias y pruebas, con el bono de su bloque convertido ([conversión](../conversion/conversion.md)).
+- **Pifias y caos**: la tabla de pifia en combate y la **tabla de caos** del [MOP](../magia/mop.md) cuando detona.
 - **Nada más por los jugadores.** Su suerte, sus heridas y sus tiradas son suyas.
 
 ## Preparar una sesión

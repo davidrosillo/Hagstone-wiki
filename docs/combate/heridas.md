@@ -55,11 +55,11 @@ Cuando llegas a 0 PG quedas **fuera de combate** y **gravemente herido**. En vez
 | 6–8 | **Tullido temporal**: inconsciente; al despertar, una extremidad inútil hasta un descanso largo (desventaja con ese miembro). |
 | 9–10 | **Herida grave**: como sangrando, pero estabilizar es DC 15 y queda **cicatriz permanente** (secuela narrativa menor a elegir). |
 | 11 | **Al borde**: te mueres en 1d6 asaltos salvo auxilio mágico o un boticario con herramientas; si sobrevives, −1 permanente al modificador de un atributo físico (mínimo −2). |
-| 12 | **Golpe mortal**: mueres, salvo que gastes **todo** tu Luck restante (mínimo 1) para quedar «al borde» (fila 11). |
+| 12 | **Golpe mortal**: mueres, salvo que gastes **toda** tu Suerte restante (mínimo 1) para quedar «al borde» (fila 11). |
 
-## Gastar Luck para no caer
+## Gastar Suerte para no caer
 
-Puedes gastar **[Luck](../nucleo/luck.md)** para repetir el ataque enemigo que te tumbaría a 0 PG (un crítico, o un golpe que rebasa tu Aguante), o la propia tirada en la tabla de heridas, como cualquier otra tirada. Es, muchas veces, lo que separa una cicatriz de una tumba.
+Puedes gastar **[Suerte](../nucleo/suerte.md)** para repetir el ataque enemigo que te tumbaría a 0 PG (un crítico, o un golpe que rebasa tu Aguante), o la propia tirada en la tabla de heridas, como cualquier otra tirada. Es, muchas veces, lo que separa una cicatriz de una tumba.
 
 ## Estabilizar y curar
 

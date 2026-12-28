@@ -38,8 +38,8 @@ Es la misma escala de dificultad que usa Dungeons & Dragons 5ª edición: si alg
 
 ## Tu red de seguridad
 
-Cada personaje tiene **[Luck](luck.md)** (suerte): puntos que gastas para repetir una tirada que acaba de salir mal. Es lo que convierte una mala racha de dados en algo soportable.
+Cada personaje tiene **[Suerte](suerte.md)**: puntos que gastas para repetir una tirada que acaba de salir mal. Es lo que convierte una mala racha de dados en algo soportable.
 
 ## Y una advertencia
 
-La magia de este mundo no es gratis. Cada conjuro acerca el **[desastre mágico](../magia/ddm.md)**, y el mineral que permite forzarla —la **[hagstone](../hagstone/mineral.md)**— se cobra en suerte y en cordura. Aquí lanzar un hechizo es una decisión, no un recurso que se gasta sin pensar.
+La magia de este mundo no es gratis. Cada conjuro acerca el **[desastre mágico](../magia/mop.md)**, y el mineral que permite forzarla —la **[hagstone](../hagstone/mineral.md)**— se cobra en suerte y en cordura. Aquí lanzar un hechizo es una decisión, no un recurso que se gasta sin pensar.

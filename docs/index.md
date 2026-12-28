@@ -7,10 +7,10 @@
 </div>
 
 <div class="hz-quote">
-Un juego de rol de dark fantasy de frontera para campañas de exploración y supervivencia. Un solo motor, dados que siempre se tiran al alza y un número ya escrito en la ficha: el jugador tira, suma y canta el total.
+Un juego de rol de fantasía oscura de frontera para campañas de exploración y supervivencia. Un solo motor, dados que siempre se tiran al alza y un número ya escrito en la ficha: el jugador tira, suma y canta el total.
 </div>
 
-<p>Hagstone se juega en los márgenes de un mundo cansado: landas brumosas, túmulos viejos, promesas rotas y una piedra con un agujero que mira al otro lado. Un reglamento ligero para campañas estilo <em>West Marches</em>, pensado para jugar en sesiones cortas y que cualquiera pueda leer una regla y aplicar.</p>
+<p>Hagstone se juega en los márgenes de un mundo cansado: landas brumosas, túmulos viejos, promesas rotas y una piedra con un agujero que mira al otro lado. Un reglamento ligero para campañas estilo <em>marcas del oeste</em>, pensado para jugar en sesiones cortas y que cualquiera pueda leer una regla y aplicar.</p>
 
 ## Las tres cosas que definen el juego
 
@@ -25,15 +25,15 @@ Un juego de rol de dark fantasy de frontera para campañas de exploración y sup
 <div class="hz-grid">
 <a class="hz-card" href="nucleo/como-se-juega/">
   <span class="hz-card__title">Núcleo</span>
-  <span class="hz-card__desc">Cómo se juega, atributos, pruebas, habilidades, personaje, Luck y descansos.</span>
+  <span class="hz-card__desc">Cómo se juega, atributos, pruebas, habilidades, personaje, Suerte y descansos.</span>
 </a>
 <a class="hz-card" href="combate/combate/">
   <span class="hz-card__title">Combate</span>
-  <span class="hz-card__desc">Asaltos, ataque contra CA, crítico y pifia, heridas y exploits.</span>
+  <span class="hz-card__desc">Asaltos, ataque contra CA, crítico y pifia, heridas y proezas.</span>
 </a>
 <a class="hz-card" href="magia/magia/">
   <span class="hz-card__title">Magia</span>
-  <span class="hz-card__desc">Lanzar conjuros y la magia oscura y peligrosa: el contador DDM.</span>
+  <span class="hz-card__desc">Lanzar conjuros y la magia oscura y peligrosa: el contador MOP.</span>
 </a>
 <a class="hz-card" href="hagstone/mineral/">
   <span class="hz-card__title">Hagstone</span>
@@ -68,7 +68,7 @@ Un juego de rol de dark fantasy de frontera para campañas de exploración y sup
 - **[Cómo se juega](nucleo/como-se-juega.md)** — el motor en una página.
 - **[Pruebas y dificultad](nucleo/pruebas.md)** — d20 + modificador vs DC, ventaja, +½ nivel.
 - **[Crear un personaje](nucleo/personaje.md)** — atributos, habilidades, clase.
-- **[Suerte (Luck)](nucleo/luck.md)** — tu red de seguridad.
+- **[Suerte](nucleo/suerte.md)** — tu red de seguridad.
 
 ---
 

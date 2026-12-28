@@ -11,7 +11,7 @@ La idea: los bloques de monstruo OSR traen casi todo lo que necesitas; solo hay 
 | **CA ascendente** [entre corchetes] | **CA tal cual**. Es la misma escala. Si solo da CA descendente, CA Hagstone ≈ 19 − (CA descendente). |
 | **Dados de Golpe (HD)** | **Puntos de golpe**: d8 por HD (media 4–5 por dado, o tirada). Un monstruo de 3 HD ≈ 14 pg. |
 | **THAC0 / ataque [+X]** | **Bono de ataque = +X** (el bono que OSE ya pone entre corchetes). Si solo hay THAC0: bono ≈ 20 − THAC0. |
-| **Tiradas de salvación** (Sv D14, W15…) | **d20 + 0 vs DC 15** por defecto. Jefe: +2 al dado o DC 12. Save fácil del original: DC 12. |
+| **Tiradas de salvación** (Sv D14, W15…) | **d20 + 0 vs DC 15** por defecto. Jefe: +2 al dado o DC 12. Resistencia fácil del original: DC 12. |
 
 ## Pruebas «X-en-6» → DC
 
@@ -29,7 +29,7 @@ Los módulos OSR expresan muchas probabilidades como «X-en-6» (forzar puertas,
 
 ## Habilidades especiales y tesoro
 
-- **Habilidad especial potente** de un monstruo (paraliza, drena, petrifica) → dala en un **ataque con éxito** o pídele al objetivo un **save** (d20 + modificador del atributo adecuado vs DC del monstruo). Si el original la ata a un número bajo, modela como «ocurre con un 18–20 natural del monstruo».
+- **Habilidad especial potente** de un monstruo (paraliza, drena, petrifica) → dala en un **ataque con éxito** o pídele al objetivo un **tirada de resistencia** (d20 + modificador del atributo adecuado vs DC del monstruo). Si el original la ata a un número bajo, modela como «ocurre con un 18–20 natural del monstruo».
 - **Experiencia (XP)**: **ignórala**. En Hagstone [no se sube con XP](../avance/avance.md).
 - **Tesoro**: solo cuenta su **valor en oro y objetos**; el oro no da niveles. Convierte cualquier objeto mágico raro a algo del tono (muchas veces, una [hagstone](../hagstone/mineral.md)).
 

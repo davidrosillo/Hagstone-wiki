@@ -1,6 +1,6 @@
-# Magia oscura y peligrosa (DDM)
+# Magia oscura y peligrosa (MOP)
 
-*DDM = Dark & Dangerous Magic.* Es el precio de cada conjuro: una cuenta que crece y que, tarde o temprano, hace que la magia se tuerza. Está **invertido** respecto a Low Fantasy Gaming para que se resuelva al alza, como todo en Hagstone.
+*MOP = Magia Oscura y Peligrosa.* (En LFG se llama *Dark & Dangerous Magic*: el mismo contador, aquí resuelto al alza.) Es el precio de cada conjuro: una cuenta que crece y que, tarde o temprano, hace que la magia se tuerza. 
 
 ## El contador
 
@@ -39,7 +39,7 @@ Señales de que estás en zona saturada: las velas arden con llama azulada, la l
 
 ## Romper el conjuro con una piedra
 
-Puedes gastar una **[hagstone](../hagstone/reglas.md)** para **anular la tirada de DDM** de un conjuro concreto: ese hechizo no hace crecer el contador ni se arriesga a detonar. La piedra se agrieta y se convierte en una dosis de polvo. Es la única forma de lanzar «gratis», y cuesta un recurso caro.
+Puedes gastar una **[hagstone](../hagstone/reglas.md)** para **anular la tirada de MOP** de un conjuro concreto: ese hechizo no hace crecer el contador ni se arriesga a detonar. La piedra se agrieta y se convierte en una dosis de polvo. Es la única forma de lanzar «gratis», y cuesta un recurso caro.
 
 ## Resumen para el lanzador
 
