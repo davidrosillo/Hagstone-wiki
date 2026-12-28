@@ -46,7 +46,7 @@ Todos reciben el **equipo de aventurero** de serie; el paquete inicial de su cla
 | d12 | Bárbaro | 12 + CON/VOL | 8 + CON |
 
 - **Cada nivel**: +1 dado de aguante de tu clase (tirado o media, lo que fije el grupo) + el mayor de **CON o VOL** al Aguante.
-- **PG**: los iniciales, y **no suben con el nivel**: solo cambian si cambia tu CON.
+- **PG**: **no suben con el nivel como norma**, salvo **+1 PG en los niveles 5 y 9** (y nada más). Si cambia tu CON (rasgo único o herida), cambian también los PG.
 - Reglas completas de daño: **[Daño y heridas](../combate/heridas.md)**.
 
 ---
