@@ -37,29 +37,38 @@ El **dado de aguante** es el dado de tu clase: con él se calcula el Aguante y s
 ## Cómo se aplica el daño
 
 1. **Golpe normal → Aguante.** Si el daño supera el Aguante que te queda, el **sobrante pasa a PG**.
-2. **Crítico (20 natural) → todo el daño va directo a PG**, ignorando el Aguante. Es la vía corriente por la que un golpe te hiere de verdad.
-3. **Daño que no puedes esquivar** (trampas, caídas, veneno, fuego sin escapatoria) → también directo a PG, a criterio del director.
-4. **AG a 0**: no caes. Quedas **sin aliento**; a partir de ahí, cualquier daño va a PG.
-5. **PG a 0**: fuera de combate y tirada en la **tabla de heridas**.
+2. **Daño que no puedes esquivar** (trampas, caídas, veneno, fuego sin escapatoria) → directo a PG, a criterio del director.
+3. **Pifia de defensa** (1 natural): el daño fijo del enemigo va directo a PG.
+4. **Golpes cuerpo a cuerpo contra alguien inconsciente**: van directos a PG.
+5. **AG a 0**: no caes. Quedas **sin aliento**; a partir de ahí, cualquier daño va a PG.
+6. **PG a 0**: fuera de combate y tirada en la **tabla de heridas**.
 
 ## Caer a 0 puntos de golpe
 
 Cuando llegas a 0 PG quedas **fuera de combate** y **gravemente herido**. En vez de morir sin más, tiras en la **tabla de heridas** (d12): el resultado va de «un susto y una cicatriz» a «esto te va a matar si nadie actúa ya».
 
+**A 0 PG quedas fuera de la escena**: los enemigos siguen a por los que quedan en pie. Cuando alguien te estabiliza, despiertas al cabo de **1d6 asaltos** a 1 PG.
+
+**Muerte súbita**: el director puede matar sin pasar por la tabla en ficciones extremas — una decapitación, una caída brutal.
+
 ### Tabla de heridas (d12)
 
 | d12 | Herida |
 |---|---|
-| 1–2 | **Aturdido**: inconsciente 1d6 asaltos, luego a 1 PG. Sin secuela. |
+| 1–2 | **Sin sentido**: inconsciente 1d6 asaltos, luego a 1 PG. Sin secuela. |
 | 3–5 | **Sangrando**: a 0 PG e inconsciente; pierdes 1 PG por asalto (bajas a −1, −2…) y a −3 mueres. Estabilizar (prueba de Herboristería, DC 12) detiene la pérdida. |
 | 6–8 | **Tullido temporal**: inconsciente; al despertar, una extremidad inútil hasta un descanso largo (un dado de desventaja con ese miembro). |
 | 9–10 | **Herida grave**: como sangrando, pero estabilizar es DC 15 y queda **cicatriz permanente** (secuela narrativa menor a elegir). |
 | 11 | **Al borde**: te mueres en 1d6 asaltos salvo auxilio mágico o un herborista con sus herramientas; si sobrevives, −1 permanente al modificador de un atributo físico (mínimo −2). |
 | 12 | **Golpe mortal**: mueres, salvo que gastes **toda** tu Suerte restante (mínimo 1) para quedar «al borde» (fila 11). |
 
+Toda inconsciencia de la tabla dura **1d6 asaltos**: despiertas a 1 PG. Las filas 3–5 y 9–10 empiezan a contar esos asaltos cuando alguien te estabiliza; hasta entonces te desangras.
+
 ## Gastar Suerte para no caer
 
-Puedes gastar **[Suerte](../nucleo/suerte.md)** para repetir el ataque enemigo que te tumbaría a 0 PG (un crítico, o un golpe que rebasa tu Aguante), o la propia tirada en la tabla de heridas, como cualquier otra tirada. Es, muchas veces, lo que separa una cicatriz de una tumba.
+Cuando fallas la **defensa** contra el golpe que te llevaría a 0 PG (porque te rebasa el Aguante), puedes gastar **[Suerte](../nucleo/suerte.md)** para repetir esa tirada de defensa (d20 + DES), como cualquier otra tirada con d20. Si el segundo resultado es peor, te lo comes; si sigue sin llegar, el golpe entra.
+
+La tirada en la tabla de heridas es d12 y **no se repite** con Suerte. Para eso está la fila 12: **golpe mortal**, gastas toda la Suerte que te quede (mínimo 1) y quedas «al borde» (fila 11).
 
 ## Estabilizar y curar
 
@@ -70,4 +79,4 @@ Puedes gastar **[Suerte](../nucleo/suerte.md)** para repetir el ataque enemigo q
 
 ## Monstruos y PNJ
 
-No llevan doble reserva: sus **pg** son una sola cifra que se resta hasta que caen. Un crítico contra ellos se narra como una herida fea; la cuenta no cambia.
+No llevan doble reserva: sus **pg** son una sola cifra que se resta hasta que caen. Contra ellos tu **crítico** (20 natural) hace **daño máximo + otra tirada de daño**, sin Aguante que vaciar primero. Ellos no tiran ataque, así que no hay críticos contra ti: su daño es fijo y lo que te hiere de verdad es fallar la defensa.

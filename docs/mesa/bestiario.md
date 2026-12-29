@@ -10,7 +10,7 @@
 - **Ini**: el número que tienes que **igualar o superar** con tu iniciativa (d20 + DES + PER) para actuar antes que él. Es 10 + su DES + su PER.
 - **Mov**: zonas por turno — 1 es lo normal, 2 los rápidos.
 - **Atributos**: DES, PER y el que use para resistir un conjuro (casi siempre VOL); lo que no está escrito es 0. Si tu conjuro le hace resistir, tiras d20 + tu bono de magia contra **DC 10 + ese modificador**.
-- Los PNJ y monstruos **no llevan Aguante**: tienen una sola cifra de **PG**. Un crítico contra ellos se narra como una herida fea, pero la cuenta es la misma.
+- Los PNJ y monstruos **no llevan Aguante**: tienen una sola cifra de **PG**. Un crítico contra ellos hace **daño máximo + otra tirada de daño** y se resta directamente de esa cifra.
 - **El bicho no tira**: cuando ataca, tiras tú tu defensa; cuando resiste un conjuro, tiras tú la prueba; cuando compite contigo, tiras contra 10 + su modificador.
 - Caen a **0 pg** o huyen o se rinden: lo decide el director según la [moral](../combate/combate.md#moral-de-pnj) y las notas del bloque.
 - **Esbirros**: una banda de secuaces sin nombre se escribe **trasgo esbirro ×6** y sigue las [reglas de esbirros](../combate/combate.md#esbirros).

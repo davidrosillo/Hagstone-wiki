@@ -55,6 +55,7 @@ La escena es una **flor de hexágonos**: un hexágono central rodeado de seis he
 - **20 natural** = crítico: el daño es el **máximo del dado + otra tirada de daño**, con el modificador en las dos partes. Un d8 + 2 son 10 + 1d8 + 2 (16,5 de media).
 - **1 natural** = pifia: fallas, no pasa nada más y tu turno se ha ido.
 - Esta es la misma regla para **cualquier ataque**, de arma o de conjuro: 20 natural crítico, 1 natural pifia. El resto de tiradas con d20 + modificador también puede criticar o pifiar; sus efectos están en [Pruebas y dificultad](../nucleo/pruebas.md#critico-y-pifia).
+- Los bichos **no tiran ataque**: no hay críticos contra ti. Su daño es fijo y va a tu Aguante; lo que te hiere de verdad es la **pifia de defensa** (ver [Daño y heridas](heridas.md)).
 
 ## Defenderte
 
