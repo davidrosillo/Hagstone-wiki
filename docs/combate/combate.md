@@ -53,16 +53,8 @@ La escena es una **flor de hexágonos**: un hexágono central rodeado de seis he
 ### Crítico y pifia
 
 - **20 natural** = crítico: el daño es el **máximo del dado + otra tirada de daño**, con el modificador en las dos partes. Un d8 + 2 son 10 + 1d8 + 2 (16,5 de media).
-- **1 natural** = pifia: fallas y tiras en la tabla de pifia.
+- **1 natural** = pifia: fallas, no pasa nada más y tu turno se ha ido.
 - Esta es la misma regla para **cualquier ataque**, de arma o de conjuro: 20 natural crítico, 1 natural pifia. El resto de tiradas con d20 + modificador también puede criticar o pifiar; sus efectos están en [Pruebas y dificultad](../nucleo/pruebas.md#critico-y-pifia).
-
-**Tabla de pifia (d6)**
-
-| d6 | Resultado |
-|---|---|
-| 1–2 | **Equilibrio**: un dado de desventaja en tu siguiente ataque. |
-| 3–4 | **Guardia baja**: tu siguiente tirada de defensa tiene un dado de desventaja. |
-| 5–6 | **Mala suerte**: pierdes 1d4 de Aguante (rasguño, barro, empujón) y no pasa nada más. |
 
 ## Defenderte
 
@@ -116,23 +108,63 @@ Si tienes un enemigo en contacto contigo, tus ataques a distancia tienen **un da
 
 ## Condiciones
 
-| Condición | Efecto |
-|---|---|
-| **Aturdido** | Pierdes tu próxima acción; tu tirada de defensa tiene un dado de desventaja. |
-| **Cegado** | Un dado de desventaja en tus ataques de vista o a distancia; tu tirada de defensa tiene un dado de desventaja. |
-| **Derribado** | Un dado de desventaja en tus ataques; tu tirada de defensa tiene un dado de desventaja contra ataques cuerpo a cuerpo. Te levantas gastando tu movimiento. |
-| **Apresado** | No puedes moverte; un dado de desventaja en ataques y en tiradas de DES. |
-| **Asustado** | Un dado de desventaja en tus tiradas mientras veas la fuente del miedo; no puedes acercarte a ella. |
-| **Envenenado** | Un dado de desventaja en ataque y pruebas físico-competitivas según el veneno. |
-| **Inconsciente** | No actúas, no oyes; tu tirada de defensa tiene un dado de desventaja y los ataques cuerpo a cuerpo que te entran van directos a PG. |
+| Condición | Efecto | Duración |
+|---|---|---|
+| **Aturdido** | Pierdes tu próxima acción; tu tirada de defensa tiene un dado de desventaja. | Termina el turno que pierdes. |
+| **Cegado** | Un dado de desventaja en tus ataques de vista o a distancia; tu tirada de defensa tiene un dado de desventaja. | Hasta que cese la fuente o alguien gaste una acción en lavaros los ojos. |
+| **Derribado** | Un dado de desventaja en tus ataques; tu tirada de defensa tiene un dado de desventaja contra ataques cuerpo a cuerpo. | Hasta que te levantes, gastando tu movimiento. |
+| **Apresado** | No puedes moverte; un dado de desventaja en ataques y en tiradas de DES. | Hasta que te sueltes (prueba de FUE o DES contra DC 10 + la FUE de quien te agarra, gastando tu acción; reto si te agarran entre varios) o hasta que quien te agarra suelte o caiga. |
+| **Asustado** | Un dado de desventaja en tus tiradas mientras veas la fuente del miedo; no puedes acercarte a ella. | Hasta el final de tu próximo turno, o mientras veas la fuente. |
+| **Envenenado** | Un dado de desventaja en ataque y pruebas físico-competitivas según el veneno. | Lo que diga el veneno. |
+| **Inconsciente** | No actúas, no oyes; tu tirada de defensa tiene un dado de desventaja y los ataques cuerpo a cuerpo que te entran van directos a PG. | Hasta despertar o recibir curación. |
+
+**Repetir una condición no la apila**: si ya la tienes, recibirla otra vez solo reinicia su duración. Dos condiciones distintas sí suman sus dados de desventaja, como cualquier otra fuente.
 
 Son **condiciones leves** las cinco que se quitan con un [respiro](../nucleo/descansos.md): **aturdido, cegado, derribado, apresado y asustado**. **Inconsciente** pide despertar o curación; **envenenado** pide antídoto o lo que diga el veneno; y las heridas de la [tabla de heridas](heridas.md#tabla-de-heridas-d12) tienen su propia vía.
-
-Las condiciones duran lo que diga su fuente (un conjuro, un veneno, un asalto) o hasta que alguien gaste una acción en quitarlas (lavar ojos, levantar a un aliado, etc.).
 
 ## Maniobras sueltas
 
 Para lo que no es «pego con el arma» y no tiene proeza con nombre (cegar con arena, trabar una puerta, volcar una mesa), el director pide una **prueba** del atributo que encaje contra una DC; si hay un rival activo, la DC es **10 + su modificador** en el atributo que toque.
+
+## Esbirros
+
+Los secuaces sin nombre tienen **1 pg** cada uno y se juegan como una **banda**: *trasgo esbirro ×6*. Se escriben como un bloque normal (ver [Bestiario](../mesa/bestiario.md#como-leer-un-bloque)).
+
+- La banda tiene **una Ini**, **1 pg por esbirro** y **un ataque por asalto** contra un objetivo.
+- El jugador tira su defensa contra **DC 10 + el ataque del bloque**. Si falla, recibe el **daño de un esbirro**, una vez (no se multiplica).
+- **Cada golpe que acierta** contra la banda mata a un esbirro. Un **área o un conjuro** que pille la zona los mata a todos sin tirada.
+- Si la banda tiene **al menos el doble de miembros que personajes en contacto** con ella, la defensa del objetivo lleva **un dado de desventaja**.
+- Cuando cae la mitad, el director decide si la banda se rompe (ver [Moral de PNJ](#moral-de-pnj)).
+
+## Ataques en grupo
+
+Cuando dos o más bichos del **mismo bloque** atacan al **mismo objetivo** en el mismo asalto, se resuelve con **una sola tirada de defensa**:
+
+> **d20 + DES ≥ DC 10 + el ataque del bicho + 1 por cada atacante extra (máximo +3)**
+
+- Si fallas, el daño es el **daño fijo de un bicho + 1 por cada atacante extra (máximo +3)**.
+- Si esquivas, no te toca ninguno.
+- Tres trasgos (ataque +1, daño 4) contra un mismo objetivo: **DC 13** y **6 de daño** si fallas. Cuatro o más: **DC 14** y **7**.
+- Bichos que atacan a objetivos distintos hacen cada uno su ataque y cada objetivo tira su defensa.
+
+## Moral de PNJ
+
+Los bichos no luchan hasta morir por sistema: **el director decide** cuándo un grupo huye o se rinde. Señales para decidirlo:
+
+- **Cae su jefe**: el grupo pierde el ánimo.
+- **Cae la mitad del grupo**, redondeando hacia arriba: 2 de 3, 2 de 4, 3 de 5.
+- Un bicho **que se queda solo** ya no tiene ganas.
+- La pelea **no le compensa**: no se paga lo prometido, no es su guerra, es noche cerrada.
+
+Las notas del bloque (**fanático**, **no muerto**, **sin estómago**, **jefe**) mandan sobre estas señales. Quien huye o se rinde sigue en la ficción: se le puede perseguir (ver [Persecución](#defensa-huida-y-persecucion)) y preguntar. Nadie tira dados por esto.
+
+## Montar
+
+- **Montar o desmontar** gasta tu movimiento. Montada, tu **Mov es el de la montura** (ver [Bestiario](../mesa/bestiario.md#monturas-y-aliados)) en campo abierto; en bosque, cuesta o barro el director lo deja en 1 zona.
+- **Atacar o lanzar conjuros** desde la montura funciona como a pie.
+- Si estás montado y **fallas la defensa** contra un golpe bloqueable, el director puede dirigir el golpe a la **montura** en vez de a ti. La montura también puede ser objetivo declarado: se ataca normal contra su CA.
+- **Montura a 0 pg**: cae; el jinete queda **derribado** a pie.
+- **Susto** (fuego, ruido, sangre): prueba de VOL contra la DC del susto (10 + lo que dé miedo); si la fallas, la montura corre una zona en la dirección del espanto y no responde hasta tu próximo turno.
 
 ## Defensa, huida y persecución
 

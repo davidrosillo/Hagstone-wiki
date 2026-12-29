@@ -27,7 +27,7 @@ Puedes lanzar **cualquier conjuro de tu lista** del nivel para el que tengas lan
 
 Las tiradas de magia siguen la regla general de [Pruebas y dificultad](../nucleo/pruebas.md#critico-y-pifia):
 
-- **Ataque mágico:** 20 natural = crítico: el daño es el máximo + otra tirada de daño, con el modificador en las dos partes; si el conjuro añade otro efecto al acertar, también se aplica. 1 natural = pifia: falla y tiras en la tabla de pifia de [combate](../combate/combate.md#critico-y-pifia). El lanzamiento se ha hecho igual: gastas el lanzamiento y tiras MOP después.
+- **Ataque mágico:** 20 natural = crítico: el daño es el máximo + otra tirada de daño, con el modificador en las dos partes; si el conjuro añade otro efecto al acertar, también se aplica. 1 natural = pifia: falla y no pasa nada más; el lanzamiento se ha hecho igual: gastas el lanzamiento y tiras MOP después.
 - **Tirada de salvación del objetivo** (cuando quien lanza es un monstruo y el objetivo eres tú): 20 natural = éxito crítico: no recibes daño ni efecto secundario (si el conjuro hace la mitad de daño al salvar, no recibes nada). 1 natural = pifia: falla automáticamente, recibes el efecto completo y el director añade una complicación (duración máxima, condición añadida, 1d4 de AG extra…).
 - **Prueba contra un monstruo** (el bicho resiste, tiras tú): 20 natural = traga entero; si el conjuro hace daño, ese daño es de crítico (máximo + tirada extra) y el efecto se aplica completo. 1 natural = resiste como si hubiera sacado un 20 en su salvación: mitad de daño o nada del efecto.
 - **Conjuros sin tirada** (ni ataque ni salvación): se aplican tal cual; no hay crítico ni pifia.

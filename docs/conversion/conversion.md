@@ -39,7 +39,7 @@ Los módulos expresan muchas probabilidades como «X-en-6» (forzar puertas, oí
 Los módulos tiran «1d8 bandidos» o «2d6 trasgos». Con un grupo de **3 o 4 jugadores** eso puede machacar. Dos soluciones:
 
 1. **Recortar el número** al **65–75 %** del original (redondeando a la baja): «2d6 orcos» → un grupo de 3–4.
-2. **Regla de esbirros**: los secuaces sin nombre tienen **1 pg** y caen con cualquier golpe que acierte; atacan en grupo. Útil para que una horda dé sensación de horda sin alargar el combate.
+2. **Esbirros**: los secuaces sin nombre van con las [reglas de esbirros](../combate/combate.md#esbirros) — **1 pg** cada uno, en banda, con un ataque por asalto. Útil para que una horda dé sensación de horda sin alargar el combate.
 
 ## Ajuste para grupo pequeño
 

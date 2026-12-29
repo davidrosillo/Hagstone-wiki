@@ -12,7 +12,8 @@
 - **Atributos**: DES, PER y el que use para resistir un conjuro (casi siempre VOL); lo que no está escrito es 0. Si tu conjuro le hace resistir, tiras d20 + tu bono de magia contra **DC 10 + ese modificador**.
 - Los PNJ y monstruos **no llevan Aguante**: tienen una sola cifra de **PG**. Un crítico contra ellos se narra como una herida fea, pero la cuenta es la misma.
 - **El bicho no tira**: cuando ataca, tiras tú tu defensa; cuando resiste un conjuro, tiras tú la prueba; cuando compite contigo, tiras contra 10 + su modificador.
-- Caen a **0 pg** (o huyen cuando el director vea que la batalla está perdida).
+- Caen a **0 pg** o huyen o se rinden: lo decide el director según la [moral](../combate/combate.md#moral-de-pnj) y las notas del bloque.
+- **Esbirros**: una banda de secuaces sin nombre se escribe **trasgo esbirro ×6** y sigue las [reglas de esbirros](../combate/combate.md#esbirros).
 
 ## Animales
 

@@ -90,8 +90,8 @@ No es crítico sacar un total de 20, sino un **20 natural**; no es pifia un tota
 |---|---|---|
 | **Prueba** de atributo o habilidad | Éxito automático + un beneficio extra | Fallo automático + una complicación |
 | **Tirada de salvación** | Éxito automático; no recibes daño ni efecto secundario (si el conjuro hace la mitad de daño al salvar, no recibes nada) | Fallo automático; recibes el efecto completo y una complicación (duración máxima, condición añadida, 1d4 de AG extra…) |
-| **Ataque** de arma o de conjuro | Acierto; el daño es el máximo del dado + otra tirada de daño, con el modificador en las dos partes. Si el conjuro no hace daño, efecto + un beneficio extra | Fallo + tira en la tabla de pifia de combate |
-| **Proeza** | Aciertas: el efecto de la proeza y además el daño normal de un ataque (dado del arma + modificador) | Fallo + tira en la tabla de pifia de combate |
+| **Ataque** de arma o de conjuro | Acierto; el daño es el máximo del dado + otra tirada de daño, con el modificador en las dos partes. Si el conjuro no hace daño, efecto + un beneficio extra | Fallo, y nada más |
+| **Proeza** | Aciertas: el efecto de la proeza y además el daño normal de un ataque (dado del arma + modificador) | Fallo, y nada más |
 | **Defensa** | Te libras del golpe sin más | El daño fijo del enemigo va directo a PG |
 | **Reto** | Acierto + el siguiente tirador gana un dado de ventaja | Fallo + el siguiente tirador gana un dado de desventaja |
 | **Iniciativa** | Actúas el primero | Actúas el último |
@@ -99,7 +99,7 @@ No es crítico sacar un total de 20, sino un **20 natural**; no es pifia un tota
 - Un **beneficio extra** es algo coherente con la escena: más información, terminar antes, pasar inadvertido, conservar el recurso, dejar al rival en desventaja… Lo concede el director.
 - Una **complicación** es una de las de [Consecuencias del fallo](#consecuencias-del-fallo).
 - Un crítico **no hace posible lo imposible**: si la acción no era posible, no se tira.
-- En una **proeza**, un 20 natural aplica el efecto y además el daño normal de un ataque (dado del arma + modificador); un 1 natural falla y tira en la tabla de pifia de combate.
+- En una **proeza**, un 20 natural aplica el efecto y además el daño normal de un ataque (dado del arma + modificador); un 1 natural falla y no pasa nada más.
 - En una **defensa**, un 20 natural te libra del golpe sin más y un 1 natural hace que el daño fijo del enemigo vaya directo a PG.
 - En **iniciativa**, si varios sacan 20, actúan primero entre ellos por total; si varios sacan 1, actúan últimos entre ellos por total.
 - **No son pruebas** las tiradas de d20 sin modificador que no resuelven una acción: MOP, polvo de hagstone y las tablas de heridas, cicatrices o caos. No tienen crítico ni pifia. En particular, en MOP un 20 natural no es un crítico: es el peor resultado si está dentro del rango.
@@ -115,7 +115,7 @@ Un **reto** es una prueba de grupo que se resuelve en varias tiradas. Sirve para
 
 - **Objetivo: 3 aciertos antes de N fallos.** Cada tirada que iguala o supera la DC es un acierto; la que no, un fallo. En cuanto se llega a 3 aciertos, el grupo lo logra; al llegar a N fallos, fracasa.
 - **Por turnos.** Se tira de uno en uno, en un orden fijado antes de empezar (por ejemplo, el orden de la mesa). En su turno, el jugador describe qué hace; el director dice qué tira y a qué DC; y se resuelve. Nada de tiradas a la vez.
-- **Crítico y pifia.** Si en el d20 sale un **20 natural**, es crítico: acierto y el siguiente tirador recibe 1 dado de ventaja. Si sale un **1 natural**, es pifia: fallo y el siguiente tirador recibe 1 dado de desventaja. El dado se gasta en la tirada siguiente; si el siguiente ya tiene dados de desventaja, se cancelan. En un reto, el crítico no cuenta como dos aciertos y la pifia no tira en la tabla de pifia: su efecto es el dado para el siguiente.
+- **Crítico y pifia.** Si en el d20 sale un **20 natural**, es crítico: acierto y el siguiente tirador recibe 1 dado de ventaja. Si sale un **1 natural**, es pifia: fallo y el siguiente tirador recibe 1 dado de desventaja. El dado se gasta en la tirada siguiente; si el siguiente ya tiene dados de desventaja, se cancelan. En un reto, el crítico no cuenta como dos aciertos y la pifia no añade nada más que el dado para el siguiente.
 - **N lo fija la situación**, y el director lo dice antes de la primera tirada: **2** muy duro, **3** tenso, **4** justo, **5** favorable.
 - Los dados de ventaja y de desventaja funcionan como en cualquier prueba: pueden venir de habilidades, ayuda, equipo, etc.
 - **Un reto no se repite.** Si el grupo fracasa, la situación cambia y se sigue desde ahí; no se vuelve a tirar lo mismo.
@@ -156,6 +156,6 @@ Cuando compites con un PNJ (un pulso, una mentira contra su intuición, una pers
 
 - Si igualas o superas, ganas la competición.
 - **20 natural**: ganas y además tienes un dado de ventaja en tu siguiente tirada.
-- **1 natural**: pierdes y tira en la tabla de pifia de [combate](../combate/combate.md#critico-y-pifia).
+- **1 natural**: pierdes y el director añade una [complicación](#consecuencias-del-fallo).
 - El director no tira nunca: pon la DC en voz alta y deja que el jugador la supere o no.
 - Si el PNJ tiene bloque de **[Bestiario](../mesa/bestiario.md)**, el modificador que no venga escrito es 0.

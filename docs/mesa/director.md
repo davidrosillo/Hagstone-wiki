@@ -56,7 +56,8 @@ La [magia](../magia/magia.md) y el [MOP](../magia/mop.md) están para que lanzar
 ## Qué tiras tú
 
 - **Los dados del bicho no existen**: los monstruos no tiran. Cuando atacan, el jugador tira su defensa contra 10 + el ataque del bloque; cuando resisten un conjuro, tira el lanzador contra 10 + la Salv del bicho; cuando compiten, tira el jugador contra 10 + su modificador.
-- **Pifias y caos**: la tabla de pifia en combate (la tira el jugador que pifia) y la **tabla de caos** del [MOP](../magia/mop.md) cuando detona.
+- **Pifias y caos**: en combate, el 1 natural en ataque o proeza es fallo y nada más (el de la defensa va directo a PG); y la **tabla de caos** del [MOP](../magia/mop.md) cuando detona.
+- **La moral**: decides tú cuándo un grupo huye o se rinde, sin tirada (ver [Moral de PNJ](../combate/combate.md#moral-de-pnj)).
 - **Nada más por los jugadores.** Su Suerte, sus heridas y sus tiradas son suyas.
 
 ## Preparar una sesión

@@ -12,7 +12,7 @@ Una proeza se **declara en lugar de tu ataque**, antes de tirar: dices qué hace
 - Si **aciertas**, el efecto de la proeza **sustituye al daño**.
 - Si **fallas**, no pasa nada más: tu turno se ha ido en el intento.
 - **20 natural**: el efecto **y además** el daño normal de un ataque (dado del arma + modificador), tirado aparte.
-- **1 natural**: fallas y tiras en la tabla de pifia de [combate](combate.md#critico-y-pifia).
+- **1 natural**: fallas, no pasa nada más y tu turno se ha ido.
 
 ## Ejemplos
 
@@ -20,7 +20,7 @@ Una proeza se **declara en lugar de tu ataque**, antes de tirar: dices qué hace
 |---|---|
 | **Desarmar** | El rival suelta el arma: cae a sus pies o vuela a una zona de distancia, según cómo lo hagas. |
 | **Derribar** | El rival cae: la condición **derribado**. |
-| **Aturdir** | El rival pierde su próxima acción. |
+| **Aturdir** | El rival queda **aturdido**: pierde su próxima acción y su tirada de defensa tiene un dado de desventaja. |
 | **Empujón** | Mueves al rival una zona: a un borde, al fuego, fuera de la línea. |
 | **Finta** | Tu siguiente ataque contra ese rival tiene un dado de ventaja. |
 | **Amedrentar** | El rival tiene un dado de desventaja en su próximo ataque contra ti. |
