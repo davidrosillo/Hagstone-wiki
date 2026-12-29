@@ -91,7 +91,7 @@ No es crítico sacar un total de 20, sino un **20 natural**; no es pifia un tota
 | **Prueba** de atributo o habilidad | Éxito automático + un beneficio extra | Fallo automático + una complicación |
 | **Tirada de salvación** | Éxito automático; no recibes daño ni efecto secundario (si el conjuro hace la mitad de daño al salvar, no recibes nada) | Fallo automático; recibes el efecto completo y una complicación (duración máxima, condición añadida, 1d4 de AG extra…) |
 | **Ataque** de arma o de conjuro | Acierto; el daño es el máximo del dado + otra tirada de daño, con el modificador en las dos partes. Si el conjuro no hace daño, efecto + un beneficio extra | Fallo + tira en la tabla de pifia de combate |
-| **Proeza** | Aciertas: el efecto de la proeza y además el daño de un crítico de ataque | Fallo + tira en la tabla de pifia de combate |
+| **Proeza** | Aciertas: el efecto de la proeza y además el daño normal de un ataque (dado del arma + modificador) | Fallo + tira en la tabla de pifia de combate |
 | **Defensa** | Te libras del golpe sin más | El daño fijo del enemigo va directo a PG |
 | **Reto** | Acierto + el siguiente tirador gana un dado de ventaja | Fallo + el siguiente tirador gana un dado de desventaja |
 | **Iniciativa** | Actúas el primero | Actúas el último |
@@ -99,7 +99,7 @@ No es crítico sacar un total de 20, sino un **20 natural**; no es pifia un tota
 - Un **beneficio extra** es algo coherente con la escena: más información, terminar antes, pasar inadvertido, conservar el recurso, dejar al rival en desventaja… Lo concede el director.
 - Una **complicación** es una de las de [Consecuencias del fallo](#consecuencias-del-fallo).
 - Un crítico **no hace posible lo imposible**: si la acción no era posible, no se tira.
-- En una **proeza**, un 20 natural aplica el efecto y además el daño de un crítico de ataque; un 1 natural falla y tira en la tabla de pifia de combate.
+- En una **proeza**, un 20 natural aplica el efecto y además el daño normal de un ataque (dado del arma + modificador); un 1 natural falla y tira en la tabla de pifia de combate.
 - En una **defensa**, un 20 natural te libra del golpe sin más y un 1 natural hace que el daño fijo del enemigo vaya directo a PG.
 - En **iniciativa**, si varios sacan 20, actúan primero entre ellos por total; si varios sacan 1, actúan últimos entre ellos por total.
 - **No son pruebas** las tiradas de d20 sin modificador que no resuelven una acción: MOP, polvo de hagstone y las tablas de heridas, cicatrices o caos. No tienen crítico ni pifia. En particular, en MOP un 20 natural no es un crítico: es el peor resultado si está dentro del rango.

@@ -11,7 +11,7 @@ Una proeza se **declara en lugar de tu ataque**, antes de tirar: dices qué hace
 - El **atributo** lo marca la maniobra: FUE para derribar, empujar o desarmar; DES para fintar o hacer tropezar; CAR o VOL para amedrentar. El director dice cuál si hay duda.
 - Si **aciertas**, el efecto de la proeza **sustituye al daño**.
 - Si **fallas**, no pasa nada más: tu turno se ha ido en el intento.
-- **20 natural**: el efecto **y además** el daño, como en un crítico de ataque (máximo + tirada de daño, con el modificador en las dos partes).
+- **20 natural**: el efecto **y además** el daño normal de un ataque (dado del arma + modificador), tirado aparte.
 - **1 natural**: fallas y tiras en la tabla de pifia de [combate](combate.md#critico-y-pifia).
 
 ## Ejemplos
