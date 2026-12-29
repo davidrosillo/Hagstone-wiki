@@ -1,6 +1,6 @@
 # Convertir módulos
 
-Hagstone puede correr módulos de otros juegos **sin reescribirlos**: traen casi todo lo que hace falta en los bloques de monstruo y solo hay que **traducir cuatro campos**.
+Hagstone puede correr módulos de otros juegos **sin reescribirlos**: traen casi todo lo que hace falta en los bloques de monstruo y solo hay que **traducir unos pocos campos**.
 
 ## Tabla de conversión rápida
 
@@ -8,8 +8,11 @@ Hagstone puede correr módulos de otros juegos **sin reescribirlos**: traen casi
 |---|---|
 | **CA ascendente** [entre corchetes] | **CA tal cual**. Es la misma escala. Si solo da CA descendente, CA Hagstone ≈ 19 − (CA descendente). |
 | **Dados de Golpe (HD)** | **Puntos de golpe**: d8 por HD (media 4–5 por dado, o tirada). Un monstruo de 3 HD ≈ 14 pg. |
-| **THAC0 / ataque [+X]** | **Bono de ataque = +X** (el bono que el módulo suele traer entre corchetes). Si solo hay THAC0: bono ≈ 20 − THAC0. |
-| **Tiradas de salvación** (Sv D14, W15…) | **d20 + 0 vs DC 15** por defecto. Jefe: +2 al dado o DC 12. Salvación fácil del original: DC 12. |
+| **THAC0 / ataque [+X]** | **Ataque = +X** (el bono que el módulo suele traer entre corchetes). Cuando el bicho ataca, el jugador tira **d20 + DES contra DC 10 + ese ataque**. Si solo hay THAC0: ataque ≈ 20 − THAC0. |
+| **Daño en dados** | **Daño fijo**: la media redondeada al alza (d4 → 3, d6 → 4, d8 → 5, d10 → 6, 2d6 → 7). No se tira. |
+| **Movimiento en pasos** | **Zonas por turno**: 6–12 pasos = 1 zona; 13–15 = 2 zonas. Los alcances, en la tabla de [Combate](../combate/combate.md#zonas-y-alcances). |
+| **Tiradas de salvación** (Sv D14, W15…) | El bicho **no tira nunca**: si resiste un conjuro, tira el lanzador contra **DC 10 + su modificador** en el atributo que pida el conjuro (sin atributos, +0). Bicho duro: +2. |
+| **Atributos** (DES, PER…) | Si el módulo no los trae, ponlos a ojo: 0 lo normal, +1/+2 para lo ágil o lo despierto. **Ini = 10 + DES + PER**. Lo que no escribas, 0. |
 
 ## Pruebas «X-en-6» → DC
 
@@ -27,7 +30,7 @@ Los módulos expresan muchas probabilidades como «X-en-6» (forzar puertas, oí
 
 ## Habilidades especiales y tesoro
 
-- **Habilidad especial potente** de un monstruo (paraliza, drena, petrifica) → dala en un **ataque con éxito** o pídele al objetivo una **tirada de salvación** (d20 + modificador del atributo adecuado vs DC del monstruo). Si el original la ata a un número bajo, modela como «ocurre con un 20 natural del monstruo» (un crítico).
+- **Habilidad especial potente** de un monstruo (paraliza, drena, petrifica) → dala cuando su ataque te toca (tiras tu defensa) o pídele al objetivo una **tirada de salvación** (d20 + modificador del atributo adecuado vs la DC del monstruo). Si el original la ata a un número bajo, modela como que salta cuando el jugador **pifia la defensa** (un 1 natural).
 - **Experiencia (XP)**: **ignórala**. En Hagstone [no se sube con XP](../avance/avance.md).
 - **Tesoro**: solo cuenta su **valor en oro y objetos**; el oro no da niveles. Convierte cualquier objeto mágico raro a algo del tono (muchas veces, una [hagstone](../hagstone/mineral.md)).
 
@@ -48,7 +51,7 @@ Con grupos pequeños (3–4 PJ), por defecto:
 
 ## Flujo de trabajo del director
 
-1. Abre el bloque del monstruo: copia CA, saca pg de los HD, pon el bono de ataque de los corchetes.
+1. Abre el bloque del monstruo: copia la CA, saca los pg de los HD, pon el ataque de los corchetes, el daño como cifra fija, DES y PER a ojo e **Ini = 10 + DES + PER**.
 2. Las «X-en-6» del texto → DC con la tabla.
 3. Recorta números de enemigos a grupo de 3.
 4. Ignora XP; convierte tesoros raros al tono (hagstones, favores, cicatrices útiles).

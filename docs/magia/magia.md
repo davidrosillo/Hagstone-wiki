@@ -10,6 +10,7 @@ Puedes lanzar **cualquier conjuro de tu lista** del nivel para el que tengas lan
 
 - **DC del conjuro** = 10 + tu bono de prueba del atributo de magia (modificador + ½ nivel).
 - **Ataque mágico** = d20 + tu bono de prueba del atributo de magia contra la CA del objetivo.
+- **Contra un monstruo** que resiste el conjuro **tiras tú**: d20 + tu bono de prueba del atributo de magia contra **DC 10 + su Salv** (su modificador en el atributo que pida el conjuro: DES si es físico, CON si es aguantar, VOL si es miedo).
 - El atributo de magia lo fija tu clase: INT (Mago), VOL (Clérigo, Druida, Explorador), CAR (Bardo). Es el único caso en que una prueba no usa el atributo que pida la escena.
 
 ## Cómo se lanza
@@ -17,7 +18,8 @@ Puedes lanzar **cualquier conjuro de tu lista** del nivel para el que tengas lan
 1. **Declaras** el conjuro, el objetivo o el área y gastas un lanzamiento del nivel correspondiente.
 2. **Resuelves**:
    - Si el conjuro **ataca**, tiras ataque mágico contra la CA.
-   - Si el objetivo **resiste**, hace una **tirada de salvación** (d20 + su modificador del atributo adecuado, normalmente el que diga el conjuro) contra tu DC del conjuro.
+   - Si el objetivo **resiste** y es un personaje, hace una **tirada de salvación** (d20 + su modificador del atributo adecuado, normalmente el que diga el conjuro) contra tu DC del conjuro.
+   - Si el objetivo **resiste** y es un monstruo, **tiras tú** contra **10 + su Salv**, como arriba.
    - Si el conjuro no daña ni resiste, se aplica lo que dice su descripción.
 3. **Después de lanzar**, tiras por la **[magia oscura y peligrosa (MOP)](mop.md)**. Es obligatorio y no se puede saltar salvo con una hagstone.
 
@@ -25,10 +27,10 @@ Puedes lanzar **cualquier conjuro de tu lista** del nivel para el que tengas lan
 
 Las tiradas de magia siguen la regla general de [Pruebas y dificultad](../nucleo/pruebas.md#critico-y-pifia):
 
-- **Ataque mágico:** 20 natural = crítico: todo el daño va directo a PG; si el conjuro añade otro efecto al acertar, también se aplica. 1 natural = pifia: falla y tiras en la tabla de pifia de [combate](../combate/combate.md#critico-y-pifia). El lanzamiento se ha hecho igual: gastas el lanzamiento y tiras MOP después.
-- **Tirada de salvación del objetivo:** 20 natural = éxito crítico: no recibe daño ni efecto secundario (si el conjuro hace la mitad de daño al salvar, no recibe nada). 1 natural = pifia: falla automáticamente, recibe el efecto completo y el director añade una complicación (duración máxima, condición añadida, 1d4 de AG extra…).
+- **Ataque mágico:** 20 natural = crítico: el daño es el máximo + otra tirada de daño, con el modificador en las dos partes; si el conjuro añade otro efecto al acertar, también se aplica. 1 natural = pifia: falla y tiras en la tabla de pifia de [combate](../combate/combate.md#critico-y-pifia). El lanzamiento se ha hecho igual: gastas el lanzamiento y tiras MOP después.
+- **Tirada de salvación del objetivo** (cuando quien lanza es un monstruo y el objetivo eres tú): 20 natural = éxito crítico: no recibes daño ni efecto secundario (si el conjuro hace la mitad de daño al salvar, no recibes nada). 1 natural = pifia: falla automáticamente, recibes el efecto completo y el director añade una complicación (duración máxima, condición añadida, 1d4 de AG extra…).
+- **Prueba contra un monstruo** (el bicho resiste, tiras tú): 20 natural = traga entero; si el conjuro hace daño, ese daño es de crítico (máximo + tirada extra) y el efecto se aplica completo. 1 natural = resiste como si hubiera sacado un 20 en su salvación: mitad de daño o nada del efecto.
 - **Conjuros sin tirada** (ni ataque ni salvación): se aplican tal cual; no hay crítico ni pifia.
-- **Tirada enfrentada** (por ejemplo, *Rompehechizos*): 20 natural gana y 1 natural pierde, como cualquier tirada enfrentada.
 - **MOP:** no es una prueba con modificador; no tiene crítico ni pifia. Un 20 natural en MOP no es un crítico: si está dentro del rango, detona.
 
 ## El contador MOP

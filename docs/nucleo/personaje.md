@@ -31,12 +31,13 @@ Elige **3 [habilidades](habilidades.md)** a tu gusto y suma las **imprescindible
 
 **Idiomas**: común y tantos más como tu modificador de **INT** (mínimo 0).
 
-## 4. Aguante, PG, CA y bonos escritos
+## 4. Aguante, PG, defensa y bonos escritos
 
 - **Aguante**: dado de aguante máximo de tu clase + tus modificadores de **CON y VOL**.
 - **Puntos de golpe (PG)**: 6 + CON (d4), 7 + CON (d6), 8 + CON (d8), 9 + CON (d10), 10 + CON (d12), según tu clase — tabla completa en **[Daño y heridas](../combate/heridas.md)**.
 - **Dados de aguante**: tantos como tu nivel (1 a nivel 1).
-- **CA**: 10 + bonos de armadura y escudo que lleves.
+- **CA**: 10 + tu modificador de DES. Tu armadura es **RD en dados** (cuero 1d4, malla 1d6, placas 1d8), y cuando un bicho te ataca tiras tú **d20 + DES contra 10 + su ataque**.
+- **Iniciativa**: d20 + DES + PER.
 - **Bono de ataque**: el de tu clase.
 - **Bono de pruebas**: para cada atributo, anota **modificador + ½ nivel** ya sumado (a nivel 1, +1). Esto es lo que cantas al tirar; no lo recalcules en mesa.
 - **Suerte**: **3** (se reinicia a 3 al empezar cada expedición).
@@ -63,7 +64,7 @@ Al final, cuando ya sabes qué es el personaje, ponle cara:
 - [ ] Siete atributos repartidos con uno de los dos arrays.
 - [ ] Bono total de prueba de cada atributo (modificador + ½ nivel ya sumado).
 - [ ] Tres habilidades libres + las imprescindibles de la clase.
-- [ ] Aguante, PG, dados de aguante (1), CA y bono de ataque.
+- [ ] Aguante, PG, dados de aguante (1), CA, RD de tu armadura y bono de ataque.
 - [ ] Equipo de aventurero + paquete de clase con opciones + bolsa hasta sumar 70 gp.
 - [ ] Nombre, descripción, vínculo y defecto.
 - [ ] Idiomas (común + INT) y Suerte (3).

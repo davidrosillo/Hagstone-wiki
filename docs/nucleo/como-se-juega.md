@@ -39,7 +39,7 @@ Escala de diez en diez: 10 fácil, 15 normal, 20 difícil, 25 muy difícil, 30 c
 
 ## Retos
 
-Cuando el grupo entero tiene que superar un obstáculo a lo largo de varias tiradas, no se encadenan pruebas sueltas: se juega un **[reto](pruebas.md#retos)**. Se tira por turnos y se compiten **3 aciertos antes de Y fallos**; sirve igual para una tarea en la que cada uno aporta algo distinto que para una prueba en la que todos tienen que pasar el mismo trance.
+Cuando el grupo entero tiene que superar un obstáculo a lo largo de varias tiradas, no se encadenan pruebas sueltas: se juega un **[reto](pruebas.md#retos)**. Se tira por turnos y se compiten **3 aciertos antes de N fallos**; sirve igual para una tarea en la que cada uno aporta algo distinto que para una prueba en la que todos tienen que pasar el mismo trance.
 
 ## Tu red de seguridad
 

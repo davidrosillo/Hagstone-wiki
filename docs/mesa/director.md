@@ -16,7 +16,7 @@ Describe la frontera, sé honesto con las consecuencias, y **pon la DC en voz al
 
 Usa la [escala de dificultad](../nucleo/pruebas.md): **10 fácil, 15 normal, 20 difícil, 25 muy difícil, 30 casi imposible**. Ante la duda, 15. Recuerda que los personajes suman su bono (modificador + ½ nivel), así que una DC 15 a nivel 5 ya no es lo que era a nivel 1: eso es el progreso funcionando, no un error.
 
-**No multipliques tiradas.** Una acción, una tirada. Si el grupo entero tiene que superar algo en varias tiradas, usa un **[reto](../nucleo/pruebas.md#retos)**: se tira por turnos y se compiten 3 aciertos antes de Y fallos (Y = 2 muy duro, 3 tenso, 4 justo, 5 favorable). No pidas cinco tiradas sueltas.
+**No multipliques tiradas.** Una acción, una tirada. Si el grupo entero tiene que superar algo en varias tiradas, usa un **[reto](../nucleo/pruebas.md#retos)**: se tira por turnos y se compiten 3 aciertos antes de N fallos (N = 2 muy duro, 3 tenso, 4 justo, 5 favorable). No pidas cinco tiradas sueltas.
 
 ## Fallos que avanzan
 
@@ -24,11 +24,11 @@ Un fallo no para la partida: cambia la escena.
 
 - **Fallo por poco.** Si el total queda a 1–2 de la DC, ofrece «lo consigues, pero…» y una complicación (tiempo, ruido o aviso, recurso, posición, cuerpo, tercero). El jugador puede aceptar el coste o gastar 1 Suerte para evitarlo.
 - **Fallo normal.** No es «no pasa nada»: aplica una complicación y deja que la escena siga. El siguiente intento debe ser distinto o aprovechar lo ocurrido.
-- En un **[reto](../nucleo/pruebas.md#retos)** no hace falta añadir nada: cada fallo ya suma para Y y acerca el fracaso o el desgaste.
+- En un **[reto](../nucleo/pruebas.md#retos)** no hace falta añadir nada: cada fallo ya suma para N y acerca el fracaso o el desgaste.
 
 ## Crítico y pifia
 
-En cualquier tirada con **d20 + modificador**, un **20 natural** es crítico y un **1 natural** es pifia, aunque el total diga otra cosa. No los anules: aplica los efectos de [Pruebas y dificultad](../nucleo/pruebas.md#critico-y-pifia). Los PNJ y monstruos también pifian; cuando lo hagan en combate, tira en la tabla de pifia.
+En cualquier tirada con **d20 + modificador**, un **20 natural** es crítico y un **1 natural** es pifia, aunque el total diga otra cosa. No los anules: aplica los efectos de [Pruebas y dificultad](../nucleo/pruebas.md#critico-y-pifia).
 
 ## Ritmo de campaña: expediciones
 
@@ -55,8 +55,8 @@ La [magia](../magia/magia.md) y el [MOP](../magia/mop.md) están para que lanzar
 
 ## Qué tiras tú
 
-- **Monstruos**: sus ataques, tiradas de salvación y pruebas, con el bono de su bloque convertido ([conversión](../conversion/conversion.md)).
-- **Pifias y caos**: la tabla de pifia en combate (para PJ y PNJ) y la **tabla de caos** del [MOP](../magia/mop.md) cuando detona.
+- **Los dados del bicho no existen**: los monstruos no tiran. Cuando atacan, el jugador tira su defensa contra 10 + el ataque del bloque; cuando resisten un conjuro, tira el lanzador contra 10 + la Salv del bicho; cuando compiten, tira el jugador contra 10 + su modificador.
+- **Pifias y caos**: la tabla de pifia en combate (la tira el jugador que pifia) y la **tabla de caos** del [MOP](../magia/mop.md) cuando detona.
 - **Nada más por los jugadores.** Su Suerte, sus heridas y sus tiradas son suyas.
 
 ## Preparar una sesión

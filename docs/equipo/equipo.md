@@ -28,17 +28,17 @@ Si una fila ofrece una alternativa más barata, la diferencia se queda en la bol
 
 | Arma | Daño | Precio | Notas |
 |---|---|---|---|
-| Daga | d4 | 2 gp | **Fina**; arrojadiza (3 pasos) |
+| Daga | d4 | 2 gp | **Fina**; arrojadiza (corto) |
 | Espada corta | d6 | 7 gp | **Fina** |
 | Maza | d6 | 5 gp | — |
 | Bastón | d6 | 1 gp | A dos manos |
-| Lanza | d6 | 6 gp | Arrojadiza (10 pasos); a dos manos d8 |
+| Lanza | d6 | 6 gp | Arrojadiza (corto); a dos manos d8 |
 | Hacha de guerra | d8 | 12 gp | — |
 | Espada larga | d8 | 12 gp | — |
-| Arco corto | d6 | 15 gp | A distancia (30 pasos); dos manos |
-| Arco largo | d8 | 25 gp | A distancia (60 pasos); dos manos |
-| Ballesta ligera | d8 | 30 gp | A distancia (30 pasos); recargar 1 asalto |
-| Honda | d4 | 1 gp | A distancia (15 pasos) |
+| Arco corto | d6 | 15 gp | A distancia (largo); dos manos |
+| Arco largo | d8 | 25 gp | A distancia (fuera); dos manos |
+| Ballesta ligera | d8 | 30 gp | A distancia (largo); recargar 1 asalto |
+| Honda | d4 | 1 gp | A distancia (largo) |
 | Alabarda | d10 | 18 gp | A dos manos |
 | Mandoble | d10 | 20 gp | A dos manos |
 | Hacha a dos manos | d12 | 25 gp | A dos manos |
@@ -50,15 +50,21 @@ Si una fila ofrece una alternativa más barata, la diferencia se queda en la bol
 
 ## Armaduras y escudos
 
-| Protección | CA | Precio | Notas |
+| Protección | RD | Precio | Notas |
 |---|---|---|---|
-| Sin armadura | 10 | — | — |
-| Gambesón / cuero | 12 | 15 gp | — |
-| Cota de malla | 15 | 60 gp | Un dado de desventaja en Sigilo y en nadar |
-| Placas | 17 | 150 gp | Un dado de desventaja en Sigilo; no puedes nadar |
-| Escudo | +2 | 10 gp | Ocupa una mano |
+| Sin armadura | — | — | — |
+| Gambesón / cuero | 1d4 | 15 gp | — |
+| Cota de malla | 1d6 | 60 gp | Un dado de desventaja en Sigilo y en nadar |
+| Placas | 1d8 | 150 gp | Un dado de desventaja en Sigilo; no puedes nadar |
+| Escudo | un dado de ventaja en la defensa | 10 gp | Ocupa una mano; se puede romper para anular un golpe |
 
-La **CA** no suma el modificador de DES: es la tabla y los bonos de armadura, y punto. El director puede permitir en la ficción usar un objeto como cobertura improvisada (+2 CA, ver [combate](../combate/combate.md#cobertura)).
+Tu **CA** es 10 + tu modificador de DES. La armadura hace que duela menos: tu **RD** se tira cada vez que un golpe te toca y se resta al daño (mínimo 0), también en un crítico. Se suman las RD de tu armadura y de lo que te den los conjuros de piel.
+
+**Escudo**: tu tirada de defensa tiene un **dado de ventaja** contra los golpes que un escudo puede bloquear. Además, lo puedes **romper**: cuando tu defensa falla y el golpe te va a tocar, lo partes y ese ataque entero hace 0 (crítico incluido). No cuesta ni reacción ni acción; el escudo queda inservible y habrá que comprar otro.
+
+**Lo que un escudo no para.** El escudo se interpone entre tú y lo que se golpea: armas, proyectiles, colmillos y garras. Ante un área, una llamarada, una caída, un veneno o un conjuro que no es un golpe, el escudo no está en la ecuación: ni dado de ventaja ni rotura. El director dice si el ataque es de los que se bloquean.
+
+El director puede permitir en la ficción usar un objeto como cobertura improvisada (un dado de ventaja en tu defensa, ver [combate](../combate/combate.md#cobertura)).
 
 ## Equipo de aventurero
 

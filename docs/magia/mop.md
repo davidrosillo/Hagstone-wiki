@@ -27,12 +27,12 @@ Si el d20 cae **dentro del rango**, la magia se tuerce: tiras en la **tabla de c
 
 | d100 | Caos |
 |---|---|
-| 01–20 | **Chispas**: el conjuro funciona, pero hay un estruendo, olor a azufre y las velas se apagan a 3 pasos. |
+| 01–20 | **Chispas**: el conjuro funciona, pero hay un estruendo, olor a azufre y las velas se apagan a corto. |
 | 21–35 | **Apagón mágico**: el conjuro se apaga sin efecto. Pierdes tu próxima acción. |
 | 36–50 | **Retroceso**: el conjuro funciona, pero recibes 1d6 de Aguante (el sobrante va a PG). |
-| 51–65 | **Salpicadura**: un aliado a 3 pasos recibe 1d4 de Aguante, o el conjuro alcanza a alguien a quien no debía (director). |
+| 51–65 | **Salpicadura**: un aliado a corto recibe 1d4 de Aguante, o el conjuro alcanza a alguien a quien no debía (director). |
 | 66–78 | **Marca**: el conjuro funciona y algo de ti cambia. Tira en la tabla de cicatrices y quema 1 punto de [Suerte](../nucleo/suerte.md). |
-| 79–88 | **Algo te ve**: una criatura del otro lado (fada, no-muerto, sombra) aparece a 10 pasos y se interesa por ti. Si no la despiden, volverá a buscarte. |
+| 79–88 | **Algo te ve**: una criatura del otro lado (fada, no-muerto, sombra) aparece a corto y se interesa por ti. Si no la despiden, volverá a buscarte. |
 | 89–95 | **Mutación**: tira dos veces en la tabla de cicatrices y quema 1 de Suerte. |
 | 96–00 | **Catástrofe**: el conjuro se suelta sin control. El director elige: el efecto se vuelve contra quien más te importa, aparece una criatura con PG iguales a tu nivel × 3, o un conjuro de 4.º nivel al azar estalla en el área. Después, tira cicatriz. |
 
